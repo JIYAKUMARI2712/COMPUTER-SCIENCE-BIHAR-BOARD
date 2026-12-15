@@ -1,0 +1,379 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit 1: C++ Q&amp;A | Bihar Board CS</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--brand:#4f46e5;--brand2:#06b6d4;
+--border:#e5e7eb;--code:#0f172a;--codefg:#e2e8f0;--side:#111827;--sidefg:#cbd5e1;--ok:#16a34a;--warn:#f59e0b}
+[data-theme=dark]{--bg:#0b1020;--card:#141b2f;--text:#e5e7eb;--muted:#94a3b8;--border:#26304d;--side:#070b17}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.layout{display:flex;min-height:100vh}
+nav.side{width:290px;background:var(--side);color:var(--sidefg);position:sticky;top:0;height:100vh;overflow-y:auto;padding:22px 16px;flex-shrink:0}
+nav.side .logo{font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:4px}
+nav.side .sub{font-size:.8rem;color:#94a3b8;margin-bottom:18px}
+nav.side h4{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#64748b;margin:20px 8px 6px}
+nav.side a{display:block;padding:8px 12px;border-radius:8px;color:var(--sidefg);text-decoration:none;font-size:.92rem}
+nav.side a:hover{background:#1f2937;color:#fff}
+nav.side a.active{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-weight:600}
+main{flex:1;min-width:0;padding:34px 44px 70px;max-width:1050px;margin:0 auto}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:10px}
+button.theme{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 14px;border-radius:999px;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:18px;padding:28px 32px;margin-bottom:28px;box-shadow:0 10px 30px rgba(79,70,229,.25)}
+.hero h1{margin:0;font-size:2rem;color:#fff;border:0;padding:0}
+.hero p{margin:6px 0 0;opacity:.9}
+article{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:10px 34px 30px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+article h1{display:none}
+h2{margin-top:2.2rem;padding:10px 16px;border-left:6px solid var(--brand);background:linear-gradient(90deg,rgba(79,70,229,.10),transparent);border-radius:6px;font-size:1.4rem}
+h3{margin-top:1.8rem;color:var(--brand);font-size:1.15rem}
+h3::before{content:"▸ "}
+h4{margin-top:1.4rem}
+p strong:first-child{color:var(--brand)}
+a{color:var(--brand)}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:16px 0;font-size:.93rem;border:1px solid var(--border);border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+th{background:linear-gradient(90deg,var(--brand),#6366f1);color:#fff;text-align:left;padding:10px 12px;white-space:nowrap}
+td{padding:9px 12px;border-top:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:rgba(127,127,127,.06)}
+code{background:rgba(79,70,229,.10);color:var(--brand);padding:2px 6px;border-radius:5px;font-family:Consolas,"Fira Code",monospace;font-size:.9em}
+pre{background:var(--code);color:var(--codefg);padding:16px 18px;border-radius:12px;overflow-x:auto;position:relative;border:1px solid #1e293b}
+pre code{background:none;color:inherit;padding:0}
+pre::before{content:attr(data-lang);position:absolute;top:6px;right:12px;font-size:.7rem;color:#64748b;text-transform:uppercase}
+blockquote{margin:18px 0;padding:12px 18px;border-left:5px solid var(--warn);background:rgba(245,158,11,.12);border-radius:8px}
+blockquote p{margin:4px 0}
+hr{border:0;height:2px;background:linear-gradient(90deg,var(--brand),var(--brand2),transparent);margin:28px 0}
+ul,ol{padding-left:1.4rem}
+li{margin:3px 0}
+li::marker{color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:10px 0 26px}
+.card{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(79,70,229,.18);border-color:var(--brand)}
+.card .ic{font-size:1.8rem}
+.card .t{font-weight:700;margin-top:6px}
+.card .g{font-size:.78rem;color:var(--muted)}
+.qa-q{background:rgba(79,70,229,.07);border:1px solid var(--border);border-left:5px solid var(--brand);padding:6px 16px;border-radius:10px;margin:14px 0}
+.answer-key{background:rgba(22,163,74,.10);border:1px solid rgba(22,163,74,.4);border-left:5px solid var(--ok);padding:10px 16px;border-radius:10px;margin:14px 0}
+.mcq{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 16px;margin:10px 0}
+.mcq .mq{margin:2px 0 6px;font-size:1.02rem}
+.mcq p:last-child{margin:4px 0 2px;color:var(--muted)}
+.mcq:hover{border-color:var(--brand)}
+.pager{display:flex;justify-content:space-between;margin-top:26px;gap:12px}
+.pager a{flex:1;padding:12px 16px;border:1px solid var(--border);border-radius:12px;background:var(--card);text-decoration:none;color:var(--text)}
+.pager a:hover{border-color:var(--brand)}
+.pager .next{text-align:right}
+footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
+@media(max-width:860px){.layout{flex-direction:column}nav.side{position:static;width:100%;height:auto;max-height:280px}main{padding:18px}article{padding:6px 16px 20px}}
+@media print{nav.side,.topbar,.pager,button{display:none!important}main{padding:0;max-width:none}article{border:0;box-shadow:none}.hero{box-shadow:none}pre{white-space:pre-wrap}}
+</style><script>
+const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
+function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+</script></head><body>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../../index.html">🏠 Home</a><h4>Overview</h4><a href="../../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../01-cpp-oop.html">💻 C++ and OOP</a><a href="../02-data-structures.html">🧱 Data Structures</a><a href="../03-database-sql.html">🗄️ Database and SQL</a><a href="../04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a class="active" href="unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../../practice-questions.html">🎯 Practice Questions</a></nav>
+<main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
+<div class="hero"><h1>❓ Unit 1: C++ Q&amp;A</h1><p>Class 12 Questions</p></div>
+<article><h1>Unit 1: Programming in C++: Questions and Answers</h1>
+<h2>Part A: Short Questions (2 marks)</h2>
+<div class="qa-q"><p><strong>1. What is a class?</strong>
+A class is a blueprint for creating objects. It groups data members (variables) and member functions together.</p></div>
+<div class="qa-q"><p><strong>2. What is an object?</strong>
+An object is an instance of a class. It uses the memory and can call the member functions of the class.</p></div>
+<div class="qa-q"><p><strong>3. What is data hiding?</strong>
+Data hiding means keeping data private so that outside code cannot change it directly. It is done with the <code>private</code> keyword.</p></div>
+<div class="qa-q"><p><strong>4. What is encapsulation?</strong>
+Encapsulation means wrapping data and the functions that use the data into one unit, the class.</p></div>
+<div class="qa-q"><p><strong>5. What is polymorphism?</strong>
+Polymorphism means "many forms". One function name can do different jobs. In C++ it is shown by function overloading.</p></div>
+<div class="qa-q"><p><strong>6. What is inheritance?</strong>
+Inheritance means a new class (derived class) gets the properties of an old class (base class). It helps reuse code.</p></div>
+<div class="qa-q"><p><strong>7. What is a constructor?</strong>
+A constructor is a special member function with the same name as the class. It runs automatically when an object is created and has no return type.</p></div>
+<div class="qa-q"><p><strong>8. What is a destructor?</strong>
+A destructor is a special member function with the name <code>~ClassName</code>. It runs automatically when an object is destroyed. It has no arguments and no return type.</p></div>
+<div class="qa-q"><p><strong>9. What is function overloading?</strong>
+Writing many functions with the same name but different parameters (number or type) is called function overloading.</p></div>
+<div class="qa-q"><p><strong>10. What is the scope resolution operator?</strong>
+<code>::</code> is the scope resolution operator. It is used to define a member function outside the class: <code>void Student::show() { }</code></p></div>
+<div class="qa-q"><p><strong>11. What is a pointer?</strong>
+A pointer is a variable that stores the address of another variable. Example: <code>int *p = &amp;a;</code></p></div>
+<div class="qa-q"><p><strong>12. What is the use of <code>new</code> and <code>delete</code>?</strong>
+<code>new</code> allocates memory at run time. <code>delete</code> frees that memory. Example: <code>int *p = new int; delete p;</code></p></div>
+<div class="qa-q"><p><strong>13. What is an inline function?</strong>
+A function written with the keyword <code>inline</code>. The compiler puts its code in place of each call, so the call is faster.</p></div>
+<div class="qa-q"><p><strong>14. What is a template?</strong>
+A template lets one function or class work with different data types.</p></div>
+<div class="qa-q"><p><strong>15. What is a structure?</strong>
+A structure is a user-defined data type that groups variables of different types under one name, using the <code>struct</code> keyword.</p></div>
+<div class="qa-q"><p><strong>16. What is the difference between a structure and a class?</strong>
+Members of a structure are public by default. Members of a class are private by default. A class can hide data. A structure normally does not.</p></div>
+<div class="qa-q"><p><strong>17. What is a data file?</strong>
+A data file stores data permanently on a disk. The two types are text files and binary files.</p></div>
+<div class="qa-q"><p><strong>18. What is the difference between a text file and a binary file?</strong>
+A text file stores readable characters. A binary file stores data in raw bytes. Binary files are faster and smaller.</p></div>
+<div class="qa-q"><p><strong>19. What is a copy constructor?</strong>
+A constructor that creates a new object as a copy of an existing object. Example: <code>Book(Book &amp;b)</code>.</p></div>
+<div class="qa-q"><p><strong>20. What is a reference variable?</strong>
+A reference variable is another name (alias) for an existing variable. Example: <code>int &amp;r = a;</code></p></div>
+<hr />
+<h2>Part B: Long Questions (5 marks)</h2>
+<h3>Q1. Explain the main features of Object Oriented Programming.</h3>
+<ul>
+<li><strong>Class and object:</strong> a class is a blueprint, an object is its instance.</li>
+<li><strong>Data hiding:</strong> private data is protected from outside access.</li>
+<li><strong>Encapsulation:</strong> data and functions are bound together.</li>
+<li><strong>Abstraction:</strong> only the necessary details are shown.</li>
+<li><strong>Inheritance:</strong> a derived class reuses a base class.</li>
+<li><strong>Polymorphism:</strong> one name, many forms.</li>
+</ul>
+<p><strong>Advantages:</strong> code reuse, data security, easy maintenance, and it models real-life things.</p>
+<h3>Q2. Write a C++ program using a class to read and show student details.</h3>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
+class Student {
+    int roll;
+    char name[20];
+    float marks;
+public:
+    void input() {
+        cout &lt;&lt; &quot;Enter roll, name, marks: &quot;;
+        cin &gt;&gt; roll &gt;&gt; name &gt;&gt; marks;
+    }
+    void show() {
+        cout &lt;&lt; &quot;Roll: &quot; &lt;&lt; roll &lt;&lt; endl;
+        cout &lt;&lt; &quot;Name: &quot; &lt;&lt; name &lt;&lt; endl;
+        cout &lt;&lt; &quot;Marks: &quot; &lt;&lt; marks &lt;&lt; endl;
+    }
+};
+int main() {
+    Student s;
+    s.input();
+    s.show();
+    return 0;
+}
+</code></pre>
+<h3>Q3. Explain constructors and their types with an example.</h3>
+<p>A constructor is called automatically when an object is made. Types:
+1. <strong>Default constructor:</strong> no arguments. <code>Rect() { l = 0; b = 0; }</code>
+2. <strong>Parameterized constructor:</strong> takes arguments. <code>Rect(int x, int y) { l = x; b = y; }</code>
+3. <strong>Copy constructor:</strong> copies another object. <code>Rect(Rect &amp;r) { l = r.l; b = r.b; }</code>
+4. <strong>Overloaded constructors:</strong> many constructors in one class with different arguments.</p>
+<pre data-lang="cpp"><code class="language-cpp">class Rect {
+    int l, b;
+public:
+    Rect() { l = 0; b = 0; }
+    Rect(int x, int y) { l = x; b = y; }
+    Rect(Rect &amp;r) { l = r.l; b = r.b; }
+    int area() { return l * b; }
+};
+</code></pre>
+<p>Rules: same name as the class, no return type, usually public.</p>
+<h3>Q4. What is inheritance? Explain its types.</h3>
+<p>Inheritance lets a derived class use members of a base class.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single</td>
+<td>one base, one derived</td>
+</tr>
+<tr>
+<td>Multilevel</td>
+<td>A → B → C (chain)</td>
+</tr>
+<tr>
+<td>Multiple</td>
+<td>one derived class has two or more bases</td>
+</tr>
+<tr>
+<td>Hierarchical</td>
+<td>one base, many derived classes</td>
+</tr>
+<tr>
+<td>Hybrid</td>
+<td>a mix of the above</td>
+</tr>
+</tbody>
+</table>
+<pre data-lang="cpp"><code class="language-cpp">class Person { protected: char name[20]; };
+class Student : public Person { public: int roll; };
+</code></pre>
+<p><code>protected</code> members can be used in the derived class but not outside.</p>
+<h3>Q5. Write a program to create a text file and read it back.</h3>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;fstream.h&gt;
+#include &lt;iostream.h&gt;
+int main() {
+    ofstream fout(&quot;note.txt&quot;);
+    fout &lt;&lt; &quot;Hello Bihar Board&quot;;
+    fout.close();
+
+    ifstream fin(&quot;note.txt&quot;);
+    char ch;
+    while (fin.get(ch)) cout &lt;&lt; ch;
+    fin.close();
+    return 0;
+}
+</code></pre>
+<h3>Q6. Write a program to store and display student records using a binary file.</h3>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;fstream.h&gt;
+#include &lt;iostream.h&gt;
+class Student {
+public:
+    int roll; char name[20];
+    void input() { cin &gt;&gt; roll &gt;&gt; name; }
+    void show()  { cout &lt;&lt; roll &lt;&lt; &quot; &quot; &lt;&lt; name &lt;&lt; endl; }
+};
+int main() {
+    Student s;
+    ofstream f(&quot;stu.dat&quot;, ios::binary | ios::app);
+    s.input();
+    f.write((char*)&amp;s, sizeof(s));
+    f.close();
+
+    ifstream g(&quot;stu.dat&quot;, ios::binary);
+    while (g.read((char*)&amp;s, sizeof(s))) s.show();
+    g.close();
+    return 0;
+}
+</code></pre>
+<h3>Q7. Explain pointers with <code>new</code> and <code>delete</code>.</h3>
+<pre data-lang="cpp"><code class="language-cpp">int *p = new int;      // allocate one int
+*p = 25;
+cout &lt;&lt; *p;
+delete p;              // free memory
+
+int *a = new int[5];   // allocate array
+delete[] a;
+</code></pre>
+<ul>
+<li><code>&amp;</code> gives the address of a variable. <code>*</code> gives the value stored at an address.</li>
+<li>For a pointer to a structure or object, use <code>-&gt;</code>: <code>ptr-&gt;roll</code>.</li>
+</ul>
+<hr />
+<h2>Part C: Objective Questions (MCQ)</h2>
+<div class="mcq">
+<p class="mq"><strong>1. Which operator accesses a member through an object?</strong></p>
+<p><strong>(A)</strong> <code>-&gt;</code> &nbsp;&nbsp; <strong>(B)</strong> <code>.</code> &nbsp;&nbsp; <strong>(C)</strong> <code>::</code> &nbsp;&nbsp; <strong>(D)</strong> <code>&amp;</code></p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>2. The default access in a class is:</strong></p>
+<p><strong>(A)</strong> public &nbsp;&nbsp; <strong>(B)</strong> protected &nbsp;&nbsp; <strong>(C)</strong> private &nbsp;&nbsp; <strong>(D)</strong> none</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>3. The default access in a structure is:</strong></p>
+<p><strong>(A)</strong> public &nbsp;&nbsp; <strong>(B)</strong> private &nbsp;&nbsp; <strong>(C)</strong> protected &nbsp;&nbsp; <strong>(D)</strong> none</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>4. A constructor has the same name as:</strong></p>
+<p><strong>(A)</strong> the object &nbsp;&nbsp; <strong>(B)</strong> the class &nbsp;&nbsp; <strong>(C)</strong> main &nbsp;&nbsp; <strong>(D)</strong> the file</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>5. Which symbol starts a destructor name?</strong></p>
+<p><strong>(A)</strong> <code>!</code> &nbsp;&nbsp; <strong>(B)</strong> <code>~</code> &nbsp;&nbsp; <strong>(C)</strong> <code>#</code> &nbsp;&nbsp; <strong>(D)</strong> <code>&amp;</code></p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>6. A constructor returns:</strong></p>
+<p><strong>(A)</strong> int &nbsp;&nbsp; <strong>(B)</strong> void &nbsp;&nbsp; <strong>(C)</strong> nothing &nbsp;&nbsp; <strong>(D)</strong> float</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>7. A destructor can be overloaded.</strong></p>
+<p><strong>(A)</strong> Yes &nbsp;&nbsp; <strong>(B)</strong> No &nbsp;&nbsp; <strong>(C)</strong> Sometimes &nbsp;&nbsp; <strong>(D)</strong> Only in main</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>8. Protected members can be used in:</strong></p>
+<p><strong>(A)</strong> the class and derived classes &nbsp;&nbsp; <strong>(B)</strong> anywhere &nbsp;&nbsp; <strong>(C)</strong> only outside &nbsp;&nbsp; <strong>(D)</strong> none</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>9. The header file for file handling is:</strong></p>
+<p><strong>(A)</strong> iostream &nbsp;&nbsp; <strong>(B)</strong> fstream &nbsp;&nbsp; <strong>(C)</strong> stdio &nbsp;&nbsp; <strong>(D)</strong> conio</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>10. The class used to read from a file is:</strong></p>
+<p><strong>(A)</strong> ofstream &nbsp;&nbsp; <strong>(B)</strong> ifstream &nbsp;&nbsp; <strong>(C)</strong> iostream &nbsp;&nbsp; <strong>(D)</strong> stream</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>11. The mode used to add data at the end of a file is:</strong></p>
+<p><strong>(A)</strong> ios::in &nbsp;&nbsp; <strong>(B)</strong> ios::out &nbsp;&nbsp; <strong>(C)</strong> ios::app &nbsp;&nbsp; <strong>(D)</strong> ios::ate</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>12. Which function detects the end of a file?</strong></p>
+<p><strong>(A)</strong> end() &nbsp;&nbsp; <strong>(B)</strong> eof() &nbsp;&nbsp; <strong>(C)</strong> stop() &nbsp;&nbsp; <strong>(D)</strong> last()</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>13. Which function writes an object to a binary file?</strong></p>
+<p><strong>(A)</strong> put() &nbsp;&nbsp; <strong>(B)</strong> write() &nbsp;&nbsp; <strong>(C)</strong> print() &nbsp;&nbsp; <strong>(D)</strong> putline()</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>14. Which operator allocates memory dynamically?</strong></p>
+<p><strong>(A)</strong> malloc &nbsp;&nbsp; <strong>(B)</strong> new &nbsp;&nbsp; <strong>(C)</strong> alloc &nbsp;&nbsp; <strong>(D)</strong> get</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>15. Which operator frees memory?</strong></p>
+<p><strong>(A)</strong> free &nbsp;&nbsp; <strong>(B)</strong> remove &nbsp;&nbsp; <strong>(C)</strong> delete &nbsp;&nbsp; <strong>(D)</strong> clear</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>16. A pointer to an object uses which operator to reach a member?</strong></p>
+<p><strong>(A)</strong> <code>.</code> &nbsp;&nbsp; <strong>(B)</strong> <code>-&gt;</code> &nbsp;&nbsp; <strong>(C)</strong> <code>::</code> &nbsp;&nbsp; <strong>(D)</strong> <code>&amp;</code></p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>17. The scope resolution operator is:</strong></p>
+<p><strong>(A)</strong> <code>:</code> &nbsp;&nbsp; <strong>(B)</strong> <code>::</code> &nbsp;&nbsp; <strong>(C)</strong> <code>;;</code> &nbsp;&nbsp; <strong>(D)</strong> <code>-&gt;</code></p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>18. Function overloading is an example of:</strong></p>
+<p><strong>(A)</strong> run-time polymorphism &nbsp;&nbsp; <strong>(B)</strong> compile-time polymorphism &nbsp;&nbsp; <strong>(C)</strong> inheritance &nbsp;&nbsp; <strong>(D)</strong> abstraction</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>19. A class with two base classes shows:</strong></p>
+<p><strong>(A)</strong> single inheritance &nbsp;&nbsp; <strong>(B)</strong> multiple inheritance &nbsp;&nbsp; <strong>(C)</strong> multilevel inheritance &nbsp;&nbsp; <strong>(D)</strong> hierarchical inheritance</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>20. Wrapping data and functions into one unit is called:</strong></p>
+<p><strong>(A)</strong> inheritance &nbsp;&nbsp; <strong>(B)</strong> encapsulation &nbsp;&nbsp; <strong>(C)</strong> polymorphism &nbsp;&nbsp; <strong>(D)</strong> overloading</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>21. A pointer stores:</strong></p>
+<p><strong>(A)</strong> a value &nbsp;&nbsp; <strong>(B)</strong> an address &nbsp;&nbsp; <strong>(C)</strong> a character &nbsp;&nbsp; <strong>(D)</strong> a function</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>22. In <code>int *p = &amp;a;</code>, <code>&amp;a</code> means:</strong></p>
+<p><strong>(A)</strong> value of a &nbsp;&nbsp; <strong>(B)</strong> address of a &nbsp;&nbsp; <strong>(C)</strong> square of a &nbsp;&nbsp; <strong>(D)</strong> pointer of a</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>23. Which is NOT an OOP concept?</strong></p>
+<p><strong>(A)</strong> Inheritance &nbsp;&nbsp; <strong>(B)</strong> Polymorphism &nbsp;&nbsp; <strong>(C)</strong> Compilation &nbsp;&nbsp; <strong>(D)</strong> Encapsulation</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>24. <code>seekg()</code> moves the:</strong></p>
+<p><strong>(A)</strong> put pointer &nbsp;&nbsp; <strong>(B)</strong> get pointer &nbsp;&nbsp; <strong>(C)</strong> file name &nbsp;&nbsp; <strong>(D)</strong> object</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>25. <code>tellp()</code> returns the position of the:</strong></p>
+<p><strong>(A)</strong> get pointer &nbsp;&nbsp; <strong>(B)</strong> put pointer &nbsp;&nbsp; <strong>(C)</strong> file size &nbsp;&nbsp; <strong>(D)</strong> object</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>26. An inline function is:</strong></p>
+<p><strong>(A)</strong> never called &nbsp;&nbsp; <strong>(B)</strong> replaced by its code at the call &nbsp;&nbsp; <strong>(C)</strong> always recursive &nbsp;&nbsp; <strong>(D)</strong> a macro name</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>27. Which keyword is used to make a generic function?</strong></p>
+<p><strong>(A)</strong> generic &nbsp;&nbsp; <strong>(B)</strong> template &nbsp;&nbsp; <strong>(C)</strong> type &nbsp;&nbsp; <strong>(D)</strong> class only</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>28. <code>#define PI 3.14</code> is a:</strong></p>
+<p><strong>(A)</strong> function &nbsp;&nbsp; <strong>(B)</strong> macro &nbsp;&nbsp; <strong>(C)</strong> class &nbsp;&nbsp; <strong>(D)</strong> variable</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>29. <code>typedef</code> is used to:</strong></p>
+<p><strong>(A)</strong> give a new name to a type &nbsp;&nbsp; <strong>(B)</strong> create a loop &nbsp;&nbsp; <strong>(C)</strong> delete a type &nbsp;&nbsp; <strong>(D)</strong> include a file</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>30. An object is created from a:</strong></p>
+<p><strong>(A)</strong> function &nbsp;&nbsp; <strong>(B)</strong> class &nbsp;&nbsp; <strong>(C)</strong> file &nbsp;&nbsp; <strong>(D)</strong> header</p>
+</div>
+<h3>Answer Key</h3>
+<div class="answer-key"><p>1-B, 2-C, 3-A, 4-B, 5-B, 6-C, 7-B, 8-A, 9-B, 10-B,
+11-C, 12-B, 13-B, 14-B, 15-C, 16-B, 17-B, 18-B, 19-B, 20-B,
+21-B, 22-B, 23-C, 24-B, 25-B, 26-B, 27-B, 28-B, 29-A, 30-B</p></div></article>
+<div class="pager"><a href="../05-networking.html">← Networking</a><a class="next" href="unit2-data-structures-qa.html">Unit 2: Data Structures Q&amp;A →</a></div>
+<footer>Bihar Board Computer Science study material</footer></main></div></body></html>

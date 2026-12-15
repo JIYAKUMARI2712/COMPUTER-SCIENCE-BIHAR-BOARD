@@ -1,0 +1,213 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Start Here | Bihar Board CS</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--brand:#4f46e5;--brand2:#06b6d4;
+--border:#e5e7eb;--code:#0f172a;--codefg:#e2e8f0;--side:#111827;--sidefg:#cbd5e1;--ok:#16a34a;--warn:#f59e0b}
+[data-theme=dark]{--bg:#0b1020;--card:#141b2f;--text:#e5e7eb;--muted:#94a3b8;--border:#26304d;--side:#070b17}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.layout{display:flex;min-height:100vh}
+nav.side{width:290px;background:var(--side);color:var(--sidefg);position:sticky;top:0;height:100vh;overflow-y:auto;padding:22px 16px;flex-shrink:0}
+nav.side .logo{font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:4px}
+nav.side .sub{font-size:.8rem;color:#94a3b8;margin-bottom:18px}
+nav.side h4{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#64748b;margin:20px 8px 6px}
+nav.side a{display:block;padding:8px 12px;border-radius:8px;color:var(--sidefg);text-decoration:none;font-size:.92rem}
+nav.side a:hover{background:#1f2937;color:#fff}
+nav.side a.active{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-weight:600}
+main{flex:1;min-width:0;padding:34px 44px 70px;max-width:1050px;margin:0 auto}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:10px}
+button.theme{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 14px;border-radius:999px;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:18px;padding:28px 32px;margin-bottom:28px;box-shadow:0 10px 30px rgba(79,70,229,.25)}
+.hero h1{margin:0;font-size:2rem;color:#fff;border:0;padding:0}
+.hero p{margin:6px 0 0;opacity:.9}
+article{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:10px 34px 30px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+article h1{display:none}
+h2{margin-top:2.2rem;padding:10px 16px;border-left:6px solid var(--brand);background:linear-gradient(90deg,rgba(79,70,229,.10),transparent);border-radius:6px;font-size:1.4rem}
+h3{margin-top:1.8rem;color:var(--brand);font-size:1.15rem}
+h3::before{content:"▸ "}
+h4{margin-top:1.4rem}
+p strong:first-child{color:var(--brand)}
+a{color:var(--brand)}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:16px 0;font-size:.93rem;border:1px solid var(--border);border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+th{background:linear-gradient(90deg,var(--brand),#6366f1);color:#fff;text-align:left;padding:10px 12px;white-space:nowrap}
+td{padding:9px 12px;border-top:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:rgba(127,127,127,.06)}
+code{background:rgba(79,70,229,.10);color:var(--brand);padding:2px 6px;border-radius:5px;font-family:Consolas,"Fira Code",monospace;font-size:.9em}
+pre{background:var(--code);color:var(--codefg);padding:16px 18px;border-radius:12px;overflow-x:auto;position:relative;border:1px solid #1e293b}
+pre code{background:none;color:inherit;padding:0}
+pre::before{content:attr(data-lang);position:absolute;top:6px;right:12px;font-size:.7rem;color:#64748b;text-transform:uppercase}
+blockquote{margin:18px 0;padding:12px 18px;border-left:5px solid var(--warn);background:rgba(245,158,11,.12);border-radius:8px}
+blockquote p{margin:4px 0}
+hr{border:0;height:2px;background:linear-gradient(90deg,var(--brand),var(--brand2),transparent);margin:28px 0}
+ul,ol{padding-left:1.4rem}
+li{margin:3px 0}
+li::marker{color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:10px 0 26px}
+.card{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(79,70,229,.18);border-color:var(--brand)}
+.card .ic{font-size:1.8rem}
+.card .t{font-weight:700;margin-top:6px}
+.card .g{font-size:.78rem;color:var(--muted)}
+.qa-q{background:rgba(79,70,229,.07);border:1px solid var(--border);border-left:5px solid var(--brand);padding:6px 16px;border-radius:10px;margin:14px 0}
+.answer-key{background:rgba(22,163,74,.10);border:1px solid rgba(22,163,74,.4);border-left:5px solid var(--ok);padding:10px 16px;border-radius:10px;margin:14px 0}
+.mcq{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 16px;margin:10px 0}
+.mcq .mq{margin:2px 0 6px;font-size:1.02rem}
+.mcq p:last-child{margin:4px 0 2px;color:var(--muted)}
+.mcq:hover{border-color:var(--brand)}
+.pager{display:flex;justify-content:space-between;margin-top:26px;gap:12px}
+.pager a{flex:1;padding:12px 16px;border:1px solid var(--border);border-radius:12px;background:var(--card);text-decoration:none;color:var(--text)}
+.pager a:hover{border-color:var(--brand)}
+.pager .next{text-align:right}
+footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
+@media(max-width:860px){.layout{flex-direction:column}nav.side{position:static;width:100%;height:auto;max-height:280px}main{padding:18px}article{padding:6px 16px 20px}}
+@media print{nav.side,.topbar,.pager,button{display:none!important}main{padding:0;max-width:none}article{border:0;box-shadow:none}.hero{box-shadow:none}pre{white-space:pre-wrap}}
+</style><script>
+const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
+function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+</script></head><body>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="index.html">🏠 Home</a><h4>Overview</h4><a class="active" href="README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="class12/01-cpp-oop.html">💻 C++ and OOP</a><a href="class12/02-data-structures.html">🧱 Data Structures</a><a href="class12/03-database-sql.html">🗄️ Database and SQL</a><a href="class12/04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="class12/05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="class12/qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="class12/qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="class12/qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="class12/qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="class12/qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="2025-paper-solved.html">📝 2025 Paper Solved</a><a href="practice-questions.html">🎯 Practice Questions</a></nav>
+<main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
+<div class="hero"><h1>🏠 Start Here</h1><p>Overview</p></div>
+<article><h1>Bihar Board Computer Science: Study Material (Class 12 focus, Class 11 included)</h1>
+<p>Based on the Bihar Board syllabus and the Intermediate Annual Exam 2025 paper.</p>
+<h2>Files</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>class12/01-cpp-oop.md</code></td>
+<td>Unit 1: Programming in C++ (30 marks)</td>
+</tr>
+<tr>
+<td><code>class12/02-data-structures.md</code></td>
+<td>Unit 2: Data Structures (16 marks)</td>
+</tr>
+<tr>
+<td><code>class12/03-database-sql.md</code></td>
+<td>Unit 3: Database and SQL (8 marks)</td>
+</tr>
+<tr>
+<td><code>class12/04-boolean-algebra.md</code></td>
+<td>Unit 4: Boolean Algebra (8 marks)</td>
+</tr>
+<tr>
+<td><code>class12/05-networking.md</code></td>
+<td>Unit 5: Communication and Network Concepts (8 marks)</td>
+</tr>
+<tr>
+<td><code>class12/qa/unit1-cpp-qa.md</code> to <code>unit5-networking-qa.md</code></td>
+<td>Unit-wise questions and answers (short, long) and 30 MCQs with answer key per unit</td>
+</tr>
+<tr>
+<td><code>class11/class11-notes.md</code></td>
+<td>Class 11: Fundamentals, Methodology, C++ basics, Number systems</td>
+</tr>
+<tr>
+<td><code>2025-paper-solved.md</code></td>
+<td>2025 paper: MCQ answer key, short answers, long answers</td>
+</tr>
+<tr>
+<td><code>practice-questions.md</code></td>
+<td>Extra likely questions by unit</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam pattern (2025 paper)</h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Questions</th>
+<th>Attempt</th>
+<th>Marks each</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A: Objective (MCQ, OMR)</td>
+<td>70</td>
+<td>any 35</td>
+<td>1</td>
+<td>35</td>
+</tr>
+<tr>
+<td>B: Short answer</td>
+<td>20</td>
+<td>any 10</td>
+<td>2</td>
+<td>20</td>
+</tr>
+<tr>
+<td>B: Long answer</td>
+<td>6</td>
+<td>any 3</td>
+<td>5</td>
+<td>15</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>70</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Theory is 70 marks. Practical is 30 marks (programme 5, SQL 5, project 10, file 5, viva 5).
+Time: 3 hours 15 minutes, including 15 minutes of reading time.</p>
+<h2>Where the marks are</h2>
+<p>The 2025 paper is mixed. About 70 to 75% of questions come from Class 12 and 25 to 30% from Class 11 (basic C++, number systems, programming methodology). Study Class 11 C++ basics even for a Class 12 exam.</p>
+<p>Class 12 syllabus weightage: C++ 30, Data Structures 16, SQL 8, Boolean 8, Networks 8.</p>
+<h2>Strategy for a high score</h2>
+<ol>
+<li><strong>Section A: pick the 35 easiest.</strong> Only the first 35 answered are checked, so mark exactly 35. Do not answer more.</li>
+<li><strong>Section B short answers: write 2 to 4 lines each.</strong> Give a definition plus one example or point.</li>
+<li><strong>Long answers: pick the C++ programs.</strong> Stack with push/pop, 2D array, class programs and DBMS vs RDBMS appear often. Programs give reliable full marks if you practise them.</li>
+<li><strong>Practise these five programs until you can write them from memory:</strong>
+   - 2D array input and display or sum
+   - Stack using an array (push, pop, display)
+   - Queue using an array
+   - Class with data members and member functions
+   - Text or binary file read/write</li>
+<li><strong>Memorise the 15 SQL commands</strong> (see the SQL file). Practical marks come from here.</li>
+<li>Revise the MCQ key in <code>2025-paper-solved.md</code>. Bihar Board repeats many questions year after year.</li>
+</ol>
+<h2>Study plan (4 weeks)</h2>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>C++ OOP (classes, constructors, inheritance, file handling, pointers)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Data Structures, then SQL</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Boolean algebra, Networks, Class 11 notes</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Solve the 2025 paper, practice questions, then write the 5 programs from memory</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Note: the 2025 paper has a few typos in its options (for example Q1 and Q42). Notes on these are in the solved paper. Answers marked "likely" are my best judgment where the paper's wording is ambiguous. Verify them against your textbook and teacher.</p>
+</blockquote></article>
+<div class="pager"><span></span><a class="next" href="class12/01-cpp-oop.html">C++ and OOP →</a></div>
+<footer>Bihar Board Computer Science study material</footer></main></div></body></html>

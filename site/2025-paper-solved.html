@@ -1,0 +1,405 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2025 Paper Solved | Bihar Board CS</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--brand:#4f46e5;--brand2:#06b6d4;
+--border:#e5e7eb;--code:#0f172a;--codefg:#e2e8f0;--side:#111827;--sidefg:#cbd5e1;--ok:#16a34a;--warn:#f59e0b}
+[data-theme=dark]{--bg:#0b1020;--card:#141b2f;--text:#e5e7eb;--muted:#94a3b8;--border:#26304d;--side:#070b17}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.layout{display:flex;min-height:100vh}
+nav.side{width:290px;background:var(--side);color:var(--sidefg);position:sticky;top:0;height:100vh;overflow-y:auto;padding:22px 16px;flex-shrink:0}
+nav.side .logo{font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:4px}
+nav.side .sub{font-size:.8rem;color:#94a3b8;margin-bottom:18px}
+nav.side h4{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#64748b;margin:20px 8px 6px}
+nav.side a{display:block;padding:8px 12px;border-radius:8px;color:var(--sidefg);text-decoration:none;font-size:.92rem}
+nav.side a:hover{background:#1f2937;color:#fff}
+nav.side a.active{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-weight:600}
+main{flex:1;min-width:0;padding:34px 44px 70px;max-width:1050px;margin:0 auto}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:10px}
+button.theme{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 14px;border-radius:999px;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:18px;padding:28px 32px;margin-bottom:28px;box-shadow:0 10px 30px rgba(79,70,229,.25)}
+.hero h1{margin:0;font-size:2rem;color:#fff;border:0;padding:0}
+.hero p{margin:6px 0 0;opacity:.9}
+article{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:10px 34px 30px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+article h1{display:none}
+h2{margin-top:2.2rem;padding:10px 16px;border-left:6px solid var(--brand);background:linear-gradient(90deg,rgba(79,70,229,.10),transparent);border-radius:6px;font-size:1.4rem}
+h3{margin-top:1.8rem;color:var(--brand);font-size:1.15rem}
+h3::before{content:"▸ "}
+h4{margin-top:1.4rem}
+p strong:first-child{color:var(--brand)}
+a{color:var(--brand)}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:16px 0;font-size:.93rem;border:1px solid var(--border);border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+th{background:linear-gradient(90deg,var(--brand),#6366f1);color:#fff;text-align:left;padding:10px 12px;white-space:nowrap}
+td{padding:9px 12px;border-top:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:rgba(127,127,127,.06)}
+code{background:rgba(79,70,229,.10);color:var(--brand);padding:2px 6px;border-radius:5px;font-family:Consolas,"Fira Code",monospace;font-size:.9em}
+pre{background:var(--code);color:var(--codefg);padding:16px 18px;border-radius:12px;overflow-x:auto;position:relative;border:1px solid #1e293b}
+pre code{background:none;color:inherit;padding:0}
+pre::before{content:attr(data-lang);position:absolute;top:6px;right:12px;font-size:.7rem;color:#64748b;text-transform:uppercase}
+blockquote{margin:18px 0;padding:12px 18px;border-left:5px solid var(--warn);background:rgba(245,158,11,.12);border-radius:8px}
+blockquote p{margin:4px 0}
+hr{border:0;height:2px;background:linear-gradient(90deg,var(--brand),var(--brand2),transparent);margin:28px 0}
+ul,ol{padding-left:1.4rem}
+li{margin:3px 0}
+li::marker{color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:10px 0 26px}
+.card{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(79,70,229,.18);border-color:var(--brand)}
+.card .ic{font-size:1.8rem}
+.card .t{font-weight:700;margin-top:6px}
+.card .g{font-size:.78rem;color:var(--muted)}
+.qa-q{background:rgba(79,70,229,.07);border:1px solid var(--border);border-left:5px solid var(--brand);padding:6px 16px;border-radius:10px;margin:14px 0}
+.answer-key{background:rgba(22,163,74,.10);border:1px solid rgba(22,163,74,.4);border-left:5px solid var(--ok);padding:10px 16px;border-radius:10px;margin:14px 0}
+.mcq{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 16px;margin:10px 0}
+.mcq .mq{margin:2px 0 6px;font-size:1.02rem}
+.mcq p:last-child{margin:4px 0 2px;color:var(--muted)}
+.mcq:hover{border-color:var(--brand)}
+.pager{display:flex;justify-content:space-between;margin-top:26px;gap:12px}
+.pager a{flex:1;padding:12px 16px;border:1px solid var(--border);border-radius:12px;background:var(--card);text-decoration:none;color:var(--text)}
+.pager a:hover{border-color:var(--brand)}
+.pager .next{text-align:right}
+footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
+@media(max-width:860px){.layout{flex-direction:column}nav.side{position:static;width:100%;height:auto;max-height:280px}main{padding:18px}article{padding:6px 16px 20px}}
+@media print{nav.side,.topbar,.pager,button{display:none!important}main{padding:0;max-width:none}article{border:0;box-shadow:none}.hero{box-shadow:none}pre{white-space:pre-wrap}}
+</style><script>
+const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
+function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+</script></head><body>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="index.html">🏠 Home</a><h4>Overview</h4><a href="README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="class12/01-cpp-oop.html">💻 C++ and OOP</a><a href="class12/02-data-structures.html">🧱 Data Structures</a><a href="class12/03-database-sql.html">🗄️ Database and SQL</a><a href="class12/04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="class12/05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="class12/qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="class12/qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="class12/qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="class12/qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="class12/qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a class="active" href="2025-paper-solved.html">📝 2025 Paper Solved</a><a href="practice-questions.html">🎯 Practice Questions</a></nav>
+<main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
+<div class="hero"><h1>📝 2025 Paper Solved</h1><p>Practice</p></div>
+<article><h1>Intermediate Exam 2025: Computer Science (Solved)</h1>
+<p>Answers marked <strong>(likely)</strong> are ambiguous because of the paper's wording or typos. Check them with your teacher or textbook.</p>
+<h2>Section A: MCQ answer key</h2>
+<table>
+<thead>
+<tr>
+<th>Q</th>
+<th>Ans</th>
+<th>Q</th>
+<th>Ans</th>
+<th>Q</th>
+<th>Ans</th>
+<th>Q</th>
+<th>Ans</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>A or C (typo: "While" listed twice; keywords are lowercase, so <code>While</code> is not valid)</td>
+<td>2</td>
+<td>A (<code>//</code>)</td>
+<td>3</td>
+<td>C (Compiler)</td>
+<td>4</td>
+<td>B (Like)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>A (Rename is DDL)</td>
+<td>6</td>
+<td>D (Delete)</td>
+<td>7</td>
+<td>B (AB*CD/+)</td>
+<td>8</td>
+<td>B (Stack)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>B (Stack)</td>
+<td>10</td>
+<td>B (&amp;&amp;)</td>
+<td>11</td>
+<td>D (depends on compiler)</td>
+<td>12</td>
+<td>C (3: syntax, run-time, logical)</td>
+</tr>
+<tr>
+<td>13</td>
+<td>B (2: compile-time, run-time)</td>
+<td>14</td>
+<td>C (BCNF)</td>
+<td>15</td>
+<td>C (likely)</td>
+<td>16</td>
+<td>D (TCP and UDP)</td>
+</tr>
+<tr>
+<td>17</td>
+<td>B (Function &amp; Data) (likely)</td>
+<td>18</td>
+<td>C (<code>int 1;</code> is illegal)</td>
+<td>19</td>
+<td>A (Hashing)</td>
+<td>20</td>
+<td>D (Email service)</td>
+</tr>
+<tr>
+<td>21</td>
+<td>C (Array)</td>
+<td>22</td>
+<td>B (Modulus)</td>
+<td>23</td>
+<td>A (abc2)</td>
+<td>24</td>
+<td>D (hobby is an attribute)</td>
+</tr>
+<tr>
+<td>25</td>
+<td>A (Array)</td>
+<td>26</td>
+<td>A (int)</td>
+<td>27</td>
+<td>B (do-while)</td>
+<td>28</td>
+<td>A (True)</td>
+</tr>
+<tr>
+<td>29</td>
+<td>B (<code>\n</code>)</td>
+<td>30</td>
+<td>A (<code>++n</code>)</td>
+<td>31</td>
+<td>B (O(log n))</td>
+<td>32</td>
+<td>A (Traversal)</td>
+</tr>
+<tr>
+<td>33</td>
+<td>C (ABDECF)</td>
+<td>34</td>
+<td>B (Post Office Protocol)</td>
+<td>35</td>
+<td>C (7 layers)</td>
+<td>36</td>
+<td>C (Network device)</td>
+</tr>
+<tr>
+<td>37</td>
+<td>D (HTTP)</td>
+<td>38</td>
+<td>D (URL)</td>
+<td>39</td>
+<td>A (ARPANET)</td>
+<td>40</td>
+<td>B (Repeater)</td>
+</tr>
+<tr>
+<td>41</td>
+<td>D (All)</td>
+<td>42</td>
+<td>B (First_name) (likely)</td>
+<td>43</td>
+<td>C (ADL)</td>
+<td>44</td>
+<td>A (Create)</td>
+</tr>
+<tr>
+<td>45</td>
+<td>B (Update)</td>
+<td>46</td>
+<td>B (Quantity) (likely)</td>
+<td>47</td>
+<td>D (101)</td>
+<td>48</td>
+<td>A (<code>&lt;&lt;</code>)</td>
+</tr>
+<tr>
+<td>49</td>
+<td>A (1)</td>
+<td>50</td>
+<td>D (A)</td>
+<td>51</td>
+<td>D (<code>int array[10];</code>)</td>
+<td>52</td>
+<td>A (<code>;</code>)</td>
+</tr>
+<tr>
+<td>53</td>
+<td>C (<code>#</code>)</td>
+<td>54</td>
+<td>B (Stack)</td>
+<td>55</td>
+<td>B (Binary search)</td>
+<td>56</td>
+<td>A (LIFO)</td>
+</tr>
+<tr>
+<td>57</td>
+<td>A (Primary key)</td>
+<td>58</td>
+<td>B (Boolean)</td>
+<td>59</td>
+<td>B (Delete an existing table)</td>
+<td>60</td>
+<td>D (insert)</td>
+</tr>
+<tr>
+<td>61</td>
+<td>C (IF())</td>
+<td>62</td>
+<td>D (16)</td>
+<td>63</td>
+<td>B (Hub)</td>
+<td>64</td>
+<td>A (Data type)</td>
+</tr>
+<tr>
+<td>65</td>
+<td>B (Header file)</td>
+<td>66</td>
+<td>C (BCNF)</td>
+<td>67</td>
+<td>B (SQL)</td>
+<td>68</td>
+<td>B (From behind)</td>
+</tr>
+<tr>
+<td>69</td>
+<td>B (empty list)</td>
+<td>70</td>
+<td>D (21)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>Worked MCQ calculations</h3>
+<ul>
+<li><strong>Q7:</strong> A<em>B + C/D. Postfix: AB</em> then CD/ then + gives <code>AB*CD/+</code>.</li>
+<li><strong>Q33:</strong> Postfix DEBFCA. Root = A. Left subtree = D E B (root B, children D and E). Right subtree = F C (root C, left child F). Preorder = A B D E C F.</li>
+<li><strong>Q47:</strong> 5 in octal = 101 in 3-bit binary.</li>
+<li><strong>Q70:</strong> <code>7 9 3 + 4 / *</code> gives (9+3)=12, 12/4=3, 7×3=<strong>21</strong>.</li>
+</ul>
+<hr />
+<h2>Section B: Short answers (2 marks each)</h2>
+<ol>
+<li><strong>Wide Area Network (WAN):</strong> a network spanning a large geographical area such as cities, countries or continents. It connects many LANs using routers and telecom links. Example: the Internet.</li>
+<li><strong>DML (Data Manipulation Language):</strong> the SQL commands used to access and change data in tables: SELECT, INSERT, UPDATE, DELETE.</li>
+<li><strong>Boolean variable and constant:</strong> a Boolean variable holds only 0 or 1 and can change (A, B). Boolean constants are the fixed values 0 and 1.</li>
+<li><strong>Infix conversion:</strong> converting an expression with operators between operands (A+B) into postfix (AB+) or prefix (+AB) using a stack. Operators are kept on the stack by precedence, and operands go straight to the output.</li>
+<li><strong>Data types in C++:</strong> they tell the compiler the kind and size of data. Built-in: <code>char</code> (1 byte), <code>int</code> (2/4 bytes), <code>float</code> (4), <code>double</code> (8), <code>void</code>. Derived: array, pointer. User-defined: structure, class.</li>
+<li><strong>Database:</strong> an organised collection of related data stored so it can be easily accessed, managed and updated. Example: student records of a school.</li>
+<li><strong>Comments in C++:</strong> non-executable text that explains code. Single line: <code>// text</code>. Multi-line: <code>/* text */</code>. The compiler ignores them.</li>
+<li><strong>Boolean operators:</strong> AND (<code>.</code>) is 1 only when both inputs are 1. OR (<code>+</code>) is 1 when any input is 1. NOT (<code>'</code>) inverts the input.</li>
+<li><strong>Table:</strong> the basic storage object of a relational database. It organises data into rows (records) and columns (fields).</li>
+<li><strong>Voice mail:</strong> a computer-based system that records and stores spoken messages in a mailbox so the receiver can listen later.</li>
+<li><strong>Logic gate:</strong> an electronic circuit with one or more inputs and one output that performs a basic logical function (AND, OR, NOT, NAND, NOR).</li>
+<li><strong>Data file:</strong> a file on secondary storage that stores data permanently. Types: text file and binary file.</li>
+<li><strong>Linker:</strong> a program that joins object files and library routines into a single executable file.</li>
+<li><strong>E-R diagram:</strong> Entity-Relationship diagram. It shows entities (rectangles), attributes (ellipses) and relationships (diamonds) of a database design.</li>
+<li><strong>Private variable:</strong> a data member declared under <code>private</code> in a class. It can be accessed only by member functions of that class (data hiding).</li>
+<li><strong>Search engine:</strong> a program that searches the web for keywords and returns a ranked list of matching pages. Example: Google.</li>
+<li><strong>Header file:</strong> a file with declarations of predefined functions and classes (such as <code>iostream.h</code>), included using <code>#include</code>.</li>
+<li><strong>Data anomalies:</strong> problems caused by redundancy in a database: insertion anomaly, deletion anomaly and update anomaly. Normalisation removes them.</li>
+<li><strong>Template:</strong> a feature that lets one function or class work with any data type. Example: <code>template &lt;class T&gt; T big(T a, T b)</code>.</li>
+<li><strong>Inline function:</strong> a function declared with <code>inline</code>. The compiler replaces each call with the function code, saving call overhead. Best for small functions.</li>
+</ol>
+<hr />
+<h2>Section B: Long answers (5 marks each)</h2>
+<h3>Q21. Run-time error with two examples</h3>
+<p>A run-time error occurs while the programme is running, after successful compilation. It stops the programme abnormally.</p>
+<p><strong>Example 1: division by zero</strong></p>
+<pre data-lang="cpp"><code class="language-cpp">int a = 10, b = 0;
+cout &lt;&lt; a / b;      // run-time error
+</code></pre>
+<p><strong>Example 2: array index out of range / file not found</strong></p>
+<pre data-lang="cpp"><code class="language-cpp">int arr[5];
+arr[10] = 3;        // invalid memory access
+</code></pre>
+<p>Other causes: insufficient memory, opening a missing file, invalid input. (Syntax errors are found at compile time, and logical errors give wrong output with no error message.)</p>
+<h3>Q22. Two-dimensional array with a C++ programme</h3>
+<p>A two-dimensional array stores data as rows and columns (a matrix). Declaration: <code>int a[3][3];</code>. Elements are accessed as <code>a[row][col]</code>.</p>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
+int main() {
+    int a[3][3], i, j, sum = 0;
+    cout &lt;&lt; &quot;Enter 9 elements: &quot;;
+    for (i = 0; i &lt; 3; i++)
+        for (j = 0; j &lt; 3; j++) {
+            cin &gt;&gt; a[i][j];
+            sum += a[i][j];
+        }
+    cout &lt;&lt; &quot;Matrix:\n&quot;;
+    for (i = 0; i &lt; 3; i++) {
+        for (j = 0; j &lt; 3; j++) cout &lt;&lt; a[i][j] &lt;&lt; &quot; &quot;;
+        cout &lt;&lt; endl;
+    }
+    cout &lt;&lt; &quot;Sum = &quot; &lt;&lt; sum;
+    return 0;
+}
+</code></pre>
+<h3>Q23. Programme for "volume of a square" (a square has no volume; this is almost certainly a cube or a square-based solid)</h3>
+<p>Write both versions. This is the safe approach in the exam:</p>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
+int main() {
+    float side, volume;
+    cout &lt;&lt; &quot;Enter side: &quot;;
+    cin &gt;&gt; side;
+    volume = side * side * side;      // volume of a cube
+    cout &lt;&lt; &quot;Volume = &quot; &lt;&lt; volume;
+    return 0;
+}
+</code></pre>
+<p>Add a note: "Area of the square = side × side." Also show the class-based version if you have time.</p>
+<h3>Q24. DBMS vs RDBMS</h3>
+<table>
+<thead>
+<tr>
+<th>Basis</th>
+<th>DBMS</th>
+<th>RDBMS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Storage</td>
+<td>Files</td>
+<td>Tables (relations)</td>
+</tr>
+<tr>
+<td>Relationships</td>
+<td>Not maintained</td>
+<td>Maintained by keys</td>
+</tr>
+<tr>
+<td>Normalisation</td>
+<td>Not supported</td>
+<td>Supported</td>
+</tr>
+<tr>
+<td>Users</td>
+<td>Usually single</td>
+<td>Multiple</td>
+</tr>
+<tr>
+<td>Security</td>
+<td>Lower</td>
+<td>Higher</td>
+</tr>
+<tr>
+<td>Data volume</td>
+<td>Small</td>
+<td>Large</td>
+</tr>
+<tr>
+<td>Examples</td>
+<td>File systems</td>
+<td>MySQL, Oracle</td>
+</tr>
+</tbody>
+</table>
+<h3>Q25. Languages in a DBMS</h3>
+<ul>
+<li><strong>DDL:</strong> defines structure. CREATE, ALTER, DROP, RENAME, TRUNCATE.</li>
+<li><strong>DML:</strong> manipulates data. SELECT, INSERT, UPDATE, DELETE.</li>
+<li><strong>DCL:</strong> controls access. GRANT, REVOKE.</li>
+<li><strong>TCL:</strong> manages transactions. COMMIT, ROLLBACK, SAVEPOINT.</li>
+</ul>
+<h3>Q26. Stack using an array with push and pop</h3>
+<p>Use the full programme in <code>class12/02-data-structures.md</code> (section "Stack using an array").</p></article>
+<div class="pager"><a href="class11/class11-notes.html">← Class 11 Notes</a><a class="next" href="practice-questions.html">Practice Questions →</a></div>
+<footer>Bihar Board Computer Science study material</footer></main></div></body></html>

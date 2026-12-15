@@ -1,0 +1,384 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit 5: Networking Q&amp;A | Bihar Board CS</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--brand:#4f46e5;--brand2:#06b6d4;
+--border:#e5e7eb;--code:#0f172a;--codefg:#e2e8f0;--side:#111827;--sidefg:#cbd5e1;--ok:#16a34a;--warn:#f59e0b}
+[data-theme=dark]{--bg:#0b1020;--card:#141b2f;--text:#e5e7eb;--muted:#94a3b8;--border:#26304d;--side:#070b17}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.layout{display:flex;min-height:100vh}
+nav.side{width:290px;background:var(--side);color:var(--sidefg);position:sticky;top:0;height:100vh;overflow-y:auto;padding:22px 16px;flex-shrink:0}
+nav.side .logo{font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:4px}
+nav.side .sub{font-size:.8rem;color:#94a3b8;margin-bottom:18px}
+nav.side h4{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#64748b;margin:20px 8px 6px}
+nav.side a{display:block;padding:8px 12px;border-radius:8px;color:var(--sidefg);text-decoration:none;font-size:.92rem}
+nav.side a:hover{background:#1f2937;color:#fff}
+nav.side a.active{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-weight:600}
+main{flex:1;min-width:0;padding:34px 44px 70px;max-width:1050px;margin:0 auto}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:10px}
+button.theme{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 14px;border-radius:999px;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:18px;padding:28px 32px;margin-bottom:28px;box-shadow:0 10px 30px rgba(79,70,229,.25)}
+.hero h1{margin:0;font-size:2rem;color:#fff;border:0;padding:0}
+.hero p{margin:6px 0 0;opacity:.9}
+article{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:10px 34px 30px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+article h1{display:none}
+h2{margin-top:2.2rem;padding:10px 16px;border-left:6px solid var(--brand);background:linear-gradient(90deg,rgba(79,70,229,.10),transparent);border-radius:6px;font-size:1.4rem}
+h3{margin-top:1.8rem;color:var(--brand);font-size:1.15rem}
+h3::before{content:"▸ "}
+h4{margin-top:1.4rem}
+p strong:first-child{color:var(--brand)}
+a{color:var(--brand)}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:16px 0;font-size:.93rem;border:1px solid var(--border);border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+th{background:linear-gradient(90deg,var(--brand),#6366f1);color:#fff;text-align:left;padding:10px 12px;white-space:nowrap}
+td{padding:9px 12px;border-top:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:rgba(127,127,127,.06)}
+code{background:rgba(79,70,229,.10);color:var(--brand);padding:2px 6px;border-radius:5px;font-family:Consolas,"Fira Code",monospace;font-size:.9em}
+pre{background:var(--code);color:var(--codefg);padding:16px 18px;border-radius:12px;overflow-x:auto;position:relative;border:1px solid #1e293b}
+pre code{background:none;color:inherit;padding:0}
+pre::before{content:attr(data-lang);position:absolute;top:6px;right:12px;font-size:.7rem;color:#64748b;text-transform:uppercase}
+blockquote{margin:18px 0;padding:12px 18px;border-left:5px solid var(--warn);background:rgba(245,158,11,.12);border-radius:8px}
+blockquote p{margin:4px 0}
+hr{border:0;height:2px;background:linear-gradient(90deg,var(--brand),var(--brand2),transparent);margin:28px 0}
+ul,ol{padding-left:1.4rem}
+li{margin:3px 0}
+li::marker{color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:10px 0 26px}
+.card{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(79,70,229,.18);border-color:var(--brand)}
+.card .ic{font-size:1.8rem}
+.card .t{font-weight:700;margin-top:6px}
+.card .g{font-size:.78rem;color:var(--muted)}
+.qa-q{background:rgba(79,70,229,.07);border:1px solid var(--border);border-left:5px solid var(--brand);padding:6px 16px;border-radius:10px;margin:14px 0}
+.answer-key{background:rgba(22,163,74,.10);border:1px solid rgba(22,163,74,.4);border-left:5px solid var(--ok);padding:10px 16px;border-radius:10px;margin:14px 0}
+.mcq{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 16px;margin:10px 0}
+.mcq .mq{margin:2px 0 6px;font-size:1.02rem}
+.mcq p:last-child{margin:4px 0 2px;color:var(--muted)}
+.mcq:hover{border-color:var(--brand)}
+.pager{display:flex;justify-content:space-between;margin-top:26px;gap:12px}
+.pager a{flex:1;padding:12px 16px;border:1px solid var(--border);border-radius:12px;background:var(--card);text-decoration:none;color:var(--text)}
+.pager a:hover{border-color:var(--brand)}
+.pager .next{text-align:right}
+footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
+@media(max-width:860px){.layout{flex-direction:column}nav.side{position:static;width:100%;height:auto;max-height:280px}main{padding:18px}article{padding:6px 16px 20px}}
+@media print{nav.side,.topbar,.pager,button{display:none!important}main{padding:0;max-width:none}article{border:0;box-shadow:none}.hero{box-shadow:none}pre{white-space:pre-wrap}}
+</style><script>
+const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
+function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+</script></head><body>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../../index.html">🏠 Home</a><h4>Overview</h4><a href="../../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../01-cpp-oop.html">💻 C++ and OOP</a><a href="../02-data-structures.html">🧱 Data Structures</a><a href="../03-database-sql.html">🗄️ Database and SQL</a><a href="../04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a class="active" href="unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../../practice-questions.html">🎯 Practice Questions</a></nav>
+<main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
+<div class="hero"><h1>❓ Unit 5: Networking Q&amp;A</h1><p>Class 12 Questions</p></div>
+<article><h1>Unit 5: Communication and Network Concepts: Questions and Answers</h1>
+<h2>Part A: Short Questions (2 marks)</h2>
+<div class="qa-q"><p><strong>1. What is a computer network?</strong>
+Two or more computers connected together to share data and resources.</p></div>
+<div class="qa-q"><p><strong>2. What is a LAN?</strong>
+Local Area Network. It covers a small area like a room, school or office.</p></div>
+<div class="qa-q"><p><strong>3. What is a MAN?</strong>
+Metropolitan Area Network. It covers a city.</p></div>
+<div class="qa-q"><p><strong>4. What is a WAN?</strong>
+Wide Area Network. It covers a large area like countries. The Internet is the biggest WAN.</p></div>
+<div class="qa-q"><p><strong>5. What is ARPANET?</strong>
+The first computer network (1969), made by the US Department of Defence. It first used TCP/IP.</p></div>
+<div class="qa-q"><p><strong>6. What is bandwidth?</strong>
+The range of frequencies a channel can carry. It decides how much data can pass. Unit: Hz, KHz, MHz.</p></div>
+<div class="qa-q"><p><strong>7. What is the data transfer rate?</strong>
+The amount of data sent per second. Units: bps, kbps, Mbps, Gbps.</p></div>
+<div class="qa-q"><p><strong>8. What is a modem?</strong>
+A device that converts digital data to analog signals (modulation) and back (demodulation) so data can travel over telephone lines.</p></div>
+<div class="qa-q"><p><strong>9. What is a hub?</strong>
+A network device that connects many computers and sends incoming data to all of them.</p></div>
+<div class="qa-q"><p><strong>10. What is a switch?</strong>
+A device that connects computers and sends data only to the computer it is meant for.</p></div>
+<div class="qa-q"><p><strong>11. What is a repeater?</strong>
+A device that boosts a weak signal so it can travel farther.</p></div>
+<div class="qa-q"><p><strong>12. What is a router?</strong>
+A device that sends data between different networks and finds the best path.</p></div>
+<div class="qa-q"><p><strong>13. What is a gateway?</strong>
+A device that connects two networks that use different protocols.</p></div>
+<div class="qa-q"><p><strong>14. What is a protocol?</strong>
+A set of rules for communication between computers.</p></div>
+<div class="qa-q"><p><strong>15. What is TCP/IP?</strong>
+The main set of protocols of the Internet. TCP splits data into packets and checks delivery. IP gives addresses and routes packets.</p></div>
+<div class="qa-q"><p><strong>16. What is HTTP?</strong>
+Hyper Text Transfer Protocol. It is used to browse web pages.</p></div>
+<div class="qa-q"><p><strong>17. What is FTP?</strong>
+File Transfer Protocol. It is used to send files between computers.</p></div>
+<div class="qa-q"><p><strong>18. What is a URL?</strong>
+Uniform Resource Locator. It is the address of a web page. Example: <code>http://www.example.com</code>.</p></div>
+<div class="qa-q"><p><strong>19. What is a web browser?</strong>
+Software used to view web pages. Examples: Chrome, Firefox.</p></div>
+<div class="qa-q"><p><strong>20. What is a search engine?</strong>
+A website that searches the web for words you type and shows matching pages. Example: Google.</p></div>
+<div class="qa-q"><p><strong>21. What is web hosting?</strong>
+A service that stores a website on a server so everyone can see it on the Internet.</p></div>
+<div class="qa-q"><p><strong>22. What is voice mail?</strong>
+A system that stores spoken messages so the receiver can listen to them later.</p></div>
+<div class="qa-q"><p><strong>23. What is a firewall?</strong>
+Software or hardware that checks network traffic and blocks unwanted access.</p></div>
+<div class="qa-q"><p><strong>24. What is a virus?</strong>
+A harmful program that copies itself and damages files.</p></div>
+<div class="qa-q"><p><strong>25. What is hacking?</strong>
+Getting into a computer system without permission.</p></div>
+<div class="qa-q"><p><strong>26. What are cookies?</strong>
+Small files saved by a website on your computer to remember your details.</p></div>
+<div class="qa-q"><p><strong>27. What is cyber law?</strong>
+Laws about computers and the Internet, such as the IT Act 2000 in India.</p></div>
+<div class="qa-q"><p><strong>28. What is HTML?</strong>
+Hyper Text Markup Language. It is used to make web pages.</p></div>
+<hr />
+<h2>Part B: Long Questions (5 marks)</h2>
+<h3>Q1. What is a network topology? Explain bus, star and tree topology.</h3>
+<p>Topology is the way computers are arranged and connected in a network.</p>
+<ul>
+<li><strong>Bus:</strong> all computers are connected to one main cable.
+  Good: cheap, easy. Bad: if the main cable breaks, the whole network stops.</li>
+<li><strong>Star:</strong> every computer is connected to a central hub or switch.
+  Good: easy to add or fix a computer. Bad: if the hub fails, all stops.</li>
+<li><strong>Tree:</strong> several star networks are joined to a main bus in layers.
+  Good: easy to extend. Bad: depends on the root and main cable.</li>
+</ul>
+<h3>Q2. Explain the network devices.</h3>
+<table>
+<thead>
+<tr>
+<th>Device</th>
+<th>Work</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Modem</td>
+<td>Digital ↔ analog conversion</td>
+</tr>
+<tr>
+<td>RJ45</td>
+<td>Connector for network cable</td>
+</tr>
+<tr>
+<td>Ethernet card</td>
+<td>Connects a computer to a LAN</td>
+</tr>
+<tr>
+<td>Hub</td>
+<td>Sends data to all computers</td>
+</tr>
+<tr>
+<td>Switch</td>
+<td>Sends data to the right computer only</td>
+</tr>
+<tr>
+<td>Repeater</td>
+<td>Boosts weak signals</td>
+</tr>
+<tr>
+<td>Router</td>
+<td>Joins different networks</td>
+</tr>
+<tr>
+<td>Gateway</td>
+<td>Joins networks with different protocols</td>
+</tr>
+</tbody>
+</table>
+<h3>Q3. Explain the transmission media.</h3>
+<p><strong>Wired:</strong>
+- <strong>Twisted pair cable:</strong> two copper wires twisted together. Cheap, used in LANs and phones.
+- <strong>Coaxial cable:</strong> a copper core with shielding. Used in cable TV.
+- <strong>Optical fibre:</strong> thin glass strands carrying light. Very fast and free from interference.</p>
+<p><strong>Wireless:</strong>
+- <strong>Radio waves:</strong> travel in all directions. Used in radio and Wi-Fi.
+- <strong>Microwave:</strong> straight-line, used between towers.
+- <strong>Satellite:</strong> signals sent to and from a satellite, covering large areas.
+- <strong>Infrared:</strong> short distance, line of sight (TV remote).</p>
+<h3>Q4. Explain the types of networks (LAN, MAN, WAN) with differences.</h3>
+<table>
+<thead>
+<tr>
+<th>Basis</th>
+<th>LAN</th>
+<th>MAN</th>
+<th>WAN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Area</td>
+<td>Room or building</td>
+<td>City</td>
+<td>Country or world</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>High</td>
+<td>Medium</td>
+<td>Lower</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Low</td>
+<td>Medium</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>School lab</td>
+<td>Cable TV network of a city</td>
+<td>The Internet</td>
+</tr>
+</tbody>
+</table>
+<h3>Q5. Explain the OSI model.</h3>
+<p>OSI has <strong>7 layers</strong>, from top to bottom:
+1. Application: user services (email, web).
+2. Presentation: format, encryption.
+3. Session: starts and ends sessions.
+4. Transport: end-to-end delivery (TCP, UDP).
+5. Network: addressing and routing (IP).
+6. Data Link: error-free transfer between neighbouring devices.
+7. Physical: cables and electrical signals.</p>
+<h3>Q6. What are the network security threats? How can we prevent them?</h3>
+<p><strong>Threats:</strong> viruses, hacking, denial of service, back-door entry, unwanted cookies.
+<strong>Prevention:</strong>
+- Use antivirus software and update it.
+- Use a firewall.
+- Use strong passwords.
+- Do not open unknown emails or links.
+- Take regular backups.
+- Follow cyber laws.</p>
+<h3>Q7. Write short notes on Internet services: email, chat, video conferencing.</h3>
+<ul>
+<li><strong>Email:</strong> sends messages electronically. Uses SMTP to send and POP to receive.</li>
+<li><strong>Chat:</strong> real-time text messages between people.</li>
+<li><strong>Video conferencing:</strong> people at different places talk and see each other live.</li>
+<li><strong>SMS:</strong> short text message on mobile phones.</li>
+</ul>
+<hr />
+<h2>Part C: Objective Questions (MCQ)</h2>
+<div class="mcq">
+<p class="mq"><strong>1. The first network was:</strong></p>
+<p><strong>(A)</strong> Internet &nbsp;&nbsp; <strong>(B)</strong> ARPANET &nbsp;&nbsp; <strong>(C)</strong> Ethernet &nbsp;&nbsp; <strong>(D)</strong> Intranet</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>2. LAN covers:</strong></p>
+<p><strong>(A)</strong> a country &nbsp;&nbsp; <strong>(B)</strong> a city &nbsp;&nbsp; <strong>(C)</strong> a small area &nbsp;&nbsp; <strong>(D)</strong> the world</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>3. The Internet is an example of:</strong></p>
+<p><strong>(A)</strong> LAN &nbsp;&nbsp; <strong>(B)</strong> MAN &nbsp;&nbsp; <strong>(C)</strong> WAN &nbsp;&nbsp; <strong>(D)</strong> PAN</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>4. A modem converts:</strong></p>
+<p><strong>(A)</strong> text to image &nbsp;&nbsp; <strong>(B)</strong> digital to analog and back &nbsp;&nbsp; <strong>(C)</strong> video to audio &nbsp;&nbsp; <strong>(D)</strong> file to folder</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>5. A device that sends data to all ports:</strong></p>
+<p><strong>(A)</strong> switch &nbsp;&nbsp; <strong>(B)</strong> hub &nbsp;&nbsp; <strong>(C)</strong> router &nbsp;&nbsp; <strong>(D)</strong> gateway</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>6. A device that sends data only to the intended port:</strong></p>
+<p><strong>(A)</strong> hub &nbsp;&nbsp; <strong>(B)</strong> switch &nbsp;&nbsp; <strong>(C)</strong> repeater &nbsp;&nbsp; <strong>(D)</strong> modem</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>7. A device that boosts a weak signal:</strong></p>
+<p><strong>(A)</strong> modem &nbsp;&nbsp; <strong>(B)</strong> repeater &nbsp;&nbsp; <strong>(C)</strong> hub &nbsp;&nbsp; <strong>(D)</strong> bridge</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>8. A device that joins different networks and chooses the path:</strong></p>
+<p><strong>(A)</strong> hub &nbsp;&nbsp; <strong>(B)</strong> router &nbsp;&nbsp; <strong>(C)</strong> repeater &nbsp;&nbsp; <strong>(D)</strong> modem</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>9. A device that joins networks with different protocols:</strong></p>
+<p><strong>(A)</strong> hub &nbsp;&nbsp; <strong>(B)</strong> repeater &nbsp;&nbsp; <strong>(C)</strong> gateway &nbsp;&nbsp; <strong>(D)</strong> switch</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>10. RJ45 is a:</strong></p>
+<p><strong>(A)</strong> cable connector &nbsp;&nbsp; <strong>(B)</strong> protocol &nbsp;&nbsp; <strong>(C)</strong> software &nbsp;&nbsp; <strong>(D)</strong> browser</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>11. Which topology uses a central hub?</strong></p>
+<p><strong>(A)</strong> bus &nbsp;&nbsp; <strong>(B)</strong> star &nbsp;&nbsp; <strong>(C)</strong> ring only &nbsp;&nbsp; <strong>(D)</strong> none</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>12. In which topology does one cable failure stop the whole network?</strong></p>
+<p><strong>(A)</strong> star &nbsp;&nbsp; <strong>(B)</strong> bus &nbsp;&nbsp; <strong>(C)</strong> tree &nbsp;&nbsp; <strong>(D)</strong> all</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>13. The number of layers in the OSI model:</strong></p>
+<p><strong>(A)</strong> 4 &nbsp;&nbsp; <strong>(B)</strong> 5 &nbsp;&nbsp; <strong>(C)</strong> 7 &nbsp;&nbsp; <strong>(D)</strong> 9</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>14. TCP works at the:</strong></p>
+<p><strong>(A)</strong> Application layer &nbsp;&nbsp; <strong>(B)</strong> Transport layer &nbsp;&nbsp; <strong>(C)</strong> Physical layer &nbsp;&nbsp; <strong>(D)</strong> Session layer</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>15. HTTP is used for:</strong></p>
+<p><strong>(A)</strong> email &nbsp;&nbsp; <strong>(B)</strong> browsing web pages &nbsp;&nbsp; <strong>(C)</strong> file transfer &nbsp;&nbsp; <strong>(D)</strong> chat</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>16. FTP is used for:</strong></p>
+<p><strong>(A)</strong> browsing &nbsp;&nbsp; <strong>(B)</strong> transferring files &nbsp;&nbsp; <strong>(C)</strong> sending email &nbsp;&nbsp; <strong>(D)</strong> video calls</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>17. SMTP is used for:</strong></p>
+<p><strong>(A)</strong> sending email &nbsp;&nbsp; <strong>(B)</strong> receiving email &nbsp;&nbsp; <strong>(C)</strong> file transfer &nbsp;&nbsp; <strong>(D)</strong> remote login</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>18. POP stands for:</strong></p>
+<p><strong>(A)</strong> Pre Office Protocol &nbsp;&nbsp; <strong>(B)</strong> Post Office Protocol &nbsp;&nbsp; <strong>(C)</strong> Public Office Protocol &nbsp;&nbsp; <strong>(D)</strong> Point of Protocol</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>19. Telnet is used for:</strong></p>
+<p><strong>(A)</strong> remote login &nbsp;&nbsp; <strong>(B)</strong> email &nbsp;&nbsp; <strong>(C)</strong> browsing &nbsp;&nbsp; <strong>(D)</strong> printing</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>20. URL stands for:</strong></p>
+<p><strong>(A)</strong> Uniform Resource Locator &nbsp;&nbsp; <strong>(B)</strong> Unique Resource Link &nbsp;&nbsp; <strong>(C)</strong> Universal Reader Link &nbsp;&nbsp; <strong>(D)</strong> User Resource Locator</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>21. HTML is used to:</strong></p>
+<p><strong>(A)</strong> create web pages &nbsp;&nbsp; <strong>(B)</strong> send email &nbsp;&nbsp; <strong>(C)</strong> transfer files &nbsp;&nbsp; <strong>(D)</strong> store data</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>22. The fastest transmission medium is:</strong></p>
+<p><strong>(A)</strong> twisted pair &nbsp;&nbsp; <strong>(B)</strong> coaxial &nbsp;&nbsp; <strong>(C)</strong> optical fibre &nbsp;&nbsp; <strong>(D)</strong> infrared</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>23. The unit of data transfer rate:</strong></p>
+<p><strong>(A)</strong> Hz &nbsp;&nbsp; <strong>(B)</strong> bps &nbsp;&nbsp; <strong>(C)</strong> volt &nbsp;&nbsp; <strong>(D)</strong> byte</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>24. A program that blocks unauthorised network access:</strong></p>
+<p><strong>(A)</strong> virus &nbsp;&nbsp; <strong>(B)</strong> firewall &nbsp;&nbsp; <strong>(C)</strong> cookie &nbsp;&nbsp; <strong>(D)</strong> browser</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>25. Unauthorised access to a computer is:</strong></p>
+<p><strong>(A)</strong> browsing &nbsp;&nbsp; <strong>(B)</strong> hacking &nbsp;&nbsp; <strong>(C)</strong> chatting &nbsp;&nbsp; <strong>(D)</strong> hosting</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>26. A small file stored by a website on your computer:</strong></p>
+<p><strong>(A)</strong> cookie &nbsp;&nbsp; <strong>(B)</strong> virus &nbsp;&nbsp; <strong>(C)</strong> firewall &nbsp;&nbsp; <strong>(D)</strong> router</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>27. Google is a:</strong></p>
+<p><strong>(A)</strong> search engine &nbsp;&nbsp; <strong>(B)</strong> protocol &nbsp;&nbsp; <strong>(C)</strong> network &nbsp;&nbsp; <strong>(D)</strong> topology</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>28. www.rediffmail.com is:</strong></p>
+<p><strong>(A)</strong> a file &nbsp;&nbsp; <strong>(B)</strong> a network &nbsp;&nbsp; <strong>(C)</strong> an email service &nbsp;&nbsp; <strong>(D)</strong> a topology</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>29. The IT Act 2000 is a:</strong></p>
+<p><strong>(A)</strong> cyber law &nbsp;&nbsp; <strong>(B)</strong> hardware rule &nbsp;&nbsp; <strong>(C)</strong> protocol &nbsp;&nbsp; <strong>(D)</strong> topology</p>
+</div>
+<div class="mcq">
+<p class="mq"><strong>30. GSM and CDMA are used in:</strong></p>
+<p><strong>(A)</strong> wired networks &nbsp;&nbsp; <strong>(B)</strong> mobile communication &nbsp;&nbsp; <strong>(C)</strong> printers &nbsp;&nbsp; <strong>(D)</strong> disks</p>
+</div>
+<h3>Answer Key</h3>
+<div class="answer-key"><p>1-B, 2-C, 3-C, 4-B, 5-B, 6-B, 7-B, 8-B, 9-C, 10-A,
+11-B, 12-B, 13-C, 14-B, 15-B, 16-B, 17-A, 18-B, 19-A, 20-A,
+21-A, 22-C, 23-B, 24-B, 25-B, 26-A, 27-A, 28-C, 29-A, 30-B</p></div></article>
+<div class="pager"><a href="unit4-boolean-algebra-qa.html">← Unit 4: Boolean Q&amp;A</a><a class="next" href="../../class11/class11-notes.html">Class 11 Notes →</a></div>
+<footer>Bihar Board Computer Science study material</footer></main></div></body></html>

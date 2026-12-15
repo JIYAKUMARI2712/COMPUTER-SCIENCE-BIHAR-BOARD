@@ -1,0 +1,357 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Structures | Bihar Board CS</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--brand:#4f46e5;--brand2:#06b6d4;
+--border:#e5e7eb;--code:#0f172a;--codefg:#e2e8f0;--side:#111827;--sidefg:#cbd5e1;--ok:#16a34a;--warn:#f59e0b}
+[data-theme=dark]{--bg:#0b1020;--card:#141b2f;--text:#e5e7eb;--muted:#94a3b8;--border:#26304d;--side:#070b17}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.layout{display:flex;min-height:100vh}
+nav.side{width:290px;background:var(--side);color:var(--sidefg);position:sticky;top:0;height:100vh;overflow-y:auto;padding:22px 16px;flex-shrink:0}
+nav.side .logo{font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:4px}
+nav.side .sub{font-size:.8rem;color:#94a3b8;margin-bottom:18px}
+nav.side h4{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#64748b;margin:20px 8px 6px}
+nav.side a{display:block;padding:8px 12px;border-radius:8px;color:var(--sidefg);text-decoration:none;font-size:.92rem}
+nav.side a:hover{background:#1f2937;color:#fff}
+nav.side a.active{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-weight:600}
+main{flex:1;min-width:0;padding:34px 44px 70px;max-width:1050px;margin:0 auto}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:10px}
+button.theme{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 14px;border-radius:999px;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:18px;padding:28px 32px;margin-bottom:28px;box-shadow:0 10px 30px rgba(79,70,229,.25)}
+.hero h1{margin:0;font-size:2rem;color:#fff;border:0;padding:0}
+.hero p{margin:6px 0 0;opacity:.9}
+article{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:10px 34px 30px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+article h1{display:none}
+h2{margin-top:2.2rem;padding:10px 16px;border-left:6px solid var(--brand);background:linear-gradient(90deg,rgba(79,70,229,.10),transparent);border-radius:6px;font-size:1.4rem}
+h3{margin-top:1.8rem;color:var(--brand);font-size:1.15rem}
+h3::before{content:"▸ "}
+h4{margin-top:1.4rem}
+p strong:first-child{color:var(--brand)}
+a{color:var(--brand)}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:16px 0;font-size:.93rem;border:1px solid var(--border);border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+th{background:linear-gradient(90deg,var(--brand),#6366f1);color:#fff;text-align:left;padding:10px 12px;white-space:nowrap}
+td{padding:9px 12px;border-top:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:rgba(127,127,127,.06)}
+code{background:rgba(79,70,229,.10);color:var(--brand);padding:2px 6px;border-radius:5px;font-family:Consolas,"Fira Code",monospace;font-size:.9em}
+pre{background:var(--code);color:var(--codefg);padding:16px 18px;border-radius:12px;overflow-x:auto;position:relative;border:1px solid #1e293b}
+pre code{background:none;color:inherit;padding:0}
+pre::before{content:attr(data-lang);position:absolute;top:6px;right:12px;font-size:.7rem;color:#64748b;text-transform:uppercase}
+blockquote{margin:18px 0;padding:12px 18px;border-left:5px solid var(--warn);background:rgba(245,158,11,.12);border-radius:8px}
+blockquote p{margin:4px 0}
+hr{border:0;height:2px;background:linear-gradient(90deg,var(--brand),var(--brand2),transparent);margin:28px 0}
+ul,ol{padding-left:1.4rem}
+li{margin:3px 0}
+li::marker{color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:10px 0 26px}
+.card{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(79,70,229,.18);border-color:var(--brand)}
+.card .ic{font-size:1.8rem}
+.card .t{font-weight:700;margin-top:6px}
+.card .g{font-size:.78rem;color:var(--muted)}
+.qa-q{background:rgba(79,70,229,.07);border:1px solid var(--border);border-left:5px solid var(--brand);padding:6px 16px;border-radius:10px;margin:14px 0}
+.answer-key{background:rgba(22,163,74,.10);border:1px solid rgba(22,163,74,.4);border-left:5px solid var(--ok);padding:10px 16px;border-radius:10px;margin:14px 0}
+.mcq{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 16px;margin:10px 0}
+.mcq .mq{margin:2px 0 6px;font-size:1.02rem}
+.mcq p:last-child{margin:4px 0 2px;color:var(--muted)}
+.mcq:hover{border-color:var(--brand)}
+.pager{display:flex;justify-content:space-between;margin-top:26px;gap:12px}
+.pager a{flex:1;padding:12px 16px;border:1px solid var(--border);border-radius:12px;background:var(--card);text-decoration:none;color:var(--text)}
+.pager a:hover{border-color:var(--brand)}
+.pager .next{text-align:right}
+footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
+@media(max-width:860px){.layout{flex-direction:column}nav.side{position:static;width:100%;height:auto;max-height:280px}main{padding:18px}article{padding:6px 16px 20px}}
+@media print{nav.side,.topbar,.pager,button{display:none!important}main{padding:0;max-width:none}article{border:0;box-shadow:none}.hero{box-shadow:none}pre{white-space:pre-wrap}}
+</style><script>
+const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
+function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+</script></head><body>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="01-cpp-oop.html">💻 C++ and OOP</a><a class="active" href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
+<main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
+<div class="hero"><h1>🧱 Data Structures</h1><p>Class 12 Notes</p></div>
+<article><h1>Unit 2: Data Structures (16 marks)</h1>
+<p>A <strong>data structure</strong> is a way of organizing data in memory for efficient use.
+- <strong>Linear:</strong> array, stack, queue, linked list.
+- <strong>Non-linear:</strong> tree, graph.</p>
+<h2>1. Arrays</h2>
+<p><strong>One-dimensional array:</strong> <code>int a[10];</code> Elements are stored in contiguous memory.
+Address of <code>a[i] = Base + i * size</code> (when the lower bound is 0).</p>
+<p><strong>Two-dimensional array:</strong> <code>int m[3][4];</code>
+- Row-major: <code>Addr(m[i][j]) = Base + (i * COLS + j) * size</code>
+- Column-major: <code>Addr(m[i][j]) = Base + (j * ROWS + i) * size</code></p>
+<p><strong>Operations:</strong> traversal, searching, insertion, deletion, sorting, merging.</p>
+<h3>Linear search: O(n)</h3>
+<pre data-lang="cpp"><code class="language-cpp">int linear(int a[], int n, int key) {
+    for (int i = 0; i &lt; n; i++)
+        if (a[i] == key) return i;
+    return -1;
+}
+</code></pre>
+<h3>Binary search: O(log n), array must be sorted</h3>
+<pre data-lang="cpp"><code class="language-cpp">int binary(int a[], int n, int key) {
+    int low = 0, high = n - 1;
+    while (low &lt;= high) {
+        int mid = (low + high) / 2;
+        if (a[mid] == key) return mid;
+        else if (key &lt; a[mid]) high = mid - 1;
+        else low = mid + 1;
+    }
+    return -1;
+}
+</code></pre>
+<h3>Sorting</h3>
+<p><strong>Bubble sort</strong> compares adjacent pairs and swaps them. Complexity O(n²).</p>
+<pre data-lang="cpp"><code class="language-cpp">for (int i = 0; i &lt; n - 1; i++)
+    for (int j = 0; j &lt; n - 1 - i; j++)
+        if (a[j] &gt; a[j+1]) { int t = a[j]; a[j] = a[j+1]; a[j+1] = t; }
+</code></pre>
+<p><strong>Selection sort</strong> finds the minimum and puts it in place each pass.</p>
+<pre data-lang="cpp"><code class="language-cpp">for (int i = 0; i &lt; n - 1; i++) {
+    int min = i;
+    for (int j = i + 1; j &lt; n; j++) if (a[j] &lt; a[min]) min = j;
+    int t = a[i]; a[i] = a[min]; a[min] = t;
+}
+</code></pre>
+<p><strong>Insertion sort</strong> inserts each element into its place in the sorted part.</p>
+<pre data-lang="cpp"><code class="language-cpp">for (int i = 1; i &lt; n; i++) {
+    int key = a[i], j = i - 1;
+    while (j &gt;= 0 &amp;&amp; a[j] &gt; key) { a[j+1] = a[j]; j--; }
+    a[j+1] = key;
+}
+</code></pre>
+<h3>Insertion and deletion in an array</h3>
+<pre data-lang="cpp"><code class="language-cpp">// insert x at position pos (0-based)
+for (int i = n; i &gt; pos; i--) a[i] = a[i-1];
+a[pos] = x; n++;
+
+// delete element at pos
+for (int i = pos; i &lt; n - 1; i++) a[i] = a[i+1];
+n--;
+</code></pre>
+<h3>Merging two sorted arrays</h3>
+<pre data-lang="cpp"><code class="language-cpp">int i = 0, j = 0, k = 0;
+while (i &lt; n1 &amp;&amp; j &lt; n2) c[k++] = (a[i] &lt; b[j]) ? a[i++] : b[j++];
+while (i &lt; n1) c[k++] = a[i++];
+while (j &lt; n2) c[k++] = b[j++];
+</code></pre>
+<p><strong>Concatenation:</strong> copy the first array, then append the second.</p>
+<h3>Two-dimensional array operations</h3>
+<pre data-lang="cpp"><code class="language-cpp">int a[3][3], b[3][3], s[3][3];
+for (int i = 0; i &lt; 3; i++)
+    for (int j = 0; j &lt; 3; j++) {
+        cin &gt;&gt; a[i][j];
+    }
+// sum of two matrices
+for (int i = 0; i &lt; 3; i++)
+    for (int j = 0; j &lt; 3; j++)
+        s[i][j] = a[i][j] + b[i][j];
+// transpose (interchange rows and columns)
+for (int i = 0; i &lt; 3; i++)
+    for (int j = 0; j &lt; 3; j++)
+        t[j][i] = a[i][j];
+</code></pre>
+<p>Subtraction works the same way with <code>-</code>.</p>
+<h2>2. Stack (LIFO: Last In First Out)</h2>
+<p>Insertion (PUSH) and deletion (POP) both happen at one end, called the <strong>top</strong>.
+- Overflow: pushing into a full stack.
+- Underflow: popping from an empty stack.</p>
+<h3>Stack using an array (important long-answer programme)</h3>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+#define MAX 5
+
+class Stack {
+    int a[MAX];
+    int top;
+public:
+    Stack() { top = -1; }
+    void push(int x) {
+        if (top == MAX - 1) cout &lt;&lt; &quot;Stack Overflow\n&quot;;
+        else a[++top] = x;
+    }
+    void pop() {
+        if (top == -1) cout &lt;&lt; &quot;Stack Underflow\n&quot;;
+        else cout &lt;&lt; &quot;Popped: &quot; &lt;&lt; a[top--] &lt;&lt; endl;
+    }
+    void display() {
+        if (top == -1) { cout &lt;&lt; &quot;Stack is empty\n&quot;; return; }
+        for (int i = top; i &gt;= 0; i--) cout &lt;&lt; a[i] &lt;&lt; &quot; &quot;;
+        cout &lt;&lt; endl;
+    }
+};
+int main() {
+    Stack s;
+    int ch, x;
+    do {
+        cout &lt;&lt; &quot;1.Push 2.Pop 3.Display 4.Exit: &quot;;
+        cin &gt;&gt; ch;
+        switch (ch) {
+            case 1: cin &gt;&gt; x; s.push(x); break;
+            case 2: s.pop(); break;
+            case 3: s.display(); break;
+        }
+    } while (ch != 4);
+    return 0;
+}
+</code></pre>
+<h3>Stack using linked list</h3>
+<pre data-lang="cpp"><code class="language-cpp">struct Node { int data; Node *next; };
+Node *top = NULL;
+void push(int x) {
+    Node *n = new Node; n-&gt;data = x; n-&gt;next = top; top = n;
+}
+void pop() {
+    if (top == NULL) { cout &lt;&lt; &quot;Underflow&quot;; return; }
+    Node *t = top; top = top-&gt;next; delete t;
+}
+</code></pre>
+<h3>Applications of stack</h3>
+<p>Recursion, expression conversion and evaluation, undo operations, function calls, parenthesis matching.</p>
+<h2>3. Infix, postfix and prefix</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Operator position</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Infix</td>
+<td>between operands</td>
+<td>A + B</td>
+</tr>
+<tr>
+<td>Postfix</td>
+<td>after operands</td>
+<td>AB+</td>
+</tr>
+<tr>
+<td>Prefix</td>
+<td>before operands</td>
+<td>+AB</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Precedence (high to low):</strong> <code>^</code>, then <code>* /</code>, then <code>+ -</code>. Equal precedence is evaluated left to right.</p>
+<h3>Infix to postfix (using a stack)</h3>
+<ol>
+<li>Scan left to right. Operand: add to output.</li>
+<li>Operator: pop stack operators of higher or equal precedence to the output, then push the current operator.</li>
+<li><code>(</code>: push. <code>)</code>: pop to output until <code>(</code>.</li>
+<li>At the end, pop all remaining operators.</li>
+</ol>
+<p><strong>Example:</strong> <code>A * B + C / D</code>
+- Output <code>A</code>, push <code>*</code>, output <code>B</code> → <code>AB</code>
+- <code>+</code> has lower precedence than <code>*</code>, so pop <code>*</code> → <code>AB*</code>, push <code>+</code>
+- Output <code>C</code> → <code>AB*C</code>, push <code>/</code> (higher than <code>+</code>), output <code>D</code> → <code>AB*CD</code>
+- End: pop <code>/</code> then <code>+</code> → <strong>AB*CD/+</strong></p>
+<h3>Evaluating postfix</h3>
+<p>Scan left to right. Push operands. On an operator, pop two values (second popped is the left operand), apply the operator and push the result.</p>
+<p><strong>Example:</strong> <code>7 9 3 + 4 / *</code>
+- push 7, 9, 3
+- <code>+</code>: 9 + 3 = 12 → stack 7, 12
+- push 4
+- <code>/</code>: 12 / 4 = 3 → stack 7, 3
+- <code>*</code>: 7 × 3 = <strong>21</strong></p>
+<h2>4. Queue (FIFO: First In First Out)</h2>
+<p>Insertion at <strong>rear</strong>, deletion at <strong>front</strong>.</p>
+<p>Types: linear queue, circular queue, deque, priority queue.</p>
+<h3>Linear queue using an array</h3>
+<pre data-lang="cpp"><code class="language-cpp">class Queue {
+    int a[MAX], front, rear;
+public:
+    Queue() { front = rear = -1; }
+    void insert(int x) {
+        if (rear == MAX - 1) { cout &lt;&lt; &quot;Overflow\n&quot;; return; }
+        if (front == -1) front = 0;
+        a[++rear] = x;
+    }
+    void del() {
+        if (front == -1 || front &gt; rear) { cout &lt;&lt; &quot;Underflow\n&quot;; return; }
+        cout &lt;&lt; &quot;Deleted: &quot; &lt;&lt; a[front++] &lt;&lt; endl;
+    }
+};
+</code></pre>
+<h3>Circular queue</h3>
+<p>The last position connects back to the first, so freed space is reused.</p>
+<pre data-lang="cpp"><code class="language-cpp">void insert(int x) {
+    if ((rear + 1) % MAX == front) { cout &lt;&lt; &quot;Full\n&quot;; return; }
+    if (front == -1) front = rear = 0;
+    else rear = (rear + 1) % MAX;
+    a[rear] = x;
+}
+void del() {
+    if (front == -1) { cout &lt;&lt; &quot;Empty\n&quot;; return; }
+    cout &lt;&lt; a[front];
+    if (front == rear) front = rear = -1;
+    else front = (front + 1) % MAX;
+}
+</code></pre>
+<p><strong>Why circular?</strong> A linear queue wastes space after deletions. A circular queue reuses it.</p>
+<h3>Queue using linked list</h3>
+<p>New nodes are added at the rear and removed from the front, with pointers <code>front</code> and <code>rear</code>.</p>
+<h2>5. Linked list (basics)</h2>
+<p>A collection of nodes. Each node holds data and a pointer to the next node.
+- An <strong>empty list</strong> has no nodes, with <code>head == NULL</code>.
+- Types: singly, doubly, circular.
+- Advantage over arrays: dynamic size, and insertion and deletion need no shifting.
+- Disadvantage: no direct access, extra memory for pointers.</p>
+<pre data-lang="cpp"><code class="language-cpp">struct Node { int data; Node *next; };
+// insert at beginning
+Node *n = new Node; n-&gt;data = x; n-&gt;next = head; head = n;
+// traversal
+for (Node *p = head; p != NULL; p = p-&gt;next) cout &lt;&lt; p-&gt;data;
+</code></pre>
+<h2>6. Trees (basics for MCQ)</h2>
+<ul>
+<li><strong>Binary tree:</strong> each node has at most 2 children.</li>
+<li><strong>Traversals:</strong></li>
+<li>Preorder: Root, Left, Right</li>
+<li>Inorder: Left, Root, Right</li>
+<li>Postorder: Left, Right, Root</li>
+<li><strong>Constructing preorder from postorder:</strong> the last node of postorder is the root. Split the remaining nodes into left and right subtrees and repeat. Example: postorder DEBFCA gives preorder <strong>ABDECF</strong>.</li>
+</ul>
+<h2>7. Complexity cheat sheet</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Linear search</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Binary search</td>
+<td>O(log n)</td>
+</tr>
+<tr>
+<td>Bubble, selection, insertion sort</td>
+<td>O(n²)</td>
+</tr>
+<tr>
+<td>Array insert/delete</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Stack push/pop</td>
+<td>O(1)</td>
+</tr>
+</tbody>
+</table>
+<h2>Most likely exam questions (Unit 2)</h2>
+<ul>
+<li>Stack using an array with push and pop (5 marks programme).</li>
+<li>Queue (linear and circular), with operations.</li>
+<li>Convert infix to postfix and evaluate a postfix expression.</li>
+<li>Binary search and bubble sort programmes.</li>
+<li>Row-major address calculation.</li>
+<li>Merging two sorted arrays.</li>
+</ul></article>
+<div class="pager"><a href="01-cpp-oop.html">← C++ and OOP</a><a class="next" href="03-database-sql.html">Database and SQL →</a></div>
+<footer>Bihar Board Computer Science study material</footer></main></div></body></html>

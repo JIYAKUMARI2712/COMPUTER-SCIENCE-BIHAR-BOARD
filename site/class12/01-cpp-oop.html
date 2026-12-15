@@ -1,0 +1,353 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C++ and OOP | Bihar Board CS</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--brand:#4f46e5;--brand2:#06b6d4;
+--border:#e5e7eb;--code:#0f172a;--codefg:#e2e8f0;--side:#111827;--sidefg:#cbd5e1;--ok:#16a34a;--warn:#f59e0b}
+[data-theme=dark]{--bg:#0b1020;--card:#141b2f;--text:#e5e7eb;--muted:#94a3b8;--border:#26304d;--side:#070b17}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.layout{display:flex;min-height:100vh}
+nav.side{width:290px;background:var(--side);color:var(--sidefg);position:sticky;top:0;height:100vh;overflow-y:auto;padding:22px 16px;flex-shrink:0}
+nav.side .logo{font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:4px}
+nav.side .sub{font-size:.8rem;color:#94a3b8;margin-bottom:18px}
+nav.side h4{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#64748b;margin:20px 8px 6px}
+nav.side a{display:block;padding:8px 12px;border-radius:8px;color:var(--sidefg);text-decoration:none;font-size:.92rem}
+nav.side a:hover{background:#1f2937;color:#fff}
+nav.side a.active{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-weight:600}
+main{flex:1;min-width:0;padding:34px 44px 70px;max-width:1050px;margin:0 auto}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:10px}
+button.theme{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 14px;border-radius:999px;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:18px;padding:28px 32px;margin-bottom:28px;box-shadow:0 10px 30px rgba(79,70,229,.25)}
+.hero h1{margin:0;font-size:2rem;color:#fff;border:0;padding:0}
+.hero p{margin:6px 0 0;opacity:.9}
+article{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:10px 34px 30px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+article h1{display:none}
+h2{margin-top:2.2rem;padding:10px 16px;border-left:6px solid var(--brand);background:linear-gradient(90deg,rgba(79,70,229,.10),transparent);border-radius:6px;font-size:1.4rem}
+h3{margin-top:1.8rem;color:var(--brand);font-size:1.15rem}
+h3::before{content:"▸ "}
+h4{margin-top:1.4rem}
+p strong:first-child{color:var(--brand)}
+a{color:var(--brand)}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:16px 0;font-size:.93rem;border:1px solid var(--border);border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+th{background:linear-gradient(90deg,var(--brand),#6366f1);color:#fff;text-align:left;padding:10px 12px;white-space:nowrap}
+td{padding:9px 12px;border-top:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:rgba(127,127,127,.06)}
+code{background:rgba(79,70,229,.10);color:var(--brand);padding:2px 6px;border-radius:5px;font-family:Consolas,"Fira Code",monospace;font-size:.9em}
+pre{background:var(--code);color:var(--codefg);padding:16px 18px;border-radius:12px;overflow-x:auto;position:relative;border:1px solid #1e293b}
+pre code{background:none;color:inherit;padding:0}
+pre::before{content:attr(data-lang);position:absolute;top:6px;right:12px;font-size:.7rem;color:#64748b;text-transform:uppercase}
+blockquote{margin:18px 0;padding:12px 18px;border-left:5px solid var(--warn);background:rgba(245,158,11,.12);border-radius:8px}
+blockquote p{margin:4px 0}
+hr{border:0;height:2px;background:linear-gradient(90deg,var(--brand),var(--brand2),transparent);margin:28px 0}
+ul,ol{padding-left:1.4rem}
+li{margin:3px 0}
+li::marker{color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:10px 0 26px}
+.card{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(79,70,229,.18);border-color:var(--brand)}
+.card .ic{font-size:1.8rem}
+.card .t{font-weight:700;margin-top:6px}
+.card .g{font-size:.78rem;color:var(--muted)}
+.qa-q{background:rgba(79,70,229,.07);border:1px solid var(--border);border-left:5px solid var(--brand);padding:6px 16px;border-radius:10px;margin:14px 0}
+.answer-key{background:rgba(22,163,74,.10);border:1px solid rgba(22,163,74,.4);border-left:5px solid var(--ok);padding:10px 16px;border-radius:10px;margin:14px 0}
+.mcq{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 16px;margin:10px 0}
+.mcq .mq{margin:2px 0 6px;font-size:1.02rem}
+.mcq p:last-child{margin:4px 0 2px;color:var(--muted)}
+.mcq:hover{border-color:var(--brand)}
+.pager{display:flex;justify-content:space-between;margin-top:26px;gap:12px}
+.pager a{flex:1;padding:12px 16px;border:1px solid var(--border);border-radius:12px;background:var(--card);text-decoration:none;color:var(--text)}
+.pager a:hover{border-color:var(--brand)}
+.pager .next{text-align:right}
+footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
+@media(max-width:860px){.layout{flex-direction:column}nav.side{position:static;width:100%;height:auto;max-height:280px}main{padding:18px}article{padding:6px 16px 20px}}
+@media print{nav.side,.topbar,.pager,button{display:none!important}main{padding:0;max-width:none}article{border:0;box-shadow:none}.hero{box-shadow:none}pre{white-space:pre-wrap}}
+</style><script>
+const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
+function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+</script></head><body>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a class="active" href="01-cpp-oop.html">💻 C++ and OOP</a><a href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
+<main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
+<div class="hero"><h1>💻 C++ and OOP</h1><p>Class 12 Notes</p></div>
+<article><h1>Unit 1: Programming in C++ (30 marks)</h1>
+<h2>1. Review and basics</h2>
+<ul>
+<li><code>typedef</code> gives a new name to an existing type: <code>typedef unsigned int uint;</code></li>
+<li><code>#define</code> defines a macro (no semicolon): <code>#define PI 3.14</code></li>
+<li>A user-defined data type (structure, class) lets you group related data.</li>
+</ul>
+<h2>2. Structures</h2>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+struct Student {
+    int roll;
+    char name[20];
+    float marks;
+};
+
+void show(Student s) {              // pass by value
+    cout &lt;&lt; s.roll &lt;&lt; &quot; &quot; &lt;&lt; s.name &lt;&lt; &quot; &quot; &lt;&lt; s.marks &lt;&lt; endl;
+}
+void update(Student &amp;s) {           // pass by reference
+    s.marks += 5;
+}
+int main() {
+    Student s1 = {1, &quot;Ravi&quot;, 78.5};
+    show(s1);
+    update(s1);
+    Student arr[3];                 // array of structures
+    for (int i = 0; i &lt; 3; i++) {
+        cin &gt;&gt; arr[i].roll &gt;&gt; arr[i].name &gt;&gt; arr[i].marks;
+    }
+    return 0;
+}
+</code></pre>
+<ul>
+<li>Access members with the dot operator (<code>s1.roll</code>). Use <code>-&gt;</code> with a pointer to a structure.</li>
+<li>Structure members are public by default.</li>
+</ul>
+<h2>3. Object-Oriented Programming concepts</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Object</strong></td>
+<td>An instance of a class, with data and behaviour</td>
+</tr>
+<tr>
+<td><strong>Class</strong></td>
+<td>A blueprint or user-defined type that binds data and functions</td>
+</tr>
+<tr>
+<td><strong>Data hiding</strong></td>
+<td>Private data cannot be accessed from outside the class</td>
+</tr>
+<tr>
+<td><strong>Data encapsulation</strong></td>
+<td>Wrapping data and functions into one unit (the class)</td>
+</tr>
+<tr>
+<td><strong>Abstraction</strong></td>
+<td>Showing only essential features and hiding implementation</td>
+</tr>
+<tr>
+<td><strong>Inheritance</strong></td>
+<td>A new class (derived) acquires properties of an existing class (base). Gives reusability</td>
+</tr>
+<tr>
+<td><strong>Polymorphism</strong></td>
+<td>"Many forms": one name, different behaviour (function overloading)</td>
+</tr>
+<tr>
+<td><strong>Abstract class</strong></td>
+<td>A class that cannot be instantiated (has a pure virtual function)</td>
+</tr>
+<tr>
+<td><strong>Concrete class</strong></td>
+<td>A class whose objects can be created</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Advantages of OOP:</strong> reusability, data security, easier maintenance, models real-world entities, less redundancy.</p>
+<p><strong>Procedural vs OOP:</strong> procedural programs focus on functions and use top-down design, with data open to all functions. OOP focuses on objects and uses bottom-up design, with data hidden.</p>
+<h2>4. Class: definition and members</h2>
+<pre data-lang="cpp"><code class="language-cpp">class Rectangle {
+    int length, breadth;            // private by default
+public:
+    void input() {                  // defined inside the class
+        cin &gt;&gt; length &gt;&gt; breadth;
+    }
+    int area();                     // declared here
+};
+int Rectangle::area() {             // defined outside with ::
+    return length * breadth;
+}
+int main() {
+    Rectangle r;
+    r.input();
+    cout &lt;&lt; r.area();
+}
+</code></pre>
+<ul>
+<li>Default visibility in a class is <strong>private</strong>. In a struct it is public.</li>
+<li><code>::</code> is the scope resolution operator.</li>
+<li>Objects as function arguments can be passed by value or by reference.</li>
+<li>Array of objects: <code>Rectangle r[5];</code></li>
+</ul>
+<h2>5. Constructor and destructor</h2>
+<p><strong>Constructor:</strong> special member function called automatically when an object is created.
+- Same name as the class, no return type (not even void). It is usually public.</p>
+<p>Types: default, parameterized, copy, overloaded, and a constructor with default arguments (for example <code>Book(int p, float pr = 100)</code>, used instead of, not alongside, the parameterized one below).</p>
+<pre data-lang="cpp"><code class="language-cpp">class Book {
+    int pages; float price;
+public:
+    Book() { pages = 0; price = 0; }                          // default
+    Book(int p, float pr) { pages = p; price = pr; }          // parameterized
+    Book(Book &amp;b) { pages = b.pages; price = b.price; }       // copy
+    ~Book() { cout &lt;&lt; &quot;Destroyed&quot;; }                          // destructor
+};
+</code></pre>
+<p><strong>Destructor:</strong> called automatically when an object is destroyed.
+- Name is <code>~ClassName</code>. It takes no arguments, returns nothing and cannot be overloaded.</p>
+<h2>6. Polymorphism: function overloading</h2>
+<p>Same function name, different parameters.</p>
+<pre data-lang="cpp"><code class="language-cpp">int add(int a, int b)        { return a + b; }
+double add(double a, double b) { return a + b; }
+</code></pre>
+<p>C++ supports 2 types: <strong>compile-time</strong> (function/operator overloading) and <strong>run-time</strong> (virtual functions).</p>
+<h2>7. Inheritance</h2>
+<pre data-lang="cpp"><code class="language-cpp">class Person { protected: char name[20]; public: void getName() { cin &gt;&gt; name; } };
+class Student : public Person { int roll; public: void getRoll() { cin &gt;&gt; roll; } };
+</code></pre>
+<p>Types: single, multilevel, multiple, hierarchical, hybrid.</p>
+<table>
+<thead>
+<tr>
+<th>Base member</th>
+<th>Public inheritance</th>
+<th>Protected inheritance</th>
+<th>Private inheritance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>public</td>
+<td>public</td>
+<td>protected</td>
+<td>private</td>
+</tr>
+<tr>
+<td>protected</td>
+<td>protected</td>
+<td>protected</td>
+<td>private</td>
+</tr>
+<tr>
+<td>private</td>
+<td>not accessible</td>
+<td>not accessible</td>
+<td>not accessible</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><code>protected</code> members are accessible in derived classes but not outside.</li>
+</ul>
+<h2>8. Data file handling</h2>
+<p>Header: <code>&lt;fstream.h&gt;</code> or <code>&lt;fstream&gt;</code>. Classes: <code>ifstream</code> (read), <code>ofstream</code> (write), <code>fstream</code> (both).</p>
+<p><strong>File modes:</strong> <code>ios::in</code>, <code>ios::out</code>, <code>ios::app</code> (append), <code>ios::binary</code>, <code>ios::ate</code>, <code>ios::trunc</code>.</p>
+<p><strong>Text file: write and read</strong></p>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;fstream&gt;
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    ofstream fout(&quot;data.txt&quot;);
+    fout &lt;&lt; &quot;Hello Bihar Board&quot;;
+    fout.close();
+
+    ifstream fin(&quot;data.txt&quot;);
+    char ch;
+    while (fin.get(ch)) cout &lt;&lt; ch;     // or: while (!fin.eof())
+    fin.close();
+}
+</code></pre>
+<p><strong>Binary file: write and read an object</strong></p>
+<pre data-lang="cpp"><code class="language-cpp">class Student { public: int roll; char name[20]; };
+Student s;
+ofstream f(&quot;stu.dat&quot;, ios::binary | ios::app);
+f.write((char*)&amp;s, sizeof(s));
+f.close();
+
+ifstream g(&quot;stu.dat&quot;, ios::binary);
+while (g.read((char*)&amp;s, sizeof(s))) cout &lt;&lt; s.roll &lt;&lt; s.name &lt;&lt; endl;
+g.close();
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>open()</code>, <code>close()</code></td>
+<td>Open or close a file</td>
+</tr>
+<tr>
+<td><code>get()</code>, <code>put()</code></td>
+<td>Read or write one character</td>
+</tr>
+<tr>
+<td><code>getline()</code></td>
+<td>Read a line</td>
+</tr>
+<tr>
+<td><code>read()</code>, <code>write()</code></td>
+<td>Binary I/O</td>
+</tr>
+<tr>
+<td><code>eof()</code></td>
+<td>Detect end of file</td>
+</tr>
+<tr>
+<td><code>seekg()</code>, <code>seekp()</code></td>
+<td>Move get or put pointer</td>
+</tr>
+<tr>
+<td><code>tellg()</code>, <code>tellp()</code></td>
+<td>Return get or put pointer position</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Text vs binary file:</strong> a text file stores data as readable characters with newline translation. A binary file stores raw bytes, is faster and more compact.</p>
+<h2>9. Pointers</h2>
+<pre data-lang="cpp"><code class="language-cpp">int a = 10;
+int *p = &amp;a;        // p holds the address of a
+cout &lt;&lt; *p;         // 10 (dereference)
+</code></pre>
+<ul>
+<li><code>&amp;</code> is the address-of operator and <code>*</code> is the dereference operator.</li>
+<li>Dynamic memory: <code>int *q = new int;</code> then <code>delete q;</code>. For arrays: <code>int *arr = new int[5]; delete[] arr;</code></li>
+<li>Array of pointers: <code>int *ap[5];</code>. Pointer to an array: <code>int (*pa)[5];</code></li>
+<li>A function can return a pointer.</li>
+<li>Reference variable (alias): <code>int &amp;r = a;</code></li>
+<li>Call by reference can use pointers or references.</li>
+<li>Pointer to a structure uses <code>-&gt;</code>: <code>ptr-&gt;roll</code></li>
+<li>Self-referential structure (for linked lists):</li>
+</ul>
+<pre data-lang="cpp"><code class="language-cpp">struct Node { int data; Node *next; };
+</code></pre>
+<h2>10. Other 2-mark topics</h2>
+<ul>
+<li><strong>Inline function:</strong> the compiler replaces the call with the function body, which reduces call overhead. Declared with <code>inline</code>.</li>
+<li><strong>Template:</strong> one generic function or class that works with any data type.</li>
+</ul>
+<pre data-lang="cpp"><code class="language-cpp">template &lt;class T&gt;
+T maxOf(T a, T b) { return (a &gt; b) ? a : b; }
+</code></pre>
+<ul>
+<li><strong>Private variable:</strong> a data member accessible only inside its own class.</li>
+<li><strong>Header file:</strong> contains declarations of predefined functions and classes (<code>iostream.h</code>, <code>string.h</code>) and is included with <code>#include</code>.</li>
+<li><strong>Linker:</strong> combines the object code with library files to produce an executable.</li>
+<li><strong>Run-time error:</strong> occurs while the program is running, for example divide by zero or file not found.</li>
+<li><strong>Data file:</strong> a file stored on disk used to save data permanently.</li>
+</ul>
+<h2>Most likely exam questions (Unit 1)</h2>
+<ul>
+<li>Define class and object with a programme.</li>
+<li>Constructor and destructor (types, features).</li>
+<li>Inheritance and its types, with an example.</li>
+<li>Difference between text and binary files, and file operations programmes.</li>
+<li>Function overloading, inline function, template.</li>
+<li>Pointers: <code>new</code> and <code>delete</code>, <code>-&gt;</code> operator.</li>
+<li>Structure vs class.</li>
+</ul></article>
+<div class="pager"><a href="../README.html">← Start Here</a><a class="next" href="02-data-structures.html">Data Structures →</a></div>
+<footer>Bihar Board Computer Science study material</footer></main></div></body></html>
