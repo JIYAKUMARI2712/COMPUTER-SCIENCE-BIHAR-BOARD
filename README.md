@@ -1,4 +1,5 @@
 # 🏠 Bihar Board Computer Science: Study Material (Class 12 focus, Class 11 included)
+[Bihar Board Computer Science: Study Material](https://htmlpreview.github.io/?https://raw.githubusercontent.com/JIYAKUMARI2712/COMPUTER-SCIENCE-BIHAR-BOARD/main/site/index.html)
 
 > 🏠 **Bihar Board Computer Science** &nbsp;·&nbsp; *Start Here*  
 > [🏠 Home](README.md)
