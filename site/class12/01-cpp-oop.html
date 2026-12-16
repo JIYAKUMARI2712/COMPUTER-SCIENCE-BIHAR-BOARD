@@ -66,17 +66,21 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a class="active" href="01-cpp-oop.html">💻 C++ and OOP</a><a href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a class="active" href="01-cpp-oop.html">💻 C++ and OOP</a><a href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>💻 C++ and OOP</h1><p>Class 12 Notes</p></div>
-<article><h1>Unit 1: Programming in C++ (30 marks)</h1>
-<h2>1. Review and basics</h2>
+<article><h1>💻 Unit 1: Programming in C++ (30 marks)</h1>
+<blockquote>
+<p>💻 <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Class 12 · Unit 1</em><br />
+<a href="../README.html">🏠 Home</a>  ·  <a href="../class11/class11-notes.html">📘 Class 11</a></p>
+</blockquote>
+<h2>📌 1. Review and basics</h2>
 <ul>
 <li><code>typedef</code> gives a new name to an existing type: <code>typedef unsigned int uint;</code></li>
 <li><code>#define</code> defines a macro (no semicolon): <code>#define PI 3.14</code></li>
 <li>A user-defined data type (structure, class) lets you group related data.</li>
 </ul>
-<h2>2. Structures</h2>
+<h2>📌 2. Structures</h2>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
 using namespace std;
 
@@ -107,7 +111,7 @@ int main() {
 <li>Access members with the dot operator (<code>s1.roll</code>). Use <code>-&gt;</code> with a pointer to a structure.</li>
 <li>Structure members are public by default.</li>
 </ul>
-<h2>3. Object-Oriented Programming concepts</h2>
+<h2>🧩 3. Object-Oriented Programming concepts</h2>
 <table>
 <thead>
 <tr>
@@ -156,7 +160,7 @@ int main() {
 </table>
 <p><strong>Advantages of OOP:</strong> reusability, data security, easier maintenance, models real-world entities, less redundancy.</p>
 <p><strong>Procedural vs OOP:</strong> procedural programs focus on functions and use top-down design, with data open to all functions. OOP focuses on objects and uses bottom-up design, with data hidden.</p>
-<h2>4. Class: definition and members</h2>
+<h2>🧩 4. Class: definition and members</h2>
 <pre data-lang="cpp"><code class="language-cpp">class Rectangle {
     int length, breadth;            // private by default
 public:
@@ -180,7 +184,7 @@ int main() {
 <li>Objects as function arguments can be passed by value or by reference.</li>
 <li>Array of objects: <code>Rectangle r[5];</code></li>
 </ul>
-<h2>5. Constructor and destructor</h2>
+<h2>🏗️ 5. Constructor and destructor</h2>
 <p><strong>Constructor:</strong> special member function called automatically when an object is created.
 - Same name as the class, no return type (not even void). It is usually public.</p>
 <p>Types: default, parameterized, copy, overloaded, and a constructor with default arguments (for example <code>Book(int p, float pr = 100)</code>, used instead of, not alongside, the parameterized one below).</p>
@@ -195,13 +199,13 @@ public:
 </code></pre>
 <p><strong>Destructor:</strong> called automatically when an object is destroyed.
 - Name is <code>~ClassName</code>. It takes no arguments, returns nothing and cannot be overloaded.</p>
-<h2>6. Polymorphism: function overloading</h2>
+<h2>⚙️ 6. Polymorphism: function overloading</h2>
 <p>Same function name, different parameters.</p>
 <pre data-lang="cpp"><code class="language-cpp">int add(int a, int b)        { return a + b; }
 double add(double a, double b) { return a + b; }
 </code></pre>
 <p>C++ supports 2 types: <strong>compile-time</strong> (function/operator overloading) and <strong>run-time</strong> (virtual functions).</p>
-<h2>7. Inheritance</h2>
+<h2>🧬 7. Inheritance</h2>
 <pre data-lang="cpp"><code class="language-cpp">class Person { protected: char name[20]; public: void getName() { cin &gt;&gt; name; } };
 class Student : public Person { int roll; public: void getRoll() { cin &gt;&gt; roll; } };
 </code></pre>
@@ -239,7 +243,7 @@ class Student : public Person { int roll; public: void getRoll() { cin &gt;&gt; 
 <ul>
 <li><code>protected</code> members are accessible in derived classes but not outside.</li>
 </ul>
-<h2>8. Data file handling</h2>
+<h2>📁 8. Data file handling</h2>
 <p>Header: <code>&lt;fstream.h&gt;</code> or <code>&lt;fstream&gt;</code>. Classes: <code>ifstream</code> (read), <code>ofstream</code> (write), <code>fstream</code> (both).</p>
 <p><strong>File modes:</strong> <code>ios::in</code>, <code>ios::out</code>, <code>ios::app</code> (append), <code>ios::binary</code>, <code>ios::ate</code>, <code>ios::trunc</code>.</p>
 <p><strong>Text file: write and read</strong></p>
@@ -307,7 +311,7 @@ g.close();
 </tbody>
 </table>
 <p><strong>Text vs binary file:</strong> a text file stores data as readable characters with newline translation. A binary file stores raw bytes, is faster and more compact.</p>
-<h2>9. Pointers</h2>
+<h2>👉 9. Pointers</h2>
 <pre data-lang="cpp"><code class="language-cpp">int a = 10;
 int *p = &amp;a;        // p holds the address of a
 cout &lt;&lt; *p;         // 10 (dereference)
@@ -324,7 +328,7 @@ cout &lt;&lt; *p;         // 10 (dereference)
 </ul>
 <pre data-lang="cpp"><code class="language-cpp">struct Node { int data; Node *next; };
 </code></pre>
-<h2>10. Other 2-mark topics</h2>
+<h2>📌 10. Other 2-mark topics</h2>
 <ul>
 <li><strong>Inline function:</strong> the compiler replaces the call with the function body, which reduces call overhead. Declared with <code>inline</code>.</li>
 <li><strong>Template:</strong> one generic function or class that works with any data type.</li>
@@ -339,7 +343,8 @@ T maxOf(T a, T b) { return (a &gt; b) ? a : b; }
 <li><strong>Run-time error:</strong> occurs while the program is running, for example divide by zero or file not found.</li>
 <li><strong>Data file:</strong> a file stored on disk used to save data permanently.</li>
 </ul>
-<h2>Most likely exam questions (Unit 1)</h2>
+<h2>🎯 Most likely exam questions (Unit 1)</h2>
+<blockquote>
 <ul>
 <li>Define class and object with a programme.</li>
 <li>Constructor and destructor (types, features).</li>
@@ -347,7 +352,11 @@ T maxOf(T a, T b) { return (a &gt; b) ? a : b; }
 <li>Difference between text and binary files, and file operations programmes.</li>
 <li>Function overloading, inline function, template.</li>
 <li>Pointers: <code>new</code> and <code>delete</code>, <code>-&gt;</code> operator.</li>
-<li>Structure vs class.</li>
-</ul></article>
+<li>Structure vs class.
+</li>
+</ul>
+</blockquote>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
 <div class="pager"><a href="../README.html">← Start Here</a><a class="next" href="02-data-structures.html">Data Structures →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

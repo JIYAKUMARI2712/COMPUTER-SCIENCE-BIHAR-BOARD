@@ -66,12 +66,16 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="index.html">🏠 Home</a><h4>Overview</h4><a href="README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="class12/01-cpp-oop.html">💻 C++ and OOP</a><a href="class12/02-data-structures.html">🧱 Data Structures</a><a href="class12/03-database-sql.html">🗄️ Database and SQL</a><a href="class12/04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="class12/05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="class12/qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="class12/qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="class12/qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="class12/qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="class12/qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a class="active" href="2025-paper-solved.html">📝 2025 Paper Solved</a><a href="practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="index.html">🏠 Home</a><h4>Overview</h4><a href="README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="class12/01-cpp-oop.html">💻 C++ and OOP</a><a href="class12/02-data-structures.html">🧱 Data Structures</a><a href="class12/03-database-sql.html">🗄️ Database and SQL</a><a href="class12/04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="class12/05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="class12/qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="class12/qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="class12/qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="class12/qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="class12/qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a class="active" href="2025-paper-solved.html">📝 2025 Paper Solved</a><a href="2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>📝 2025 Paper Solved</h1><p>Practice</p></div>
-<article><h1>Intermediate Exam 2025: Computer Science (Solved)</h1>
+<article><h1>📝 Intermediate Exam 2025: Computer Science (Solved)</h1>
+<blockquote>
+<p>📝 <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Solved Paper</em><br />
+<a href="README.html">🏠 Home</a>  ·  <a href="2025-paper-solved.html">📝 2025 Paper</a></p>
+</blockquote>
 <p>Answers marked <strong>(likely)</strong> are ambiguous because of the paper's wording or typos. Check them with your teacher or textbook.</p>
-<h2>Section A: MCQ answer key</h2>
+<h2>🧠 Section A: MCQ answer key</h2>
 <table>
 <thead>
 <tr>
@@ -268,7 +272,7 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h3>Worked MCQ calculations</h3>
+<h3>🔹 Worked MCQ calculations</h3>
 <ul>
 <li><strong>Q7:</strong> A<em>B + C/D. Postfix: AB</em> then CD/ then + gives <code>AB*CD/+</code>.</li>
 <li><strong>Q33:</strong> Postfix DEBFCA. Root = A. Left subtree = D E B (root B, children D and E). Right subtree = F C (root C, left child F). Preorder = A B D E C F.</li>
@@ -276,7 +280,7 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 <li><strong>Q70:</strong> <code>7 9 3 + 4 / *</code> gives (9+3)=12, 12/4=3, 7×3=<strong>21</strong>.</li>
 </ul>
 <hr />
-<h2>Section B: Short answers (2 marks each)</h2>
+<h2>✍️ Section B: Short answers (2 marks each)</h2>
 <ol>
 <li><strong>Wide Area Network (WAN):</strong> a network spanning a large geographical area such as cities, countries or continents. It connects many LANs using routers and telecom links. Example: the Internet.</li>
 <li><strong>DML (Data Manipulation Language):</strong> the SQL commands used to access and change data in tables: SELECT, INSERT, UPDATE, DELETE.</li>
@@ -300,8 +304,8 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 <li><strong>Inline function:</strong> a function declared with <code>inline</code>. The compiler replaces each call with the function code, saving call overhead. Best for small functions.</li>
 </ol>
 <hr />
-<h2>Section B: Long answers (5 marks each)</h2>
-<h3>Q21. Run-time error with two examples</h3>
+<h2>✍️ Section B: Long answers (5 marks each)</h2>
+<h3>📝 Q21. Run-time error with two examples</h3>
 <p>A run-time error occurs while the programme is running, after successful compilation. It stops the programme abnormally.</p>
 <p><strong>Example 1: division by zero</strong></p>
 <pre data-lang="cpp"><code class="language-cpp">int a = 10, b = 0;
@@ -312,7 +316,7 @@ cout &lt;&lt; a / b;      // run-time error
 arr[10] = 3;        // invalid memory access
 </code></pre>
 <p>Other causes: insufficient memory, opening a missing file, invalid input. (Syntax errors are found at compile time, and logical errors give wrong output with no error message.)</p>
-<h3>Q22. Two-dimensional array with a C++ programme</h3>
+<h3>📝 Q22. Two-dimensional array with a C++ programme</h3>
 <p>A two-dimensional array stores data as rows and columns (a matrix). Declaration: <code>int a[3][3];</code>. Elements are accessed as <code>a[row][col]</code>.</p>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
 int main() {
@@ -332,7 +336,7 @@ int main() {
     return 0;
 }
 </code></pre>
-<h3>Q23. Programme for "volume of a square" (a square has no volume; this is almost certainly a cube or a square-based solid)</h3>
+<h3>📝 Q23. Programme for "volume of a square" (a square has no volume; this is almost certainly a cube or a square-based solid)</h3>
 <p>Write both versions. This is the safe approach in the exam:</p>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
 int main() {
@@ -345,7 +349,7 @@ int main() {
 }
 </code></pre>
 <p>Add a note: "Area of the square = side × side." Also show the class-based version if you have time.</p>
-<h3>Q24. DBMS vs RDBMS</h3>
+<h3>📝 Q24. DBMS vs RDBMS</h3>
 <table>
 <thead>
 <tr>
@@ -392,14 +396,16 @@ int main() {
 </tr>
 </tbody>
 </table>
-<h3>Q25. Languages in a DBMS</h3>
+<h3>📝 Q25. Languages in a DBMS</h3>
 <ul>
 <li><strong>DDL:</strong> defines structure. CREATE, ALTER, DROP, RENAME, TRUNCATE.</li>
 <li><strong>DML:</strong> manipulates data. SELECT, INSERT, UPDATE, DELETE.</li>
 <li><strong>DCL:</strong> controls access. GRANT, REVOKE.</li>
 <li><strong>TCL:</strong> manages transactions. COMMIT, ROLLBACK, SAVEPOINT.</li>
 </ul>
-<h3>Q26. Stack using an array with push and pop</h3>
-<p>Use the full programme in <code>class12/02-data-structures.md</code> (section "Stack using an array").</p></article>
-<div class="pager"><a href="class11/class11-notes.html">← Class 11 Notes</a><a class="next" href="practice-questions.html">Practice Questions →</a></div>
+<h3>📝 Q26. Stack using an array with push and pop</h3>
+<p>Use the full programme in <code>class12/02-data-structures.md</code> (section "Stack using an array").</p>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
+<div class="pager"><a href="class11/class11-notes.html">← Class 11 Notes</a><a class="next" href="2026-paper-solved.html">2026 Model Paper Solved →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

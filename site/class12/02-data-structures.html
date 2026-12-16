@@ -66,28 +66,32 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="01-cpp-oop.html">💻 C++ and OOP</a><a class="active" href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="01-cpp-oop.html">💻 C++ and OOP</a><a class="active" href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>🧱 Data Structures</h1><p>Class 12 Notes</p></div>
-<article><h1>Unit 2: Data Structures (16 marks)</h1>
+<article><h1>🧱 Unit 2: Data Structures (16 marks)</h1>
+<blockquote>
+<p>🧱 <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Class 12 · Unit 2</em><br />
+<a href="../README.html">🏠 Home</a>  ·  <a href="../class11/class11-notes.html">📘 Class 11</a></p>
+</blockquote>
 <p>A <strong>data structure</strong> is a way of organizing data in memory for efficient use.
 - <strong>Linear:</strong> array, stack, queue, linked list.
 - <strong>Non-linear:</strong> tree, graph.</p>
-<h2>1. Arrays</h2>
+<h2>📚 1. Arrays</h2>
 <p><strong>One-dimensional array:</strong> <code>int a[10];</code> Elements are stored in contiguous memory.
 Address of <code>a[i] = Base + i * size</code> (when the lower bound is 0).</p>
 <p><strong>Two-dimensional array:</strong> <code>int m[3][4];</code>
 - Row-major: <code>Addr(m[i][j]) = Base + (i * COLS + j) * size</code>
 - Column-major: <code>Addr(m[i][j]) = Base + (j * ROWS + i) * size</code></p>
 <p><strong>Operations:</strong> traversal, searching, insertion, deletion, sorting, merging.</p>
-<h3>Linear search: O(n)</h3>
+<h3>🔹 Linear search: O(n)</h3>
 <pre data-lang="cpp"><code class="language-cpp">int linear(int a[], int n, int key) {
     for (int i = 0; i &lt; n; i++)
         if (a[i] == key) return i;
     return -1;
 }
 </code></pre>
-<h3>Binary search: O(log n), array must be sorted</h3>
+<h3>🔹 Binary search: O(log n), array must be sorted</h3>
 <pre data-lang="cpp"><code class="language-cpp">int binary(int a[], int n, int key) {
     int low = 0, high = n - 1;
     while (low &lt;= high) {
@@ -99,7 +103,7 @@ Address of <code>a[i] = Base + i * size</code> (when the lower bound is 0).</p>
     return -1;
 }
 </code></pre>
-<h3>Sorting</h3>
+<h3>🔹 Sorting</h3>
 <p><strong>Bubble sort</strong> compares adjacent pairs and swaps them. Complexity O(n²).</p>
 <pre data-lang="cpp"><code class="language-cpp">for (int i = 0; i &lt; n - 1; i++)
     for (int j = 0; j &lt; n - 1 - i; j++)
@@ -119,7 +123,7 @@ Address of <code>a[i] = Base + i * size</code> (when the lower bound is 0).</p>
     a[j+1] = key;
 }
 </code></pre>
-<h3>Insertion and deletion in an array</h3>
+<h3>🔹 Insertion and deletion in an array</h3>
 <pre data-lang="cpp"><code class="language-cpp">// insert x at position pos (0-based)
 for (int i = n; i &gt; pos; i--) a[i] = a[i-1];
 a[pos] = x; n++;
@@ -128,14 +132,14 @@ a[pos] = x; n++;
 for (int i = pos; i &lt; n - 1; i++) a[i] = a[i+1];
 n--;
 </code></pre>
-<h3>Merging two sorted arrays</h3>
+<h3>🔹 Merging two sorted arrays</h3>
 <pre data-lang="cpp"><code class="language-cpp">int i = 0, j = 0, k = 0;
 while (i &lt; n1 &amp;&amp; j &lt; n2) c[k++] = (a[i] &lt; b[j]) ? a[i++] : b[j++];
 while (i &lt; n1) c[k++] = a[i++];
 while (j &lt; n2) c[k++] = b[j++];
 </code></pre>
 <p><strong>Concatenation:</strong> copy the first array, then append the second.</p>
-<h3>Two-dimensional array operations</h3>
+<h3>🔹 Two-dimensional array operations</h3>
 <pre data-lang="cpp"><code class="language-cpp">int a[3][3], b[3][3], s[3][3];
 for (int i = 0; i &lt; 3; i++)
     for (int j = 0; j &lt; 3; j++) {
@@ -151,11 +155,11 @@ for (int i = 0; i &lt; 3; i++)
         t[j][i] = a[i][j];
 </code></pre>
 <p>Subtraction works the same way with <code>-</code>.</p>
-<h2>2. Stack (LIFO: Last In First Out)</h2>
+<h2>🥞 2. Stack (LIFO: Last In First Out)</h2>
 <p>Insertion (PUSH) and deletion (POP) both happen at one end, called the <strong>top</strong>.
 - Overflow: pushing into a full stack.
 - Underflow: popping from an empty stack.</p>
-<h3>Stack using an array (important long-answer programme)</h3>
+<h3>🔹 Stack using an array (important long-answer programme)</h3>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
 using namespace std;
 #define MAX 5
@@ -194,7 +198,7 @@ int main() {
     return 0;
 }
 </code></pre>
-<h3>Stack using linked list</h3>
+<h3>🔹 Stack using linked list</h3>
 <pre data-lang="cpp"><code class="language-cpp">struct Node { int data; Node *next; };
 Node *top = NULL;
 void push(int x) {
@@ -205,9 +209,9 @@ void pop() {
     Node *t = top; top = top-&gt;next; delete t;
 }
 </code></pre>
-<h3>Applications of stack</h3>
+<h3>🔹 Applications of stack</h3>
 <p>Recursion, expression conversion and evaluation, undo operations, function calls, parenthesis matching.</p>
-<h2>3. Infix, postfix and prefix</h2>
+<h2>📌 3. Infix, postfix and prefix</h2>
 <table>
 <thead>
 <tr>
@@ -235,7 +239,7 @@ void pop() {
 </tbody>
 </table>
 <p><strong>Precedence (high to low):</strong> <code>^</code>, then <code>* /</code>, then <code>+ -</code>. Equal precedence is evaluated left to right.</p>
-<h3>Infix to postfix (using a stack)</h3>
+<h3>🔹 Infix to postfix (using a stack)</h3>
 <ol>
 <li>Scan left to right. Operand: add to output.</li>
 <li>Operator: pop stack operators of higher or equal precedence to the output, then push the current operator.</li>
@@ -247,7 +251,7 @@ void pop() {
 - <code>+</code> has lower precedence than <code>*</code>, so pop <code>*</code> → <code>AB*</code>, push <code>+</code>
 - Output <code>C</code> → <code>AB*C</code>, push <code>/</code> (higher than <code>+</code>), output <code>D</code> → <code>AB*CD</code>
 - End: pop <code>/</code> then <code>+</code> → <strong>AB*CD/+</strong></p>
-<h3>Evaluating postfix</h3>
+<h3>🔹 Evaluating postfix</h3>
 <p>Scan left to right. Push operands. On an operator, pop two values (second popped is the left operand), apply the operator and push the result.</p>
 <p><strong>Example:</strong> <code>7 9 3 + 4 / *</code>
 - push 7, 9, 3
@@ -255,10 +259,10 @@ void pop() {
 - push 4
 - <code>/</code>: 12 / 4 = 3 → stack 7, 3
 - <code>*</code>: 7 × 3 = <strong>21</strong></p>
-<h2>4. Queue (FIFO: First In First Out)</h2>
+<h2>🚶 4. Queue (FIFO: First In First Out)</h2>
 <p>Insertion at <strong>rear</strong>, deletion at <strong>front</strong>.</p>
 <p>Types: linear queue, circular queue, deque, priority queue.</p>
-<h3>Linear queue using an array</h3>
+<h3>🔹 Linear queue using an array</h3>
 <pre data-lang="cpp"><code class="language-cpp">class Queue {
     int a[MAX], front, rear;
 public:
@@ -274,7 +278,7 @@ public:
     }
 };
 </code></pre>
-<h3>Circular queue</h3>
+<h3>🔹 Circular queue</h3>
 <p>The last position connects back to the first, so freed space is reused.</p>
 <pre data-lang="cpp"><code class="language-cpp">void insert(int x) {
     if ((rear + 1) % MAX == front) { cout &lt;&lt; &quot;Full\n&quot;; return; }
@@ -290,9 +294,9 @@ void del() {
 }
 </code></pre>
 <p><strong>Why circular?</strong> A linear queue wastes space after deletions. A circular queue reuses it.</p>
-<h3>Queue using linked list</h3>
+<h3>🔹 Queue using linked list</h3>
 <p>New nodes are added at the rear and removed from the front, with pointers <code>front</code> and <code>rear</code>.</p>
-<h2>5. Linked list (basics)</h2>
+<h2>🔗 5. Linked list (basics)</h2>
 <p>A collection of nodes. Each node holds data and a pointer to the next node.
 - An <strong>empty list</strong> has no nodes, with <code>head == NULL</code>.
 - Types: singly, doubly, circular.
@@ -304,7 +308,7 @@ Node *n = new Node; n-&gt;data = x; n-&gt;next = head; head = n;
 // traversal
 for (Node *p = head; p != NULL; p = p-&gt;next) cout &lt;&lt; p-&gt;data;
 </code></pre>
-<h2>6. Trees (basics for MCQ)</h2>
+<h2>🌳 6. Trees (basics for MCQ)</h2>
 <ul>
 <li><strong>Binary tree:</strong> each node has at most 2 children.</li>
 <li><strong>Traversals:</strong></li>
@@ -313,7 +317,7 @@ for (Node *p = head; p != NULL; p = p-&gt;next) cout &lt;&lt; p-&gt;data;
 <li>Postorder: Left, Right, Root</li>
 <li><strong>Constructing preorder from postorder:</strong> the last node of postorder is the root. Split the remaining nodes into left and right subtrees and repeat. Example: postorder DEBFCA gives preorder <strong>ABDECF</strong>.</li>
 </ul>
-<h2>7. Complexity cheat sheet</h2>
+<h2>📋 7. Complexity cheat sheet</h2>
 <table>
 <thead>
 <tr>
@@ -344,14 +348,19 @@ for (Node *p = head; p != NULL; p = p-&gt;next) cout &lt;&lt; p-&gt;data;
 </tr>
 </tbody>
 </table>
-<h2>Most likely exam questions (Unit 2)</h2>
+<h2>🎯 Most likely exam questions (Unit 2)</h2>
+<blockquote>
 <ul>
 <li>Stack using an array with push and pop (5 marks programme).</li>
 <li>Queue (linear and circular), with operations.</li>
 <li>Convert infix to postfix and evaluate a postfix expression.</li>
 <li>Binary search and bubble sort programmes.</li>
 <li>Row-major address calculation.</li>
-<li>Merging two sorted arrays.</li>
-</ul></article>
+<li>Merging two sorted arrays.
+</li>
+</ul>
+</blockquote>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
 <div class="pager"><a href="01-cpp-oop.html">← C++ and OOP</a><a class="next" href="03-database-sql.html">Database and SQL →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

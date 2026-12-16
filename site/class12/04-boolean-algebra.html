@@ -66,18 +66,22 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="01-cpp-oop.html">💻 C++ and OOP</a><a href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a class="active" href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="01-cpp-oop.html">💻 C++ and OOP</a><a href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a class="active" href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>🔣 Boolean Algebra</h1><p>Class 12 Notes</p></div>
-<article><h1>Unit 4: Boolean Algebra (8 marks)</h1>
-<h2>Basics</h2>
+<article><h1>🔣 Unit 4: Boolean Algebra (8 marks)</h1>
+<blockquote>
+<p>🔣 <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Class 12 · Unit 4</em><br />
+<a href="../README.html">🏠 Home</a>  ·  <a href="../class11/class11-notes.html">📘 Class 11</a></p>
+</blockquote>
+<h2>📌 Basics</h2>
 <ul>
 <li><strong>Boolean variable:</strong> holds only 0 or 1 (for example <code>A</code>, <code>B</code>).</li>
 <li><strong>Boolean constant:</strong> the fixed values 0 and 1.</li>
 <li><strong>Boolean operators:</strong> AND (<code>.</code>), OR (<code>+</code>), NOT (<code>'</code> or bar).</li>
 <li><strong>Binary-valued quantity:</strong> a quantity that takes one of two values (true/false, on/off, 1/0).</li>
 </ul>
-<h2>Truth tables</h2>
+<h2>📊 Truth tables</h2>
 <table>
 <thead>
 <tr>
@@ -129,7 +133,7 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h2>Laws of Boolean algebra</h2>
+<h2>⚖️ Laws of Boolean algebra</h2>
 <table>
 <thead>
 <tr>
@@ -199,7 +203,7 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 <p><strong>Principle of duality:</strong> swap OR with AND and 0 with 1 in a true Boolean statement, and the new statement is also true.</p>
 <p><strong>Proof of absorption A(A+B) = A:</strong>
 A(A+B) = AA + AB = A + AB = A(1 + B) = A·1 = A.</p>
-<h2>SOP and POS</h2>
+<h2>📌 SOP and POS</h2>
 <ul>
 <li><strong>SOP (Sum of Products):</strong> OR of AND terms. Example: AB + A'C.</li>
 <li><strong>Minterm:</strong> a product term with all variables, giving output 1. (For two variables: A'B', A'B, AB', AB.)</li>
@@ -207,7 +211,7 @@ A(A+B) = AA + AB = A + AB = A(1 + B) = A·1 = A.</p>
 <li><strong>Maxterm:</strong> a sum term with all variables, giving output 0.</li>
 </ul>
 <p><strong>From a truth table:</strong> for SOP, write a minterm for each row with output 1 and OR them. For POS, write a maxterm for each row with output 0 and AND them.</p>
-<h2>Karnaugh map (K-map)</h2>
+<h2>🗺️ Karnaugh map (K-map)</h2>
 <p>A graphical method to minimise Boolean expressions (up to 4 variables).
 - 2 variables: 4 cells. 3 variables: 8 cells. 4 variables: 16 cells.
 - Cells are numbered in <strong>Gray code</strong> order (00, 01, 11, 10), so adjacent cells differ by one bit.
@@ -218,7 +222,7 @@ A(A+B) = AA + AB = A + AB = A(1 + B) = A·1 = A.</p>
   4. For each group, keep the variables that do not change. Write the product term.
   5. OR all the product terms.</p>
 <p><strong>Example (3 variables):</strong> F = Σ(1, 3, 5, 7) means all minterms where C = 1. Grouping all four 1s gives <strong>F = C</strong>.</p>
-<h2>Logic gates</h2>
+<h2>🚪 Logic gates</h2>
 <table>
 <thead>
 <tr>
@@ -257,13 +261,18 @@ A(A+B) = AA + AB = A + AB = A(1 + B) = A·1 = A.</p>
 </table>
 <p>NAND and NOR are <strong>universal gates</strong>: any circuit can be built from either one.</p>
 <p><strong>Logic gate:</strong> an electronic circuit that performs a basic logical operation on one or more inputs and gives one output. (<code>IF()</code> is not a logic gate.)</p>
-<h2>Most likely exam questions (Unit 4)</h2>
+<h2>🎯 Most likely exam questions (Unit 4)</h2>
+<blockquote>
 <ul>
 <li>State and prove De Morgan's theorems (truth table proof).</li>
 <li>Minimise an expression using K-map.</li>
 <li>Draw the truth table of AND, OR, NOT, NAND, NOR.</li>
 <li>Reduce an expression with Boolean laws.</li>
-<li>Define Boolean variable, constant and operator (2 marks).</li>
-</ul></article>
+<li>Define Boolean variable, constant and operator (2 marks).
+</li>
+</ul>
+</blockquote>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
 <div class="pager"><a href="03-database-sql.html">← Database and SQL</a><a class="next" href="05-networking.html">Networking →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

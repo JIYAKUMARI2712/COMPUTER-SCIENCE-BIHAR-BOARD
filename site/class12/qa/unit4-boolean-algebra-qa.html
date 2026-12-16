@@ -66,48 +66,86 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../../index.html">🏠 Home</a><h4>Overview</h4><a href="../../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../01-cpp-oop.html">💻 C++ and OOP</a><a href="../02-data-structures.html">🧱 Data Structures</a><a href="../03-database-sql.html">🗄️ Database and SQL</a><a href="../04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a class="active" href="unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../../practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../../index.html">🏠 Home</a><h4>Overview</h4><a href="../../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../01-cpp-oop.html">💻 C++ and OOP</a><a href="../02-data-structures.html">🧱 Data Structures</a><a href="../03-database-sql.html">🗄️ Database and SQL</a><a href="../04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a class="active" href="unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../../2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="../../practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>❓ Unit 4: Boolean Q&amp;A</h1><p>Class 12 Questions</p></div>
-<article><h1>Unit 4: Boolean Algebra: Questions and Answers</h1>
-<h2>Part A: Short Questions (2 marks)</h2>
-<div class="qa-q"><p><strong>1. What is Boolean algebra?</strong>
-It is a branch of algebra where variables have only two values, 0 and 1. It was given by George Boole.</p></div>
-<div class="qa-q"><p><strong>2. What is a Boolean variable?</strong>
-A variable that can be only 0 or 1.</p></div>
-<div class="qa-q"><p><strong>3. What is a Boolean constant?</strong>
-The fixed values 0 and 1.</p></div>
-<div class="qa-q"><p><strong>4. Name the basic Boolean operators.</strong>
-AND (<code>.</code>), OR (<code>+</code>), NOT (<code>'</code>).</p></div>
-<div class="qa-q"><p><strong>5. What is a truth table?</strong>
-A table that lists all input combinations and the output for each. For n inputs there are 2ⁿ rows.</p></div>
-<div class="qa-q"><p><strong>6. State De Morgan's laws.</strong>
-(A + B)' = A' . B' and (A . B)' = A' + B'</p></div>
-<div class="qa-q"><p><strong>7. What is the principle of duality?</strong>
-If you swap AND with OR, and 0 with 1, in a true Boolean statement, the new statement is also true. Example: dual of A + 0 = A is A . 1 = A.</p></div>
-<div class="qa-q"><p><strong>8. State the absorption law.</strong>
-A + AB = A and A(A + B) = A.</p></div>
-<div class="qa-q"><p><strong>9. State the idempotent law.</strong>
-A + A = A and A . A = A.</p></div>
-<div class="qa-q"><p><strong>10. State the involution law.</strong>
-(A')' = A.</p></div>
-<div class="qa-q"><p><strong>11. What is a minterm?</strong>
-A product (AND) term containing all variables, in normal or complemented form. It gives output 1 for one input combination.</p></div>
-<div class="qa-q"><p><strong>12. What is a maxterm?</strong>
-A sum (OR) term containing all variables. It gives output 0 for one input combination.</p></div>
-<div class="qa-q"><p><strong>13. What is SOP?</strong>
-Sum of Products: an OR of AND terms. Example: AB + A'C.</p></div>
-<div class="qa-q"><p><strong>14. What is POS?</strong>
-Product of Sums: an AND of OR terms. Example: (A + B)(A' + C).</p></div>
-<div class="qa-q"><p><strong>15. What is a Karnaugh map?</strong>
-A grid method to simplify Boolean expressions without long algebra. It works for up to 4 variables.</p></div>
-<div class="qa-q"><p><strong>16. What is a logic gate?</strong>
-An electronic circuit with one or more inputs and one output that does a basic logical operation.</p></div>
-<div class="qa-q"><p><strong>17. What are universal gates?</strong>
-NAND and NOR. Any circuit can be built using only one of them.</p></div>
+<article><h1>🔣 Unit 4: Boolean Algebra: Questions and Answers</h1>
+<blockquote>
+<p>🔣 <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Class 12 · Unit 4 Q&amp;A</em><br />
+<a href="../../README.html">🏠 Home</a>  ·  <a href="../../class11/class11-notes.html">📘 Class 11</a></p>
+</blockquote>
+<h2>⚡ Part A: Short Questions (2 marks)</h2>
+<p><strong>🔹 Q1. What is Boolean algebra?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> It is a branch of algebra where variables have only two values, 0 and 1. It was given by George Boole.</p>
+</blockquote>
+<p><strong>🔹 Q2. What is a Boolean variable?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A variable that can be only 0 or 1.</p>
+</blockquote>
+<p><strong>🔹 Q3. What is a Boolean constant?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> The fixed values 0 and 1.</p>
+</blockquote>
+<p><strong>🔹 Q4. Name the basic Boolean operators.</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> AND (<code>.</code>), OR (<code>+</code>), NOT (<code>'</code>).</p>
+</blockquote>
+<p><strong>🔹 Q5. What is a truth table?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A table that lists all input combinations and the output for each. For n inputs there are 2ⁿ rows.</p>
+</blockquote>
+<p><strong>🔹 Q6. State De Morgan's laws.</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> (A + B)' = A' . B' and (A . B)' = A' + B'</p>
+</blockquote>
+<p><strong>🔹 Q7. What is the principle of duality?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> If you swap AND with OR, and 0 with 1, in a true Boolean statement, the new statement is also true. Example: dual of A + 0 = A is A . 1 = A.</p>
+</blockquote>
+<p><strong>🔹 Q8. State the absorption law.</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A + AB = A and A(A + B) = A.</p>
+</blockquote>
+<p><strong>🔹 Q9. State the idempotent law.</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A + A = A and A . A = A.</p>
+</blockquote>
+<p><strong>🔹 Q10. State the involution law.</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> (A')' = A.</p>
+</blockquote>
+<p><strong>🔹 Q11. What is a minterm?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A product (AND) term containing all variables, in normal or complemented form. It gives output 1 for one input combination.</p>
+</blockquote>
+<p><strong>🔹 Q12. What is a maxterm?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A sum (OR) term containing all variables. It gives output 0 for one input combination.</p>
+</blockquote>
+<p><strong>🔹 Q13. What is SOP?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Sum of Products: an OR of AND terms. Example: AB + A'C.</p>
+</blockquote>
+<p><strong>🔹 Q14. What is POS?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Product of Sums: an AND of OR terms. Example: (A + B)(A' + C).</p>
+</blockquote>
+<p><strong>🔹 Q15. What is a Karnaugh map?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A grid method to simplify Boolean expressions without long algebra. It works for up to 4 variables.</p>
+</blockquote>
+<p><strong>🔹 Q16. What is a logic gate?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> An electronic circuit with one or more inputs and one output that does a basic logical operation.</p>
+</blockquote>
+<p><strong>🔹 Q17. What are universal gates?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> NAND and NOR. Any circuit can be built using only one of them.</p>
+</blockquote>
 <hr />
-<h2>Part B: Long Questions (5 marks)</h2>
-<h3>Q1. Write the truth tables of AND, OR, NOT, NAND and NOR.</h3>
+<h2>📝 Part B: Long Questions (5 marks)</h2>
+<h3>📝 Q1. Write the truth tables of AND, OR, NOT, NAND and NOR.</h3>
 <table>
 <thead>
 <tr>
@@ -159,7 +197,7 @@ NAND and NOR. Any circuit can be built using only one of them.</p></div>
 </tr>
 </tbody>
 </table>
-<h3>Q2. Prove De Morgan's law (A + B)' = A' . B' using a truth table.</h3>
+<h3>📝 Q2. Prove De Morgan's law (A + B)' = A' . B' using a truth table.</h3>
 <table>
 <thead>
 <tr>
@@ -213,13 +251,13 @@ NAND and NOR. Any circuit can be built using only one of them.</p></div>
 </table>
 <p>The columns (A+B)' and A'.B' are the same. So the law is proved.
 The second law, (A.B)' = A' + B', is proved the same way.</p>
-<h3>Q3. Prove the absorption law A(A + B) = A.</h3>
+<h3>📝 Q3. Prove the absorption law A(A + B) = A.</h3>
 <p>A(A + B) = A.A + A.B  (distributive law)
 = A + AB  (A.A = A)
 = A(1 + B)  (take A common)
 = A . 1  (1 + B = 1)
 = <strong>A</strong></p>
-<h3>Q4. Simplify: F = A'B + AB + AB'.</h3>
+<h3>📝 Q4. Simplify: F = A'B + AB + AB'.</h3>
 <p>F = A'B + AB + AB'
 = B(A' + A) + AB'
 = B . 1 + AB'
@@ -228,7 +266,7 @@ The second law, (A.B)' = A' + B', is proved the same way.</p>
 B + B'A = B + A. So B + AB' = B + A.</p>
 <p><strong>F = A + B</strong></p>
 <p>(Check with A=0, B=1: A'B = 1, so F = 1. A + B = 1. Matches.)</p>
-<h3>Q5. Simplify using a K-map: F(A, B, C) = Σ(0, 1, 2, 3, 6, 7).</h3>
+<h3>📝 Q5. Simplify using a K-map: F(A, B, C) = Σ(0, 1, 2, 3, 6, 7).</h3>
 <p>The 3-variable K-map has 8 cells. Place 1 in cells 0, 1, 2, 3, 6, 7.</p>
 <table>
 <thead>
@@ -262,7 +300,7 @@ B + B'A = B + A. So B + AB' = B + A.</p>
 <li>Group 2: m3, m2, m7, m6 (the two middle-right columns). B = 1 in all, so the term is <strong>B</strong>.</li>
 </ul>
 <p><strong>F = A' + B</strong></p>
-<h3>Q6. Steps to simplify with a K-map.</h3>
+<h3>📝 Q6. Steps to simplify with a K-map.</h3>
 <ol>
 <li>Draw the map: 2 variables = 4 cells, 3 variables = 8 cells, 4 variables = 16 cells.</li>
 <li>Label rows and columns in Gray code order (00, 01, 11, 10).</li>
@@ -272,7 +310,7 @@ B + B'A = B + A. So B + AB' = B + A.</p>
 <li>For each group, keep only the variables that do not change.</li>
 <li>OR the terms of all groups.</li>
 </ol>
-<h3>Q7. Explain the basic logic gates.</h3>
+<h3>📝 Q7. Explain the basic logic gates.</h3>
 <ul>
 <li><strong>NOT:</strong> one input. The output is the opposite. A → A'.</li>
 <li><strong>AND:</strong> output is 1 only if all inputs are 1.</li>
@@ -281,130 +319,165 @@ B + B'A = B + A. So B + AB' = B + A.</p>
 <li><strong>NOR:</strong> OR followed by NOT. Output is 1 only if all inputs are 0.</li>
 </ul>
 <hr />
-<h2>Part C: Objective Questions (MCQ)</h2>
-<div class="mcq">
-<p class="mq"><strong>1. A + 1 =</strong></p>
-<p><strong>(A)</strong> A &nbsp;&nbsp; <strong>(B)</strong> 1 &nbsp;&nbsp; <strong>(C)</strong> 0 &nbsp;&nbsp; <strong>(D)</strong> A'</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>2. A . 0 =</strong></p>
-<p><strong>(A)</strong> A &nbsp;&nbsp; <strong>(B)</strong> 1 &nbsp;&nbsp; <strong>(C)</strong> 0 &nbsp;&nbsp; <strong>(D)</strong> A'</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>3. A + A' =</strong></p>
-<p><strong>(A)</strong> 0 &nbsp;&nbsp; <strong>(B)</strong> 1 &nbsp;&nbsp; <strong>(C)</strong> A &nbsp;&nbsp; <strong>(D)</strong> A'</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>4. A . A' =</strong></p>
-<p><strong>(A)</strong> 0 &nbsp;&nbsp; <strong>(B)</strong> 1 &nbsp;&nbsp; <strong>(C)</strong> A &nbsp;&nbsp; <strong>(D)</strong> A'</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>5. A + A =</strong></p>
-<p><strong>(A)</strong> 2A &nbsp;&nbsp; <strong>(B)</strong> A &nbsp;&nbsp; <strong>(C)</strong> 1 &nbsp;&nbsp; <strong>(D)</strong> 0</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>6. A . A =</strong></p>
-<p><strong>(A)</strong> A &nbsp;&nbsp; <strong>(B)</strong> A² &nbsp;&nbsp; <strong>(C)</strong> 0 &nbsp;&nbsp; <strong>(D)</strong> 1</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>7. (A + B)' =</strong></p>
-<p><strong>(A)</strong> A' + B' &nbsp;&nbsp; <strong>(B)</strong> A'.B' &nbsp;&nbsp; <strong>(C)</strong> A.B &nbsp;&nbsp; <strong>(D)</strong> A + B</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>8. (A . B)' =</strong></p>
-<p><strong>(A)</strong> A'.B' &nbsp;&nbsp; <strong>(B)</strong> A' + B' &nbsp;&nbsp; <strong>(C)</strong> A + B &nbsp;&nbsp; <strong>(D)</strong> A.B</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>9. A + AB =</strong></p>
-<p><strong>(A)</strong> B &nbsp;&nbsp; <strong>(B)</strong> A &nbsp;&nbsp; <strong>(C)</strong> AB &nbsp;&nbsp; <strong>(D)</strong> 1</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>10. A(A + B) =</strong></p>
-<p><strong>(A)</strong> AB &nbsp;&nbsp; <strong>(B)</strong> 1 &nbsp;&nbsp; <strong>(C)</strong> A + B &nbsp;&nbsp; <strong>(D)</strong> A</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>11. (A')' =</strong></p>
-<p><strong>(A)</strong> A' &nbsp;&nbsp; <strong>(B)</strong> A &nbsp;&nbsp; <strong>(C)</strong> 0 &nbsp;&nbsp; <strong>(D)</strong> 1</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>12. The output of a NAND gate is 0 when:</strong></p>
-<p><strong>(A)</strong> any input is 0 &nbsp;&nbsp; <strong>(B)</strong> all inputs are 1 &nbsp;&nbsp; <strong>(C)</strong> all inputs are 0 &nbsp;&nbsp; <strong>(D)</strong> never</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>13. The output of a NOR gate is 1 when:</strong></p>
-<p><strong>(A)</strong> all inputs are 0 &nbsp;&nbsp; <strong>(B)</strong> any input is 1 &nbsp;&nbsp; <strong>(C)</strong> all inputs are 1 &nbsp;&nbsp; <strong>(D)</strong> never</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>14. Universal gates are:</strong></p>
-<p><strong>(A)</strong> AND, OR &nbsp;&nbsp; <strong>(B)</strong> NAND, NOR &nbsp;&nbsp; <strong>(C)</strong> NOT, AND &nbsp;&nbsp; <strong>(D)</strong> OR, NOT</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>15. The dual of A + 0 = A is:</strong></p>
-<p><strong>(A)</strong> A . 0 = A &nbsp;&nbsp; <strong>(B)</strong> A . 1 = A &nbsp;&nbsp; <strong>(C)</strong> A + 1 = A &nbsp;&nbsp; <strong>(D)</strong> A' = A</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>16. Boolean values are:</strong></p>
-<p><strong>(A)</strong> 0 and 1 &nbsp;&nbsp; <strong>(B)</strong> 1 and 2 &nbsp;&nbsp; <strong>(C)</strong> true only &nbsp;&nbsp; <strong>(D)</strong> any number</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>17. A truth table with 3 inputs has how many rows?</strong></p>
-<p><strong>(A)</strong> 3 &nbsp;&nbsp; <strong>(B)</strong> 6 &nbsp;&nbsp; <strong>(C)</strong> 8 &nbsp;&nbsp; <strong>(D)</strong> 9</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>18. A K-map for 3 variables has how many cells?</strong></p>
-<p><strong>(A)</strong> 4 &nbsp;&nbsp; <strong>(B)</strong> 8 &nbsp;&nbsp; <strong>(C)</strong> 16 &nbsp;&nbsp; <strong>(D)</strong> 6</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>19. A K-map for 4 variables has how many cells?</strong></p>
-<p><strong>(A)</strong> 8 &nbsp;&nbsp; <strong>(B)</strong> 12 &nbsp;&nbsp; <strong>(C)</strong> 16 &nbsp;&nbsp; <strong>(D)</strong> 32</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>20. Groups in a K-map must be of size:</strong></p>
-<p><strong>(A)</strong> any number &nbsp;&nbsp; <strong>(B)</strong> power of 2 &nbsp;&nbsp; <strong>(C)</strong> odd only &nbsp;&nbsp; <strong>(D)</strong> 3 only</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>21. K-map cells are labelled in:</strong></p>
-<p><strong>(A)</strong> binary order &nbsp;&nbsp; <strong>(B)</strong> Gray code &nbsp;&nbsp; <strong>(C)</strong> decimal order &nbsp;&nbsp; <strong>(D)</strong> random</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>22. SOP stands for:</strong></p>
-<p><strong>(A)</strong> Sum of Products &nbsp;&nbsp; <strong>(B)</strong> Sum of Powers &nbsp;&nbsp; <strong>(C)</strong> Set of Products &nbsp;&nbsp; <strong>(D)</strong> Sum of Primes</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>23. POS stands for:</strong></p>
-<p><strong>(A)</strong> Product of Sums &nbsp;&nbsp; <strong>(B)</strong> Power of Sums &nbsp;&nbsp; <strong>(C)</strong> Product of Sets &nbsp;&nbsp; <strong>(D)</strong> Point of Sum</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>24. A product term containing all variables is a:</strong></p>
-<p><strong>(A)</strong> maxterm &nbsp;&nbsp; <strong>(B)</strong> minterm &nbsp;&nbsp; <strong>(C)</strong> literal &nbsp;&nbsp; <strong>(D)</strong> gate</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>25. A sum term containing all variables is a:</strong></p>
-<p><strong>(A)</strong> maxterm &nbsp;&nbsp; <strong>(B)</strong> minterm &nbsp;&nbsp; <strong>(C)</strong> literal &nbsp;&nbsp; <strong>(D)</strong> gate</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>26. A + A'B =</strong></p>
-<p><strong>(A)</strong> A &nbsp;&nbsp; <strong>(B)</strong> B &nbsp;&nbsp; <strong>(C)</strong> A + B &nbsp;&nbsp; <strong>(D)</strong> AB</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>27. 1 + 1 in Boolean algebra =</strong></p>
-<p><strong>(A)</strong> 2 &nbsp;&nbsp; <strong>(B)</strong> 0 &nbsp;&nbsp; <strong>(C)</strong> 1 &nbsp;&nbsp; <strong>(D)</strong> 10</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>28. A NOT gate has how many inputs?</strong></p>
-<p><strong>(A)</strong> 1 &nbsp;&nbsp; <strong>(B)</strong> 2 &nbsp;&nbsp; <strong>(C)</strong> 3 &nbsp;&nbsp; <strong>(D)</strong> 4</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>29. Which of these is NOT a logic gate?</strong></p>
-<p><strong>(A)</strong> AND &nbsp;&nbsp; <strong>(B)</strong> NOR &nbsp;&nbsp; <strong>(C)</strong> IF() &nbsp;&nbsp; <strong>(D)</strong> NAND</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>30. Boolean algebra was given by:</strong></p>
-<p><strong>(A)</strong> Charles Babbage &nbsp;&nbsp; <strong>(B)</strong> George Boole &nbsp;&nbsp; <strong>(C)</strong> Alan Turing &nbsp;&nbsp; <strong>(D)</strong> John Napier</p>
-</div>
-<h3>Answer Key</h3>
-<div class="answer-key"><p>1-B, 2-C, 3-B, 4-A, 5-B, 6-A, 7-B, 8-B, 9-B, 10-D,
-11-B, 12-B, 13-A, 14-B, 15-B, 16-A, 17-C, 18-B, 19-C, 20-B,
-21-B, 22-A, 23-A, 24-B, 25-A, 26-C, 27-C, 28-A, 29-C, 30-B</p></div></article>
+<h2>🧠 Part C: Objective Questions (MCQ)</h2>
+<p><strong>🧠 Q1.</strong> A + 1 =<br />
+&emsp;<strong>(A)</strong> A  │  <strong>(B)</strong> 1  │  <strong>(C)</strong> 0  │  <strong>(D)</strong> A'</p>
+<p><strong>🧠 Q2.</strong> A . 0 =<br />
+&emsp;<strong>(A)</strong> A  │  <strong>(B)</strong> 1  │  <strong>(C)</strong> 0  │  <strong>(D)</strong> A'</p>
+<p><strong>🧠 Q3.</strong> A + A' =<br />
+&emsp;<strong>(A)</strong> 0  │  <strong>(B)</strong> 1  │  <strong>(C)</strong> A  │  <strong>(D)</strong> A'</p>
+<p><strong>🧠 Q4.</strong> A . A' =<br />
+&emsp;<strong>(A)</strong> 0  │  <strong>(B)</strong> 1  │  <strong>(C)</strong> A  │  <strong>(D)</strong> A'</p>
+<p><strong>🧠 Q5.</strong> A + A =<br />
+&emsp;<strong>(A)</strong> 2A  │  <strong>(B)</strong> A  │  <strong>(C)</strong> 1  │  <strong>(D)</strong> 0</p>
+<p><strong>🧠 Q6.</strong> A . A =<br />
+&emsp;<strong>(A)</strong> A  │  <strong>(B)</strong> A²  │  <strong>(C)</strong> 0  │  <strong>(D)</strong> 1</p>
+<p><strong>🧠 Q7.</strong> (A + B)' =<br />
+&emsp;<strong>(A)</strong> A' + B'  │  <strong>(B)</strong> A'.B'  │  <strong>(C)</strong> A.B  │  <strong>(D)</strong> A + B</p>
+<p><strong>🧠 Q8.</strong> (A . B)' =<br />
+&emsp;<strong>(A)</strong> A'.B'  │  <strong>(B)</strong> A' + B'  │  <strong>(C)</strong> A + B  │  <strong>(D)</strong> A.B</p>
+<p><strong>🧠 Q9.</strong> A + AB =<br />
+&emsp;<strong>(A)</strong> B  │  <strong>(B)</strong> A  │  <strong>(C)</strong> AB  │  <strong>(D)</strong> 1</p>
+<p><strong>🧠 Q10.</strong> A(A + B) =<br />
+&emsp;<strong>(A)</strong> AB  │  <strong>(B)</strong> 1  │  <strong>(C)</strong> A + B  │  <strong>(D)</strong> A</p>
+<p><strong>🧠 Q11.</strong> (A')' =<br />
+&emsp;<strong>(A)</strong> A'  │  <strong>(B)</strong> A  │  <strong>(C)</strong> 0  │  <strong>(D)</strong> 1</p>
+<p><strong>🧠 Q12.</strong> The output of a NAND gate is 0 when:<br />
+&emsp;<strong>(A)</strong> any input is 0  │  <strong>(B)</strong> all inputs are 1  │  <strong>(C)</strong> all inputs are 0  │  <strong>(D)</strong> never</p>
+<p><strong>🧠 Q13.</strong> The output of a NOR gate is 1 when:<br />
+&emsp;<strong>(A)</strong> all inputs are 0  │  <strong>(B)</strong> any input is 1  │  <strong>(C)</strong> all inputs are 1  │  <strong>(D)</strong> never</p>
+<p><strong>🧠 Q14.</strong> Universal gates are:<br />
+&emsp;<strong>(A)</strong> AND, OR  │  <strong>(B)</strong> NAND, NOR  │  <strong>(C)</strong> NOT, AND  │  <strong>(D)</strong> OR, NOT</p>
+<p><strong>🧠 Q15.</strong> The dual of A + 0 = A is:<br />
+&emsp;<strong>(A)</strong> A . 0 = A  │  <strong>(B)</strong> A . 1 = A  │  <strong>(C)</strong> A + 1 = A  │  <strong>(D)</strong> A' = A</p>
+<p><strong>🧠 Q16.</strong> Boolean values are:<br />
+&emsp;<strong>(A)</strong> 0 and 1  │  <strong>(B)</strong> 1 and 2  │  <strong>(C)</strong> true only  │  <strong>(D)</strong> any number</p>
+<p><strong>🧠 Q17.</strong> A truth table with 3 inputs has how many rows?<br />
+&emsp;<strong>(A)</strong> 3  │  <strong>(B)</strong> 6  │  <strong>(C)</strong> 8  │  <strong>(D)</strong> 9</p>
+<p><strong>🧠 Q18.</strong> A K-map for 3 variables has how many cells?<br />
+&emsp;<strong>(A)</strong> 4  │  <strong>(B)</strong> 8  │  <strong>(C)</strong> 16  │  <strong>(D)</strong> 6</p>
+<p><strong>🧠 Q19.</strong> A K-map for 4 variables has how many cells?<br />
+&emsp;<strong>(A)</strong> 8  │  <strong>(B)</strong> 12  │  <strong>(C)</strong> 16  │  <strong>(D)</strong> 32</p>
+<p><strong>🧠 Q20.</strong> Groups in a K-map must be of size:<br />
+&emsp;<strong>(A)</strong> any number  │  <strong>(B)</strong> power of 2  │  <strong>(C)</strong> odd only  │  <strong>(D)</strong> 3 only</p>
+<p><strong>🧠 Q21.</strong> K-map cells are labelled in:<br />
+&emsp;<strong>(A)</strong> binary order  │  <strong>(B)</strong> Gray code  │  <strong>(C)</strong> decimal order  │  <strong>(D)</strong> random</p>
+<p><strong>🧠 Q22.</strong> SOP stands for:<br />
+&emsp;<strong>(A)</strong> Sum of Products  │  <strong>(B)</strong> Sum of Powers  │  <strong>(C)</strong> Set of Products  │  <strong>(D)</strong> Sum of Primes</p>
+<p><strong>🧠 Q23.</strong> POS stands for:<br />
+&emsp;<strong>(A)</strong> Product of Sums  │  <strong>(B)</strong> Power of Sums  │  <strong>(C)</strong> Product of Sets  │  <strong>(D)</strong> Point of Sum</p>
+<p><strong>🧠 Q24.</strong> A product term containing all variables is a:<br />
+&emsp;<strong>(A)</strong> maxterm  │  <strong>(B)</strong> minterm  │  <strong>(C)</strong> literal  │  <strong>(D)</strong> gate</p>
+<p><strong>🧠 Q25.</strong> A sum term containing all variables is a:<br />
+&emsp;<strong>(A)</strong> maxterm  │  <strong>(B)</strong> minterm  │  <strong>(C)</strong> literal  │  <strong>(D)</strong> gate</p>
+<p><strong>🧠 Q26.</strong> A + A'B =<br />
+&emsp;<strong>(A)</strong> A  │  <strong>(B)</strong> B  │  <strong>(C)</strong> A + B  │  <strong>(D)</strong> AB</p>
+<p><strong>🧠 Q27.</strong> 1 + 1 in Boolean algebra =<br />
+&emsp;<strong>(A)</strong> 2  │  <strong>(B)</strong> 0  │  <strong>(C)</strong> 1  │  <strong>(D)</strong> 10</p>
+<p><strong>🧠 Q28.</strong> A NOT gate has how many inputs?<br />
+&emsp;<strong>(A)</strong> 1  │  <strong>(B)</strong> 2  │  <strong>(C)</strong> 3  │  <strong>(D)</strong> 4</p>
+<p><strong>🧠 Q29.</strong> Which of these is NOT a logic gate?<br />
+&emsp;<strong>(A)</strong> AND  │  <strong>(B)</strong> NOR  │  <strong>(C)</strong> IF()  │  <strong>(D)</strong> NAND</p>
+<p><strong>🧠 Q30.</strong> Boolean algebra was given by:<br />
+&emsp;<strong>(A)</strong> Charles Babbage  │  <strong>(B)</strong> George Boole  │  <strong>(C)</strong> Alan Turing  │  <strong>(D)</strong> John Napier</p>
+<h3>🔑 Answer Key</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Q</strong></th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Ans</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>D</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Q</strong></th>
+<th style="text-align: center;">11</th>
+<th style="text-align: center;">12</th>
+<th style="text-align: center;">13</th>
+<th style="text-align: center;">14</th>
+<th style="text-align: center;">15</th>
+<th style="text-align: center;">16</th>
+<th style="text-align: center;">17</th>
+<th style="text-align: center;">18</th>
+<th style="text-align: center;">19</th>
+<th style="text-align: center;">20</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Ans</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Q</strong></th>
+<th style="text-align: center;">21</th>
+<th style="text-align: center;">22</th>
+<th style="text-align: center;">23</th>
+<th style="text-align: center;">24</th>
+<th style="text-align: center;">25</th>
+<th style="text-align: center;">26</th>
+<th style="text-align: center;">27</th>
+<th style="text-align: center;">28</th>
+<th style="text-align: center;">29</th>
+<th style="text-align: center;">30</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Ans</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
 <div class="pager"><a href="unit3-database-sql-qa.html">← Unit 3: SQL Q&amp;A</a><a class="next" href="unit5-networking-qa.html">Unit 5: Networking Q&amp;A →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

@@ -66,17 +66,21 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="01-cpp-oop.html">💻 C++ and OOP</a><a href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a class="active" href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="01-cpp-oop.html">💻 C++ and OOP</a><a href="02-data-structures.html">🧱 Data Structures</a><a href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a class="active" href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>🌐 Networking</h1><p>Class 12 Notes</p></div>
-<article><h1>Unit 5: Communication and Network Concepts (8 marks)</h1>
-<h2>Evolution</h2>
+<article><h1>🌐 Unit 5: Communication and Network Concepts (8 marks)</h1>
+<blockquote>
+<p>🌐 <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Class 12 · Unit 5</em><br />
+<a href="../README.html">🏠 Home</a>  ·  <a href="../class11/class11-notes.html">📘 Class 11</a></p>
+</blockquote>
+<h2>📌 Evolution</h2>
 <ul>
 <li><strong>ARPANET:</strong> the first network (1969, US Department of Defence). It was the first to use the TCP/IP protocol suite.</li>
 <li><strong>Internet:</strong> a global network of networks.</li>
 <li><strong>Interspace:</strong> a network space for sharing information and applications.</li>
 </ul>
-<h2>Basic terms</h2>
+<h2>📌 Basic terms</h2>
 <table>
 <thead>
 <tr>
@@ -103,13 +107,13 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h2>Switching techniques</h2>
+<h2>🌐 Switching techniques</h2>
 <ul>
 <li><strong>Circuit switching:</strong> a dedicated path is set up for the whole communication (telephone).</li>
 <li><strong>Message switching:</strong> whole messages are stored and forwarded.</li>
 <li><strong>Packet switching:</strong> data is divided into packets that travel independently (Internet).</li>
 </ul>
-<h2>Transmission media</h2>
+<h2>🌐 Transmission media</h2>
 <table>
 <thead>
 <tr>
@@ -136,7 +140,7 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h2>Network devices</h2>
+<h2>🌐 Network devices</h2>
 <table>
 <thead>
 <tr>
@@ -179,13 +183,13 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h2>Types of network</h2>
+<h2>🌐 Types of network</h2>
 <ul>
 <li><strong>LAN:</strong> a small area such as a room or building (up to a few km).</li>
 <li><strong>MAN:</strong> a city.</li>
 <li><strong>WAN:</strong> a large geographical area such as countries (the Internet is the largest WAN).</li>
 </ul>
-<h2>Topologies</h2>
+<h2>🌐 Topologies</h2>
 <table>
 <thead>
 <tr>
@@ -212,10 +216,10 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h2>OSI and TCP/IP</h2>
+<h2>📌 OSI and TCP/IP</h2>
 <p><strong>OSI model: 7 layers</strong> (top to bottom): Application, Presentation, Session, Transport, Network, Data Link, Physical.
 - Transport layer protocols: <strong>TCP</strong> and <strong>UDP</strong> (FTP is in the application layer).</p>
-<h2>Protocols</h2>
+<h2>🌐 Protocols</h2>
 <table>
 <thead>
 <tr>
@@ -254,16 +258,16 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h2>Wireless / mobile communication</h2>
+<h2>📌 Wireless / mobile communication</h2>
 <p>GSM, CDMA, WLL (Wireless Local Loop), 3G, SMS.</p>
-<h2>Internet services</h2>
+<h2>🌍 Internet services</h2>
 <ul>
 <li><strong>Email (Electronic mail):</strong> sending messages electronically. Example: rediffmail.com is an email service.</li>
 <li><strong>Voice mail:</strong> a stored voice message sent to a mailbox.</li>
 <li><strong>Chat:</strong> real-time text communication.</li>
 <li><strong>Video conferencing:</strong> live audio and video link between distant people.</li>
 </ul>
-<h2>Network security</h2>
+<h2>🌐 Network security</h2>
 <ul>
 <li><strong>Cyber law:</strong> laws governing computers and the Internet. In India the IT Act 2000.</li>
 <li><strong>Virus:</strong> a harmful program that replicates and damages data. Prevent with antivirus.</li>
@@ -272,7 +276,7 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 <li><strong>Hacking:</strong> unauthorised access to a computer system.</li>
 <li><strong>Threat types:</strong> external threats (DoS, back-door, front-door) and internal threats.</li>
 </ul>
-<h2>Web terminology</h2>
+<h2>🌍 Web terminology</h2>
 <table>
 <thead>
 <tr>
@@ -323,13 +327,18 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h2>Most likely exam questions (Unit 5)</h2>
+<h2>🎯 Most likely exam questions (Unit 5)</h2>
+<blockquote>
 <ul>
 <li>Define WAN, LAN, MAN.</li>
 <li>Network devices: hub, switch, router, repeater, modem.</li>
 <li>Topologies: bus, star, tree, with diagram.</li>
 <li>Protocols: TCP/IP, HTTP, FTP.</li>
-<li>Define search engine, voice mail, URL, firewall, virus.</li>
-</ul></article>
+<li>Define search engine, voice mail, URL, firewall, virus.
+</li>
+</ul>
+</blockquote>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
 <div class="pager"><a href="04-boolean-algebra.html">← Boolean Algebra</a><a class="next" href="qa/unit1-cpp-qa.html">Unit 1: C++ Q&amp;A →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

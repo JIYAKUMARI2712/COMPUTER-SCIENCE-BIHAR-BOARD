@@ -66,11 +66,15 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="01-cpp-oop.html">💻 C++ and OOP</a><a href="02-data-structures.html">🧱 Data Structures</a><a class="active" href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="01-cpp-oop.html">💻 C++ and OOP</a><a href="02-data-structures.html">🧱 Data Structures</a><a class="active" href="03-database-sql.html">🗄️ Database and SQL</a><a href="04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>🗄️ Database and SQL</h1><p>Class 12 Notes</p></div>
-<article><h1>Unit 3: Database and SQL (8 marks, plus 10 practical marks)</h1>
-<h2>1. Basic terms</h2>
+<article><h1>🗄️ Unit 3: Database and SQL (8 marks, plus 10 practical marks)</h1>
+<blockquote>
+<p>🗄️ <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Class 12 · Unit 3</em><br />
+<a href="../README.html">🏠 Home</a>  ·  <a href="../class11/class11-notes.html">📘 Class 11</a></p>
+</blockquote>
+<h2>📌 1. Basic terms</h2>
 <table>
 <thead>
 <tr>
@@ -129,7 +133,7 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 - <strong>DCL</strong> (Data Control Language): GRANT, REVOKE.
 - <strong>TCL</strong> (Transaction Control Language): COMMIT, ROLLBACK, SAVEPOINT.
 - (Not a SQL component: "ADL".)</p>
-<h2>2. DBMS vs RDBMS (5-mark question)</h2>
+<h2>📌 2. DBMS vs RDBMS (5-mark question)</h2>
 <table>
 <thead>
 <tr>
@@ -168,7 +172,7 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h2>3. Keys</h2>
+<h2>🔑 3. Keys</h2>
 <table>
 <thead>
 <tr>
@@ -199,27 +203,27 @@ function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('
 </tr>
 </tbody>
 </table>
-<h2>4. Relational algebra</h2>
+<h2>🧮 4. Relational algebra</h2>
 <ul>
 <li><strong>Selection (σ):</strong> picks rows that satisfy a condition.</li>
 <li><strong>Projection (π):</strong> picks specified columns.</li>
 <li><strong>Union (∪):</strong> all tuples in either relation (relations must be union-compatible).</li>
 <li><strong>Cartesian product (×):</strong> every row of one table paired with every row of the other. Degree = d1 + d2, cardinality = c1 × c2.</li>
 </ul>
-<h2>5. Normalisation and anomalies</h2>
+<h2>📐 5. Normalisation and anomalies</h2>
 <p><strong>Data anomalies:</strong> problems from redundancy, namely insertion, deletion and update anomalies.</p>
 <p><strong>Normalisation:</strong> organising data to reduce redundancy.
 - 1NF: all attribute values are atomic.
 - 2NF: 1NF and no partial dependency.
 - 3NF: 2NF and no transitive dependency.
 - BCNF: a stricter version of 3NF (the form most similar to 3NF).</p>
-<h2>6. E-R diagram</h2>
+<h2>📌 6. E-R diagram</h2>
 <p>A diagram that shows entities, attributes and relationships.
 - Rectangle: entity. Ellipse: attribute. Diamond: relationship. Lines connect them.
 - Relationship types: one-to-one, one-to-many, many-to-many.</p>
-<h2>7. SQL</h2>
+<h2>🗄️ 7. SQL</h2>
 <p><strong>Data types:</strong> NUMBER (INT), CHARACTER (CHAR, VARCHAR), DATE. (Boolean is not in this syllabus's list.)</p>
-<h3>Commands with examples</h3>
+<h3>🔹 Commands with examples</h3>
 <p>Assume a table <code>STUDENT(Roll, Name, Class, Marks, City)</code>.</p>
 <pre data-lang="sql"><code class="language-sql">-- CREATE TABLE
 CREATE TABLE STUDENT (
@@ -270,13 +274,18 @@ DROP TABLE STUDENT;
 - <code>WHERE</code> filters rows before grouping. <code>HAVING</code> filters groups after <code>GROUP BY</code>.
 - <code>LIKE</code>: <code>%</code> matches any number of characters, <code>_</code> matches one character.</p>
 <p><strong>Advantages of SQL:</strong> simple English-like syntax, works on all major RDBMS, fast, standard language.</p>
-<h2>Most likely exam questions (Unit 3)</h2>
+<h2>🎯 Most likely exam questions (Unit 3)</h2>
+<blockquote>
 <ul>
 <li>DBMS vs RDBMS (5 marks).</li>
 <li>Languages in DBMS: DDL, DML, DCL, TCL (5 marks).</li>
 <li>Define a key; types of keys.</li>
 <li>Define database, table, DML, data anomalies, E-R diagram (2 marks each).</li>
-<li>Write SQL queries on a given table (practical).</li>
-</ul></article>
+<li>Write SQL queries on a given table (practical).
+</li>
+</ul>
+</blockquote>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
 <div class="pager"><a href="02-data-structures.html">← Data Structures</a><a class="next" href="04-boolean-algebra.html">Boolean Algebra →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

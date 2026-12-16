@@ -66,15 +66,19 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../class12/01-cpp-oop.html">💻 C++ and OOP</a><a href="../class12/02-data-structures.html">🧱 Data Structures</a><a href="../class12/03-database-sql.html">🗄️ Database and SQL</a><a href="../class12/04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../class12/05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="../class12/qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="../class12/qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="../class12/qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="../class12/qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="../class12/qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a class="active" href="class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../index.html">🏠 Home</a><h4>Overview</h4><a href="../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../class12/01-cpp-oop.html">💻 C++ and OOP</a><a href="../class12/02-data-structures.html">🧱 Data Structures</a><a href="../class12/03-database-sql.html">🗄️ Database and SQL</a><a href="../class12/04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../class12/05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="../class12/qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="../class12/qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="../class12/qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="../class12/qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="../class12/qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a class="active" href="class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="../practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>📘 Class 11 Notes</h1><p>Class 11</p></div>
-<article><h1>Class 11 Computer Science Notes</h1>
+<article><h1>📘 Class 11 Computer Science Notes</h1>
+<blockquote>
+<p>📘 <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Class 11</em><br />
+<a href="../README.html">🏠 Home</a>  ·  <a href="../class11/class11-notes.html">📘 Class 11</a></p>
+</blockquote>
 <p>Theory 70 marks: Computer Fundamentals 6, Programming Methodology 10, Introduction to C++ 44, Computer System Organisation 10.
 Practical 30 marks: programme 10, project 10, practical file 5, viva 5.</p>
 <p>Class 11 C++ basics also appear in Class 12 papers, so revise them.</p>
 <hr />
-<h2>Unit 1: Computer Fundamentals (6 marks)</h2>
+<h2>📘 Unit 1: Computer Fundamentals (6 marks)</h2>
 <ul>
 <li><strong>Functional components:</strong> input unit, CPU (ALU + control unit + registers), memory, output unit.</li>
 <li><strong>Booting:</strong> loading the operating system into memory when the computer starts. <em>Cold boot</em> = from power off. <em>Warm boot</em> = restart.</li>
@@ -93,7 +97,7 @@ Practical 30 marks: programme 10, project 10, practical file 5, viva 5.</p>
 <li>OS tasks: directory listing, renaming, deleting, copying files, installation and removal of applications.</li>
 </ul>
 <hr />
-<h2>Unit 2: Programming Methodology (10 marks)</h2>
+<h2>📘 Unit 2: Programming Methodology (10 marks)</h2>
 <ul>
 <li><strong>Good programming:</strong> modular approach, clear and simple expressions, meaningful identifier names, comments, indentation, documentation.</li>
 <li><strong>Types of errors:</strong></li>
@@ -106,8 +110,8 @@ Practical 30 marks: programme 10, project 10, practical file 5, viva 5.</p>
 <li><strong>Control structures:</strong> sequence, selection (conditional) and iteration (looping, finite or infinite).</li>
 </ul>
 <hr />
-<h2>Unit 3: Introduction to C++ (44 marks)</h2>
-<h3>Structure of a C++ programme</h3>
+<h2>📘 Unit 3: Introduction to C++ (44 marks)</h2>
+<h3>🔹 Structure of a C++ programme</h3>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;      // header file (preprocessor directive)
 int main() {               // main function
     cout &lt;&lt; &quot;Hello&quot;;       // output
@@ -119,11 +123,11 @@ int main() {               // main function
 <li>Single-line comment: <code>//</code>. Multi-line comment: <code>/* ... */</code>.</li>
 <li>Statements end with <code>;</code>.</li>
 </ul>
-<h3>Tokens</h3>
+<h3>🔹 Tokens</h3>
 <p>Smallest units of a programme: <strong>keywords</strong>, <strong>identifiers</strong>, <strong>constants (literals)</strong>, <strong>operators</strong>, <strong>punctuators</strong>.
 - <strong>Keywords:</strong> reserved words (<code>int</code>, <code>while</code>, <code>for</code>, <code>do</code>, <code>if</code>, <code>else</code>, <code>switch</code>).
 - <strong>Identifiers:</strong> names of variables and functions. Letters, digits and underscore only, cannot start with a digit, cannot be a keyword. (<code>abc2</code> valid, <code>ab%c</code> invalid.)</p>
-<h3>Data types</h3>
+<h3>🔹 Data types</h3>
 <ul>
 <li>Built-in: <code>char</code> (1 byte), <code>int</code> (2 or 4 bytes; compiler dependent), <code>float</code> (4 bytes), <code>double</code> (8 bytes).</li>
 <li>Array is a derived type, not a basic type.</li>
@@ -132,14 +136,14 @@ int main() {               // main function
 <li><code>const</code> makes a variable read-only.</li>
 </ul>
 <p><strong>Escape sequences:</strong> <code>\n</code> new line, <code>\t</code> tab, <code>\a</code> alert, <code>\\</code> backslash.</p>
-<h3>Input / Output</h3>
+<h3>🔹 Input / Output</h3>
 <pre data-lang="cpp"><code class="language-cpp">cin &gt;&gt; x;          // extraction operator &gt;&gt;
 cout &lt;&lt; x;         // insertion operator &lt;&lt;
 cout &lt;&lt; &quot;Sum = &quot; &lt;&lt; a + b &lt;&lt; endl;   // cascading, endl = new line
 setw(5)            // from iomanip.h, sets field width
 gets(str); puts(str);   // stdio.h
 </code></pre>
-<h3>Operators</h3>
+<h3>🔹 Operators</h3>
 <table>
 <thead>
 <tr>
@@ -183,7 +187,7 @@ gets(str); puts(str);   // stdio.h
 <li>Type casting: <code>(float)a / b</code>.</li>
 <li>Automatic type conversion promotes to the larger type.</li>
 </ul>
-<h3>Control flow</h3>
+<h3>🔹 Control flow</h3>
 <pre data-lang="cpp"><code class="language-cpp">if (marks &gt;= 33) cout &lt;&lt; &quot;Pass&quot;; else cout &lt;&lt; &quot;Fail&quot;;
 
 switch (ch) {
@@ -199,7 +203,7 @@ do { cout &lt;&lt; i; i++; } while (i &lt;= 5);    // runs at least once
 <li><code>break</code> leaves a loop or switch.</li>
 <li>Nested if, nested switch, nested loops are allowed.</li>
 </ul>
-<h3>Programmes to know</h3>
+<h3>🔹 Programmes to know</h3>
 <pre data-lang="cpp"><code class="language-cpp">// Largest of three
 if (a &gt; b &amp;&amp; a &gt; c) cout &lt;&lt; a; else if (b &gt; c) cout &lt;&lt; b; else cout &lt;&lt; c;
 
@@ -215,13 +219,13 @@ bool prime = n &gt; 1; for (int i = 2; i * i &lt;= n; i++) if (n % i == 0) prime
 // Fibonacci
 int a = 0, b = 1; for (int i = 0; i &lt; n; i++) { cout &lt;&lt; a; int t = a + b; a = b; b = t; }
 </code></pre>
-<h3>Arrays (1D)</h3>
+<h3>🔹 Arrays (1D)</h3>
 <pre data-lang="cpp"><code class="language-cpp">int a[10];                       // declaration
 int b[5] = {1, 2, 3, 4, 5};      // initialisation
 for (int i = 0; i &lt; 5; i++) sum += b[i];
 </code></pre>
 <p>Common tasks: sum, product, average, linear search, maximum/minimum.</p>
-<h3>Strings</h3>
+<h3>🔹 Strings</h3>
 <ul>
 <li>A string is a character array ending with <code>'\0'</code>. <code>char name[20];</code></li>
 <li><code>string.h</code>: <code>strlen()</code>, <code>strcpy()</code>, <code>strcat()</code>, <code>strcmp()</code>, <code>strcmpi()</code>.</li>
@@ -229,7 +233,7 @@ for (int i = 0; i &lt; 5; i++) sum += b[i];
 <li><code>math.h</code>: <code>fabs()</code>, <code>log()</code>, <code>log10()</code>, <code>pow()</code>, <code>sqrt()</code>, <code>sin()</code>, <code>cos()</code>, <code>abs()</code>.</li>
 <li><code>stdlib.h</code>: <code>randomize()</code>, <code>random()</code>.</li>
 </ul>
-<h3>User-defined functions</h3>
+<h3>🔹 User-defined functions</h3>
 <pre data-lang="cpp"><code class="language-cpp">int add(int a, int b);            // prototype
 int add(int a, int b) { return a + b; }   // definition
 int c = add(5, 3);                // call
@@ -241,17 +245,17 @@ int c = add(5, 3);                // call
 <li>Scope: local variables (inside function) vs global variables (outside all functions).</li>
 <li>Function ends its declaration with <code>;</code>.</li>
 </ul>
-<h3>Two-dimensional arrays</h3>
+<h3>🔹 Two-dimensional arrays</h3>
 <pre data-lang="cpp"><code class="language-cpp">int m[3][3];
 for (int i = 0; i &lt; 3; i++)
     for (int j = 0; j &lt; 3; j++) cin &gt;&gt; m[i][j];
 // sum of diagonal elements: m[i][i]
 </code></pre>
-<h3>Event programming (games, for the project)</h3>
+<h3>🔹 Event programming (games, for the project)</h3>
 <p>Memory game, tic-tac-toe, Hangman, Cows and Bulls.</p>
 <hr />
-<h2>Unit 4: Computer System Organisation (10 marks)</h2>
-<h3>Number systems</h3>
+<h2>📘 Unit 4: Computer System Organisation (10 marks)</h2>
+<h3>🔹 Number systems</h3>
 <table>
 <thead>
 <tr>
@@ -290,13 +294,13 @@ for (int i = 0; i &lt; 3; i++)
 - Binary to octal: group into 3 bits. 101₂ = 5₈. So the 3-bit binary of 5₈ is <strong>101</strong>.
 - Binary to hex: group into 4 bits. 1111 0000₂ = F0₁₆.
 - <strong>2's complement:</strong> invert all bits, add 1. For 5 (0101): invert 1010, add 1 gives 1011 (= −5).</p>
-<h3>Character encoding</h3>
+<h3>🔹 Character encoding</h3>
 <ul>
 <li><strong>ASCII:</strong> 7-bit code, 128 characters. (A = 65, a = 97, 0 = 48.)</li>
 <li><strong>ISCII:</strong> Indian Script Code for Information Interchange (8-bit).</li>
 <li><strong>UNICODE:</strong> universal code covering all languages.</li>
 </ul>
-<h3>Processors and CPU</h3>
+<h3>🔹 Processors and CPU</h3>
 <ul>
 <li><strong>Microprocessor:</strong> CPU on a single chip. Clock speed measured in MHz or GHz. 16, 32 and 64-bit processors.</li>
 <li><strong>CISC</strong> (Complex Instruction Set) vs <strong>RISC</strong> (Reduced Instruction Set).</li>
@@ -304,7 +308,7 @@ for (int i = 0; i &lt; 3; i++)
 <li><strong>Registers:</strong> accumulator (stores ALU results), instruction register (holds current instruction), programme counter (address of the next instruction).</li>
 <li>Common CPUs: Intel Pentium, Celeron, Xeon, AMD, Cyrix. Heat sink and CPU fan cool the CPU.</li>
 </ul>
-<h3>Memory</h3>
+<h3>🔹 Memory</h3>
 <table>
 <thead>
 <tr>
@@ -336,9 +340,9 @@ for (int i = 0; i &lt; 3; i++)
 </tbody>
 </table>
 <p>Access time: time to read or write data.</p>
-<h3>Ports and connectors</h3>
+<h3>🔹 Ports and connectors</h3>
 <p>Serial (COM), parallel (LPT), USB, PS/2, SCSI, PCI, infrared (IR), audio and mic sockets, power connector, monitor connector.</p>
-<h3>Peripherals</h3>
+<h3>🔹 Peripherals</h3>
 <ul>
 <li><strong>Keyboards:</strong> QWERTY, Inscript, multilingual, Dvorak.</li>
 <li><strong>Printers:</strong> dot matrix, line, inkjet / deskjet / bubblejet, laser.</li>
@@ -346,7 +350,8 @@ for (int i = 0; i &lt; 3; i++)
 <li><strong>Power conditioning:</strong> voltage stabiliser, CVT, UPS (online and offline).</li>
 </ul>
 <hr />
-<h2>Class 11 high-yield list</h2>
+<h2>🎯 Class 11 high-yield list</h2>
+<blockquote>
 <ol>
 <li>Number conversions (practice 10 each way).</li>
 <li>Types of errors and examples.</li>
@@ -355,7 +360,11 @@ for (int i = 0; i &lt; 3; i++)
 <li>1D and 2D array programmes.</li>
 <li>String and character functions.</li>
 <li>Functions: call by value vs reference.</li>
-<li>Memory types, ports, printers.</li>
-</ol></article>
+<li>Memory types, ports, printers.
+</li>
+</ol>
+</blockquote>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
 <div class="pager"><a href="../class12/qa/unit5-networking-qa.html">← Unit 5: Networking Q&amp;A</a><a class="next" href="../2025-paper-solved.html">2025 Paper Solved →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

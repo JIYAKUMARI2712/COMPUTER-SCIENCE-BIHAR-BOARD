@@ -66,50 +66,90 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../../index.html">🏠 Home</a><h4>Overview</h4><a href="../../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../01-cpp-oop.html">💻 C++ and OOP</a><a href="../02-data-structures.html">🧱 Data Structures</a><a href="../03-database-sql.html">🗄️ Database and SQL</a><a href="../04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a class="active" href="unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../../practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../../index.html">🏠 Home</a><h4>Overview</h4><a href="../../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../01-cpp-oop.html">💻 C++ and OOP</a><a href="../02-data-structures.html">🧱 Data Structures</a><a href="../03-database-sql.html">🗄️ Database and SQL</a><a href="../04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a class="active" href="unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../../2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="../../practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>❓ Unit 2: Data Structures Q&amp;A</h1><p>Class 12 Questions</p></div>
-<article><h1>Unit 2: Data Structures: Questions and Answers</h1>
-<h2>Part A: Short Questions (2 marks)</h2>
-<div class="qa-q"><p><strong>1. What is a data structure?</strong>
-A data structure is a way to store and organise data in memory so it can be used well. Examples: array, stack, queue, linked list.</p></div>
-<div class="qa-q"><p><strong>2. What is a stack?</strong>
-A stack is a linear data structure that follows LIFO (Last In First Out). Insertion and deletion happen at one end, called the top.</p></div>
-<div class="qa-q"><p><strong>3. What are PUSH and POP?</strong>
-PUSH adds an item to the top of the stack. POP removes the top item.</p></div>
-<div class="qa-q"><p><strong>4. What are overflow and underflow?</strong>
-Overflow means pushing into a full stack. Underflow means popping from an empty stack.</p></div>
-<div class="qa-q"><p><strong>5. What is a queue?</strong>
-A queue is a linear data structure that follows FIFO (First In First Out). Items are added at the rear and removed from the front.</p></div>
-<div class="qa-q"><p><strong>6. What is a circular queue?</strong>
-In a circular queue, the last position is joined to the first position. This lets the queue reuse empty space.</p></div>
-<div class="qa-q"><p><strong>7. What is a linked list?</strong>
-A linked list is a set of nodes. Each node has data and a pointer to the next node.</p></div>
-<div class="qa-q"><p><strong>8. What is an empty list?</strong>
-A list with no nodes. In code, the head pointer is <code>NULL</code>.</p></div>
-<div class="qa-q"><p><strong>9. What is traversal?</strong>
-Visiting every element of a data structure exactly once.</p></div>
-<div class="qa-q"><p><strong>10. What is linear search?</strong>
-Checking each element one by one until the key is found. Time: O(n).</p></div>
-<div class="qa-q"><p><strong>11. What is binary search?</strong>
-Searching a sorted array by repeatedly comparing the key with the middle element and halving the range. Time: O(log n).</p></div>
-<div class="qa-q"><p><strong>12. What is bubble sort?</strong>
-A sorting method that compares neighbouring elements and swaps them if they are in the wrong order, pass after pass.</p></div>
-<div class="qa-q"><p><strong>13. What are infix, prefix and postfix?</strong>
-Infix: operator between operands (A+B). Prefix: operator before operands (+AB). Postfix: operator after operands (AB+).</p></div>
-<div class="qa-q"><p><strong>14. Why is a stack used to convert infix to postfix?</strong>
-The stack holds operators until their turn comes, based on precedence.</p></div>
-<div class="qa-q"><p><strong>15. What is a binary tree?</strong>
-A tree in which every node has at most two children.</p></div>
-<div class="qa-q"><p><strong>16. What is a two-dimensional array?</strong>
-An array with rows and columns, declared like <code>int a[3][4];</code></p></div>
-<div class="qa-q"><p><strong>17. What is merging?</strong>
-Combining two sorted arrays into one sorted array.</p></div>
-<div class="qa-q"><p><strong>18. Name two uses of a stack.</strong>
-Recursion (function calls) and expression conversion/evaluation.</p></div>
+<article><h1>🧱 Unit 2: Data Structures: Questions and Answers</h1>
+<blockquote>
+<p>🧱 <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Class 12 · Unit 2 Q&amp;A</em><br />
+<a href="../../README.html">🏠 Home</a>  ·  <a href="../../class11/class11-notes.html">📘 Class 11</a></p>
+</blockquote>
+<h2>⚡ Part A: Short Questions (2 marks)</h2>
+<p><strong>🔹 Q1. What is a data structure?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A data structure is a way to store and organise data in memory so it can be used well. Examples: array, stack, queue, linked list.</p>
+</blockquote>
+<p><strong>🔹 Q2. What is a stack?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A stack is a linear data structure that follows LIFO (Last In First Out). Insertion and deletion happen at one end, called the top.</p>
+</blockquote>
+<p><strong>🔹 Q3. What are PUSH and POP?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> PUSH adds an item to the top of the stack. POP removes the top item.</p>
+</blockquote>
+<p><strong>🔹 Q4. What are overflow and underflow?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Overflow means pushing into a full stack. Underflow means popping from an empty stack.</p>
+</blockquote>
+<p><strong>🔹 Q5. What is a queue?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A queue is a linear data structure that follows FIFO (First In First Out). Items are added at the rear and removed from the front.</p>
+</blockquote>
+<p><strong>🔹 Q6. What is a circular queue?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> In a circular queue, the last position is joined to the first position. This lets the queue reuse empty space.</p>
+</blockquote>
+<p><strong>🔹 Q7. What is a linked list?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A linked list is a set of nodes. Each node has data and a pointer to the next node.</p>
+</blockquote>
+<p><strong>🔹 Q8. What is an empty list?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A list with no nodes. In code, the head pointer is <code>NULL</code>.</p>
+</blockquote>
+<p><strong>🔹 Q9. What is traversal?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Visiting every element of a data structure exactly once.</p>
+</blockquote>
+<p><strong>🔹 Q10. What is linear search?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Checking each element one by one until the key is found. Time: O(n).</p>
+</blockquote>
+<p><strong>🔹 Q11. What is binary search?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Searching a sorted array by repeatedly comparing the key with the middle element and halving the range. Time: O(log n).</p>
+</blockquote>
+<p><strong>🔹 Q12. What is bubble sort?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A sorting method that compares neighbouring elements and swaps them if they are in the wrong order, pass after pass.</p>
+</blockquote>
+<p><strong>🔹 Q13. What are infix, prefix and postfix?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Infix: operator between operands (A+B). Prefix: operator before operands (+AB). Postfix: operator after operands (AB+).</p>
+</blockquote>
+<p><strong>🔹 Q14. Why is a stack used to convert infix to postfix?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> The stack holds operators until their turn comes, based on precedence.</p>
+</blockquote>
+<p><strong>🔹 Q15. What is a binary tree?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A tree in which every node has at most two children.</p>
+</blockquote>
+<p><strong>🔹 Q16. What is a two-dimensional array?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> An array with rows and columns, declared like <code>int a[3][4];</code></p>
+</blockquote>
+<p><strong>🔹 Q17. What is merging?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Combining two sorted arrays into one sorted array.</p>
+</blockquote>
+<p><strong>🔹 Q18. Name two uses of a stack.</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Recursion (function calls) and expression conversion/evaluation.</p>
+</blockquote>
 <hr />
-<h2>Part B: Long Questions (5 marks)</h2>
-<h3>Q1. Write a C++ program to implement a stack using an array with PUSH and POP.</h3>
+<h2>📝 Part B: Long Questions (5 marks)</h2>
+<h3>📝 Q1. Write a C++ program to implement a stack using an array with PUSH and POP.</h3>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
 #define MAX 5
 
@@ -146,7 +186,7 @@ int main() {
 }
 </code></pre>
 <p><strong>Steps:</strong> start with <code>top = -1</code>. PUSH: check full, then increase top and store. POP: check empty, then read and decrease top.</p>
-<h3>Q2. Write a C++ program to implement a linear queue using an array.</h3>
+<h3>📝 Q2. Write a C++ program to implement a linear queue using an array.</h3>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
 #define MAX 5
 class Queue {
@@ -169,11 +209,11 @@ public:
     }
 };
 </code></pre>
-<h3>Q3. Explain a circular queue. Why is it better than a linear queue?</h3>
+<h3>📝 Q3. Explain a circular queue. Why is it better than a linear queue?</h3>
 <p>In a linear queue, space freed at the front cannot be reused, so the queue can look full while it has empty space. In a circular queue, the rear moves back to index 0 using <code>rear = (rear + 1) % MAX</code>.
 - Full condition: <code>(rear + 1) % MAX == front</code>
 - Empty condition: <code>front == -1</code></p>
-<h3>Q4. Convert <code>A + B * C - D / E</code> to postfix and evaluate it for A=2, B=3, C=4, D=8, E=2.</h3>
+<h3>📝 Q4. Convert <code>A + B * C - D / E</code> to postfix and evaluate it for A=2, B=3, C=4, D=8, E=2.</h3>
 <p><strong>Conversion:</strong> <code>*</code> and <code>/</code> are higher than <code>+</code> and <code>-</code>.
 - B<em>C → <code>BC*</code>, D/E → <code>DE/</code>
 - Expression becomes A + (BC</em>) - (DE/)
@@ -183,7 +223,7 @@ public:
 - 2 + 12 = 14
 - 8 / 2 = 4
 - 14 − 4 = <strong>10</strong></p>
-<h3>Q5. Write a program for binary search.</h3>
+<h3>📝 Q5. Write a program for binary search.</h3>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
 int main() {
     int a[10], n, key, low, high, mid, found = 0;
@@ -204,7 +244,7 @@ int main() {
     return 0;
 }
 </code></pre>
-<h3>Q6. Write a program to sort an array using bubble sort.</h3>
+<h3>📝 Q6. Write a program to sort an array using bubble sort.</h3>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
 int main() {
     int a[10], n, i, j, t;
@@ -217,7 +257,7 @@ int main() {
     return 0;
 }
 </code></pre>
-<h3>Q7. Write a program to add two 3×3 matrices.</h3>
+<h3>📝 Q7. Write a program to add two 3×3 matrices.</h3>
 <pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream.h&gt;
 int main() {
     int a[3][3], b[3][3], s[3][3], i, j;
@@ -235,7 +275,7 @@ int main() {
     return 0;
 }
 </code></pre>
-<h3>Q8. Explain tree traversals. The postfix traversal of a tree is DEBFCA. Find the preorder.</h3>
+<h3>📝 Q8. Explain tree traversals. The postfix traversal of a tree is DEBFCA. Find the preorder.</h3>
 <ul>
 <li><strong>Preorder:</strong> Root, Left, Right</li>
 <li><strong>Inorder:</strong> Left, Root, Right</li>
@@ -244,130 +284,165 @@ int main() {
 <p>In postorder the last node is the root, so A is the root. Of the rest (D E B F C): the left subtree is D E B (root B with children D and E), and the right subtree is F C (root C with child F).
 Preorder = Root, Left, Right = <strong>A B D E C F</strong>.</p>
 <hr />
-<h2>Part C: Objective Questions (MCQ)</h2>
-<div class="mcq">
-<p class="mq"><strong>1. A stack follows:</strong></p>
-<p><strong>(A)</strong> FIFO &nbsp;&nbsp; <strong>(B)</strong> LIFO &nbsp;&nbsp; <strong>(C)</strong> LILO &nbsp;&nbsp; <strong>(D)</strong> random</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>2. A queue follows:</strong></p>
-<p><strong>(A)</strong> FIFO &nbsp;&nbsp; <strong>(B)</strong> LIFO &nbsp;&nbsp; <strong>(C)</strong> FILO &nbsp;&nbsp; <strong>(D)</strong> none</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>3. In an array-based stack, the starting value of top is:</strong></p>
-<p><strong>(A)</strong> 0 &nbsp;&nbsp; <strong>(B)</strong> 1 &nbsp;&nbsp; <strong>(C)</strong> -1 &nbsp;&nbsp; <strong>(D)</strong> MAX</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>4. Pushing into a full stack causes:</strong></p>
-<p><strong>(A)</strong> underflow &nbsp;&nbsp; <strong>(B)</strong> overflow &nbsp;&nbsp; <strong>(C)</strong> deletion &nbsp;&nbsp; <strong>(D)</strong> sorting</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>5. Popping from an empty stack causes:</strong></p>
-<p><strong>(A)</strong> overflow &nbsp;&nbsp; <strong>(B)</strong> underflow &nbsp;&nbsp; <strong>(C)</strong> insertion &nbsp;&nbsp; <strong>(D)</strong> none</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>6. The time complexity of binary search is:</strong></p>
-<p><strong>(A)</strong> O(n) &nbsp;&nbsp; <strong>(B)</strong> O(log n) &nbsp;&nbsp; <strong>(C)</strong> O(n²) &nbsp;&nbsp; <strong>(D)</strong> O(n log n)</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>7. Binary search needs the array to be:</strong></p>
-<p><strong>(A)</strong> empty &nbsp;&nbsp; <strong>(B)</strong> sorted &nbsp;&nbsp; <strong>(C)</strong> full of zeros &nbsp;&nbsp; <strong>(D)</strong> 2-dimensional</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>8. The worst-case time of bubble sort is:</strong></p>
-<p><strong>(A)</strong> O(n) &nbsp;&nbsp; <strong>(B)</strong> O(log n) &nbsp;&nbsp; <strong>(C)</strong> O(n²) &nbsp;&nbsp; <strong>(D)</strong> O(1)</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>9. Postfix form of A+B is:</strong></p>
-<p><strong>(A)</strong> +AB &nbsp;&nbsp; <strong>(B)</strong> AB+ &nbsp;&nbsp; <strong>(C)</strong> A+B &nbsp;&nbsp; <strong>(D)</strong> BA+</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>10. Prefix form of A+B is:</strong></p>
-<p><strong>(A)</strong> +AB &nbsp;&nbsp; <strong>(B)</strong> AB+ &nbsp;&nbsp; <strong>(C)</strong> A+B &nbsp;&nbsp; <strong>(D)</strong> B+A</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>11. The value of postfix <code>5 3 +</code> is:</strong></p>
-<p><strong>(A)</strong> 2 &nbsp;&nbsp; <strong>(B)</strong> 8 &nbsp;&nbsp; <strong>(C)</strong> 15 &nbsp;&nbsp; <strong>(D)</strong> 53</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>12. The value of postfix <code>2 3 4 * +</code> is:</strong></p>
-<p><strong>(A)</strong> 20 &nbsp;&nbsp; <strong>(B)</strong> 14 &nbsp;&nbsp; <strong>(C)</strong> 24 &nbsp;&nbsp; <strong>(D)</strong> 9</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>13. In a circular queue of size MAX, the next rear is:</strong></p>
-<p><strong>(A)</strong> rear+1 &nbsp;&nbsp; <strong>(B)</strong> (rear+1)%MAX &nbsp;&nbsp; <strong>(C)</strong> rear-1 &nbsp;&nbsp; <strong>(D)</strong> MAX-rear</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>14. A node of a singly linked list contains:</strong></p>
-<p><strong>(A)</strong> only data &nbsp;&nbsp; <strong>(B)</strong> only pointer &nbsp;&nbsp; <strong>(C)</strong> data and pointer &nbsp;&nbsp; <strong>(D)</strong> two data items</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>15. Preorder traversal order is:</strong></p>
-<p><strong>(A)</strong> L-R-Root &nbsp;&nbsp; <strong>(B)</strong> Root-L-R &nbsp;&nbsp; <strong>(C)</strong> L-Root-R &nbsp;&nbsp; <strong>(D)</strong> R-L-Root</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>16. Inorder traversal order is:</strong></p>
-<p><strong>(A)</strong> L-R-Root &nbsp;&nbsp; <strong>(B)</strong> Root-L-R &nbsp;&nbsp; <strong>(C)</strong> L-Root-R &nbsp;&nbsp; <strong>(D)</strong> R-Root-L</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>17. Postorder traversal order is:</strong></p>
-<p><strong>(A)</strong> L-R-Root &nbsp;&nbsp; <strong>(B)</strong> Root-L-R &nbsp;&nbsp; <strong>(C)</strong> L-Root-R &nbsp;&nbsp; <strong>(D)</strong> Root-R-L</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>18. In a queue, insertion happens at the:</strong></p>
-<p><strong>(A)</strong> front &nbsp;&nbsp; <strong>(B)</strong> rear &nbsp;&nbsp; <strong>(C)</strong> middle &nbsp;&nbsp; <strong>(D)</strong> top</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>19. In a queue, deletion happens at the:</strong></p>
-<p><strong>(A)</strong> front &nbsp;&nbsp; <strong>(B)</strong> rear &nbsp;&nbsp; <strong>(C)</strong> middle &nbsp;&nbsp; <strong>(D)</strong> top</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>20. Recursion uses which data structure internally?</strong></p>
-<p><strong>(A)</strong> queue &nbsp;&nbsp; <strong>(B)</strong> stack &nbsp;&nbsp; <strong>(C)</strong> tree &nbsp;&nbsp; <strong>(D)</strong> graph</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>21. Infix to postfix conversion uses a:</strong></p>
-<p><strong>(A)</strong> queue &nbsp;&nbsp; <strong>(B)</strong> stack &nbsp;&nbsp; <strong>(C)</strong> array only &nbsp;&nbsp; <strong>(D)</strong> graph</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>22. An empty linked list has head equal to:</strong></p>
-<p><strong>(A)</strong> 0 &nbsp;&nbsp; <strong>(B)</strong> -1 &nbsp;&nbsp; <strong>(C)</strong> NULL &nbsp;&nbsp; <strong>(D)</strong> 1</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>23. Row-major address of <code>a[i][j]</code> in an array with COLS columns is:</strong></p>
-<p><strong>(A)</strong> Base + (i<em>COLS + j)</em>size &nbsp;&nbsp; <strong>(B)</strong> Base + (j<em>COLS + i)</em>size &nbsp;&nbsp; <strong>(C)</strong> Base + i + j &nbsp;&nbsp; <strong>(D)</strong> Base + size</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>24. The last index of <code>int a[10]</code> is:</strong></p>
-<p><strong>(A)</strong> 10 &nbsp;&nbsp; <strong>(B)</strong> 9 &nbsp;&nbsp; <strong>(C)</strong> 11 &nbsp;&nbsp; <strong>(D)</strong> 0</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>25. Number of elements in <code>int a[3][4]</code>:</strong></p>
-<p><strong>(A)</strong> 7 &nbsp;&nbsp; <strong>(B)</strong> 12 &nbsp;&nbsp; <strong>(C)</strong> 34 &nbsp;&nbsp; <strong>(D)</strong> 1</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>26. Linear search worst case time:</strong></p>
-<p><strong>(A)</strong> O(1) &nbsp;&nbsp; <strong>(B)</strong> O(log n) &nbsp;&nbsp; <strong>(C)</strong> O(n) &nbsp;&nbsp; <strong>(D)</strong> O(n²)</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>27. Inserting an element in the middle of an array needs:</strong></p>
-<p><strong>(A)</strong> shifting elements &nbsp;&nbsp; <strong>(B)</strong> no work &nbsp;&nbsp; <strong>(C)</strong> deleting the array &nbsp;&nbsp; <strong>(D)</strong> sorting</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>28. Selection sort works by:</strong></p>
-<p><strong>(A)</strong> finding the smallest element and placing it in position &nbsp;&nbsp; <strong>(B)</strong> reversing the array &nbsp;&nbsp; <strong>(C)</strong> halving the array &nbsp;&nbsp; <strong>(D)</strong> hashing</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>29. A linear queue shows "full" when:</strong></p>
-<p><strong>(A)</strong> rear == MAX-1 &nbsp;&nbsp; <strong>(B)</strong> front == 0 &nbsp;&nbsp; <strong>(C)</strong> rear == 0 &nbsp;&nbsp; <strong>(D)</strong> front == rear</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>30. Value of postfix <code>6 2 / 3 *</code> is:</strong></p>
-<p><strong>(A)</strong> 1 &nbsp;&nbsp; <strong>(B)</strong> 9 &nbsp;&nbsp; <strong>(C)</strong> 4 &nbsp;&nbsp; <strong>(D)</strong> 36</p>
-</div>
-<h3>Answer Key</h3>
-<div class="answer-key"><p>1-B, 2-A, 3-C, 4-B, 5-B, 6-B, 7-B, 8-C, 9-B, 10-A,
-11-B, 12-B, 13-B, 14-C, 15-B, 16-C, 17-A, 18-B, 19-A, 20-B,
-21-B, 22-C, 23-A, 24-B, 25-B, 26-C, 27-A, 28-A, 29-A, 30-B</p></div></article>
+<h2>🧠 Part C: Objective Questions (MCQ)</h2>
+<p><strong>🧠 Q1.</strong> A stack follows:<br />
+&emsp;<strong>(A)</strong> FIFO  │  <strong>(B)</strong> LIFO  │  <strong>(C)</strong> LILO  │  <strong>(D)</strong> random</p>
+<p><strong>🧠 Q2.</strong> A queue follows:<br />
+&emsp;<strong>(A)</strong> FIFO  │  <strong>(B)</strong> LIFO  │  <strong>(C)</strong> FILO  │  <strong>(D)</strong> none</p>
+<p><strong>🧠 Q3.</strong> In an array-based stack, the starting value of top is:<br />
+&emsp;<strong>(A)</strong> 0  │  <strong>(B)</strong> 1  │  <strong>(C)</strong> -1  │  <strong>(D)</strong> MAX</p>
+<p><strong>🧠 Q4.</strong> Pushing into a full stack causes:<br />
+&emsp;<strong>(A)</strong> underflow  │  <strong>(B)</strong> overflow  │  <strong>(C)</strong> deletion  │  <strong>(D)</strong> sorting</p>
+<p><strong>🧠 Q5.</strong> Popping from an empty stack causes:<br />
+&emsp;<strong>(A)</strong> overflow  │  <strong>(B)</strong> underflow  │  <strong>(C)</strong> insertion  │  <strong>(D)</strong> none</p>
+<p><strong>🧠 Q6.</strong> The time complexity of binary search is:<br />
+&emsp;<strong>(A)</strong> O(n)  │  <strong>(B)</strong> O(log n)  │  <strong>(C)</strong> O(n²)  │  <strong>(D)</strong> O(n log n)</p>
+<p><strong>🧠 Q7.</strong> Binary search needs the array to be:<br />
+&emsp;<strong>(A)</strong> empty  │  <strong>(B)</strong> sorted  │  <strong>(C)</strong> full of zeros  │  <strong>(D)</strong> 2-dimensional</p>
+<p><strong>🧠 Q8.</strong> The worst-case time of bubble sort is:<br />
+&emsp;<strong>(A)</strong> O(n)  │  <strong>(B)</strong> O(log n)  │  <strong>(C)</strong> O(n²)  │  <strong>(D)</strong> O(1)</p>
+<p><strong>🧠 Q9.</strong> Postfix form of A+B is:<br />
+&emsp;<strong>(A)</strong> +AB  │  <strong>(B)</strong> AB+  │  <strong>(C)</strong> A+B  │  <strong>(D)</strong> BA+</p>
+<p><strong>🧠 Q10.</strong> Prefix form of A+B is:<br />
+&emsp;<strong>(A)</strong> +AB  │  <strong>(B)</strong> AB+  │  <strong>(C)</strong> A+B  │  <strong>(D)</strong> B+A</p>
+<p><strong>🧠 Q11.</strong> The value of postfix <code>5 3 +</code> is:<br />
+&emsp;<strong>(A)</strong> 2  │  <strong>(B)</strong> 8  │  <strong>(C)</strong> 15  │  <strong>(D)</strong> 53</p>
+<p><strong>🧠 Q12.</strong> The value of postfix <code>2 3 4 * +</code> is:<br />
+&emsp;<strong>(A)</strong> 20  │  <strong>(B)</strong> 14  │  <strong>(C)</strong> 24  │  <strong>(D)</strong> 9</p>
+<p><strong>🧠 Q13.</strong> In a circular queue of size MAX, the next rear is:<br />
+&emsp;<strong>(A)</strong> rear+1  │  <strong>(B)</strong> (rear+1)%MAX  │  <strong>(C)</strong> rear-1  │  <strong>(D)</strong> MAX-rear</p>
+<p><strong>🧠 Q14.</strong> A node of a singly linked list contains:<br />
+&emsp;<strong>(A)</strong> only data  │  <strong>(B)</strong> only pointer  │  <strong>(C)</strong> data and pointer  │  <strong>(D)</strong> two data items</p>
+<p><strong>🧠 Q15.</strong> Preorder traversal order is:<br />
+&emsp;<strong>(A)</strong> L-R-Root  │  <strong>(B)</strong> Root-L-R  │  <strong>(C)</strong> L-Root-R  │  <strong>(D)</strong> R-L-Root</p>
+<p><strong>🧠 Q16.</strong> Inorder traversal order is:<br />
+&emsp;<strong>(A)</strong> L-R-Root  │  <strong>(B)</strong> Root-L-R  │  <strong>(C)</strong> L-Root-R  │  <strong>(D)</strong> R-Root-L</p>
+<p><strong>🧠 Q17.</strong> Postorder traversal order is:<br />
+&emsp;<strong>(A)</strong> L-R-Root  │  <strong>(B)</strong> Root-L-R  │  <strong>(C)</strong> L-Root-R  │  <strong>(D)</strong> Root-R-L</p>
+<p><strong>🧠 Q18.</strong> In a queue, insertion happens at the:<br />
+&emsp;<strong>(A)</strong> front  │  <strong>(B)</strong> rear  │  <strong>(C)</strong> middle  │  <strong>(D)</strong> top</p>
+<p><strong>🧠 Q19.</strong> In a queue, deletion happens at the:<br />
+&emsp;<strong>(A)</strong> front  │  <strong>(B)</strong> rear  │  <strong>(C)</strong> middle  │  <strong>(D)</strong> top</p>
+<p><strong>🧠 Q20.</strong> Recursion uses which data structure internally?<br />
+&emsp;<strong>(A)</strong> queue  │  <strong>(B)</strong> stack  │  <strong>(C)</strong> tree  │  <strong>(D)</strong> graph</p>
+<p><strong>🧠 Q21.</strong> Infix to postfix conversion uses a:<br />
+&emsp;<strong>(A)</strong> queue  │  <strong>(B)</strong> stack  │  <strong>(C)</strong> array only  │  <strong>(D)</strong> graph</p>
+<p><strong>🧠 Q22.</strong> An empty linked list has head equal to:<br />
+&emsp;<strong>(A)</strong> 0  │  <strong>(B)</strong> -1  │  <strong>(C)</strong> NULL  │  <strong>(D)</strong> 1</p>
+<p><strong>🧠 Q23.</strong> Row-major address of <code>a[i][j]</code> in an array with COLS columns is:<br />
+&emsp;<strong>(A)</strong> Base + (i<em>COLS + j)</em>size  │  <strong>(B)</strong> Base + (j<em>COLS + i)</em>size  │  <strong>(C)</strong> Base + i + j  │  <strong>(D)</strong> Base + size</p>
+<p><strong>🧠 Q24.</strong> The last index of <code>int a[10]</code> is:<br />
+&emsp;<strong>(A)</strong> 10  │  <strong>(B)</strong> 9  │  <strong>(C)</strong> 11  │  <strong>(D)</strong> 0</p>
+<p><strong>🧠 Q25.</strong> Number of elements in <code>int a[3][4]</code>:<br />
+&emsp;<strong>(A)</strong> 7  │  <strong>(B)</strong> 12  │  <strong>(C)</strong> 34  │  <strong>(D)</strong> 1</p>
+<p><strong>🧠 Q26.</strong> Linear search worst case time:<br />
+&emsp;<strong>(A)</strong> O(1)  │  <strong>(B)</strong> O(log n)  │  <strong>(C)</strong> O(n)  │  <strong>(D)</strong> O(n²)</p>
+<p><strong>🧠 Q27.</strong> Inserting an element in the middle of an array needs:<br />
+&emsp;<strong>(A)</strong> shifting elements  │  <strong>(B)</strong> no work  │  <strong>(C)</strong> deleting the array  │  <strong>(D)</strong> sorting</p>
+<p><strong>🧠 Q28.</strong> Selection sort works by:<br />
+&emsp;<strong>(A)</strong> finding the smallest element and placing it in position  │  <strong>(B)</strong> reversing the array  │  <strong>(C)</strong> halving the array  │  <strong>(D)</strong> hashing</p>
+<p><strong>🧠 Q29.</strong> A linear queue shows "full" when:<br />
+&emsp;<strong>(A)</strong> rear == MAX-1  │  <strong>(B)</strong> front == 0  │  <strong>(C)</strong> rear == 0  │  <strong>(D)</strong> front == rear</p>
+<p><strong>🧠 Q30.</strong> Value of postfix <code>6 2 / 3 *</code> is:<br />
+&emsp;<strong>(A)</strong> 1  │  <strong>(B)</strong> 9  │  <strong>(C)</strong> 4  │  <strong>(D)</strong> 36</p>
+<h3>🔑 Answer Key</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Q</strong></th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Ans</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Q</strong></th>
+<th style="text-align: center;">11</th>
+<th style="text-align: center;">12</th>
+<th style="text-align: center;">13</th>
+<th style="text-align: center;">14</th>
+<th style="text-align: center;">15</th>
+<th style="text-align: center;">16</th>
+<th style="text-align: center;">17</th>
+<th style="text-align: center;">18</th>
+<th style="text-align: center;">19</th>
+<th style="text-align: center;">20</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Ans</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Q</strong></th>
+<th style="text-align: center;">21</th>
+<th style="text-align: center;">22</th>
+<th style="text-align: center;">23</th>
+<th style="text-align: center;">24</th>
+<th style="text-align: center;">25</th>
+<th style="text-align: center;">26</th>
+<th style="text-align: center;">27</th>
+<th style="text-align: center;">28</th>
+<th style="text-align: center;">29</th>
+<th style="text-align: center;">30</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Ans</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
 <div class="pager"><a href="unit1-cpp-qa.html">← Unit 1: C++ Q&amp;A</a><a class="next" href="unit3-database-sql-qa.html">Unit 3: SQL Q&amp;A →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

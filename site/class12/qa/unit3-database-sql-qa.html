@@ -66,56 +66,102 @@ footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
 const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
 function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
 </script></head><body>
-<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../../index.html">🏠 Home</a><h4>Overview</h4><a href="../../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../01-cpp-oop.html">💻 C++ and OOP</a><a href="../02-data-structures.html">🧱 Data Structures</a><a href="../03-database-sql.html">🗄️ Database and SQL</a><a href="../04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a class="active" href="unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../../practice-questions.html">🎯 Practice Questions</a></nav>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="../../index.html">🏠 Home</a><h4>Overview</h4><a href="../../README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="../01-cpp-oop.html">💻 C++ and OOP</a><a href="../02-data-structures.html">🧱 Data Structures</a><a href="../03-database-sql.html">🗄️ Database and SQL</a><a href="../04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="../05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a class="active" href="unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="../../class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="../../2025-paper-solved.html">📝 2025 Paper Solved</a><a href="../../2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="../../practice-questions.html">🎯 Practice Questions</a></nav>
 <main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
 <div class="hero"><h1>❓ Unit 3: SQL Q&amp;A</h1><p>Class 12 Questions</p></div>
-<article><h1>Unit 3: Database and SQL: Questions and Answers</h1>
-<h2>Part A: Short Questions (2 marks)</h2>
-<div class="qa-q"><p><strong>1. What is a database?</strong>
-A database is an organised collection of related data stored so it can be easily used and managed.</p></div>
-<div class="qa-q"><p><strong>2. What is a DBMS?</strong>
-A DBMS (Database Management System) is software used to create, store, change and manage a database. Examples: MySQL, Oracle.</p></div>
-<div class="qa-q"><p><strong>3. What is a table (relation)?</strong>
-A table stores data in rows and columns.</p></div>
-<div class="qa-q"><p><strong>4. What is a tuple? What is an attribute?</strong>
-A tuple is one row (record) of a table. An attribute is one column (field).</p></div>
-<div class="qa-q"><p><strong>5. What are degree and cardinality?</strong>
-Degree is the number of columns. Cardinality is the number of rows.</p></div>
-<div class="qa-q"><p><strong>6. What is a domain?</strong>
-The set of all values an attribute can take.</p></div>
-<div class="qa-q"><p><strong>7. What is a primary key?</strong>
-An attribute (or set of attributes) that uniquely identifies each row. It cannot be NULL or repeated.</p></div>
-<div class="qa-q"><p><strong>8. What is a candidate key?</strong>
-Any attribute that can work as a primary key.</p></div>
-<div class="qa-q"><p><strong>9. What is an alternate key?</strong>
-A candidate key that is not chosen as the primary key.</p></div>
-<div class="qa-q"><p><strong>10. What is a foreign key?</strong>
-An attribute in one table that refers to the primary key of another table.</p></div>
-<div class="qa-q"><p><strong>11. What is DDL?</strong>
-Data Definition Language. It defines the structure of tables: CREATE, ALTER, DROP.</p></div>
-<div class="qa-q"><p><strong>12. What is DML?</strong>
-Data Manipulation Language. It works on the data: SELECT, INSERT, UPDATE, DELETE.</p></div>
-<div class="qa-q"><p><strong>13. What is DCL and TCL?</strong>
-DCL (Data Control Language): GRANT, REVOKE. TCL (Transaction Control Language): COMMIT, ROLLBACK.</p></div>
-<div class="qa-q"><p><strong>14. What is the difference between DELETE and DROP?</strong>
-DELETE removes rows from a table. DROP removes the whole table.</p></div>
-<div class="qa-q"><p><strong>15. What is the difference between WHERE and HAVING?</strong>
-WHERE filters rows before grouping. HAVING filters groups after GROUP BY.</p></div>
-<div class="qa-q"><p><strong>16. What does the LIKE operator do?</strong>
-It matches a pattern. <code>%</code> means any number of characters. <code>_</code> means one character.</p></div>
-<div class="qa-q"><p><strong>17. Name the SQL aggregate functions.</strong>
-SUM, AVG, COUNT, MAX, MIN.</p></div>
-<div class="qa-q"><p><strong>18. What are data anomalies?</strong>
-Problems caused by repeated data: insertion, deletion and update anomalies.</p></div>
-<div class="qa-q"><p><strong>19. What is normalisation?</strong>
-Organising tables to reduce repeated data and remove anomalies.</p></div>
-<div class="qa-q"><p><strong>20. What is an E-R diagram?</strong>
-A diagram showing entities (rectangles), attributes (ellipses) and relationships (diamonds).</p></div>
-<div class="qa-q"><p><strong>21. Name the relational algebra operations.</strong>
-Selection, Projection, Union, Cartesian product.</p></div>
+<article><h1>🗄️ Unit 3: Database and SQL: Questions and Answers</h1>
+<blockquote>
+<p>🗄️ <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Class 12 · Unit 3 Q&amp;A</em><br />
+<a href="../../README.html">🏠 Home</a>  ·  <a href="../../class11/class11-notes.html">📘 Class 11</a></p>
+</blockquote>
+<h2>⚡ Part A: Short Questions (2 marks)</h2>
+<p><strong>🔹 Q1. What is a database?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A database is an organised collection of related data stored so it can be easily used and managed.</p>
+</blockquote>
+<p><strong>🔹 Q2. What is a DBMS?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A DBMS (Database Management System) is software used to create, store, change and manage a database. Examples: MySQL, Oracle.</p>
+</blockquote>
+<p><strong>🔹 Q3. What is a table (relation)?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A table stores data in rows and columns.</p>
+</blockquote>
+<p><strong>🔹 Q4. What is a tuple? What is an attribute?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A tuple is one row (record) of a table. An attribute is one column (field).</p>
+</blockquote>
+<p><strong>🔹 Q5. What are degree and cardinality?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Degree is the number of columns. Cardinality is the number of rows.</p>
+</blockquote>
+<p><strong>🔹 Q6. What is a domain?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> The set of all values an attribute can take.</p>
+</blockquote>
+<p><strong>🔹 Q7. What is a primary key?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> An attribute (or set of attributes) that uniquely identifies each row. It cannot be NULL or repeated.</p>
+</blockquote>
+<p><strong>🔹 Q8. What is a candidate key?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Any attribute that can work as a primary key.</p>
+</blockquote>
+<p><strong>🔹 Q9. What is an alternate key?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A candidate key that is not chosen as the primary key.</p>
+</blockquote>
+<p><strong>🔹 Q10. What is a foreign key?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> An attribute in one table that refers to the primary key of another table.</p>
+</blockquote>
+<p><strong>🔹 Q11. What is DDL?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Data Definition Language. It defines the structure of tables: CREATE, ALTER, DROP.</p>
+</blockquote>
+<p><strong>🔹 Q12. What is DML?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Data Manipulation Language. It works on the data: SELECT, INSERT, UPDATE, DELETE.</p>
+</blockquote>
+<p><strong>🔹 Q13. What is DCL and TCL?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> DCL (Data Control Language): GRANT, REVOKE. TCL (Transaction Control Language): COMMIT, ROLLBACK.</p>
+</blockquote>
+<p><strong>🔹 Q14. What is the difference between DELETE and DROP?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> DELETE removes rows from a table. DROP removes the whole table.</p>
+</blockquote>
+<p><strong>🔹 Q15. What is the difference between WHERE and HAVING?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> WHERE filters rows before grouping. HAVING filters groups after GROUP BY.</p>
+</blockquote>
+<p><strong>🔹 Q16. What does the LIKE operator do?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> It matches a pattern. <code>%</code> means any number of characters. <code>_</code> means one character.</p>
+</blockquote>
+<p><strong>🔹 Q17. Name the SQL aggregate functions.</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> SUM, AVG, COUNT, MAX, MIN.</p>
+</blockquote>
+<p><strong>🔹 Q18. What are data anomalies?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Problems caused by repeated data: insertion, deletion and update anomalies.</p>
+</blockquote>
+<p><strong>🔹 Q19. What is normalisation?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Organising tables to reduce repeated data and remove anomalies.</p>
+</blockquote>
+<p><strong>🔹 Q20. What is an E-R diagram?</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> A diagram showing entities (rectangles), attributes (ellipses) and relationships (diamonds).</p>
+</blockquote>
+<p><strong>🔹 Q21. Name the relational algebra operations.</strong></p>
+<blockquote>
+<p>✅ <strong>Answer:</strong> Selection, Projection, Union, Cartesian product.</p>
+</blockquote>
 <hr />
-<h2>Part B: Long Questions (5 marks)</h2>
-<h3>Q1. Write the differences between DBMS and RDBMS.</h3>
+<h2>📝 Part B: Long Questions (5 marks)</h2>
+<h3>📝 Q1. Write the differences between DBMS and RDBMS.</h3>
 <table>
 <thead>
 <tr>
@@ -150,27 +196,27 @@ Selection, Projection, Union, Cartesian product.</p></div>
 </tr>
 </tbody>
 </table>
-<h3>Q2. Write the different languages in a DBMS.</h3>
+<h3>📝 Q2. Write the different languages in a DBMS.</h3>
 <ol>
 <li><strong>DDL:</strong> defines structure. CREATE, ALTER, DROP, RENAME, TRUNCATE.</li>
 <li><strong>DML:</strong> handles data. SELECT, INSERT, UPDATE, DELETE.</li>
 <li><strong>DCL:</strong> controls access. GRANT, REVOKE.</li>
 <li><strong>TCL:</strong> controls transactions. COMMIT, ROLLBACK, SAVEPOINT.</li>
 </ol>
-<h3>Q3. Explain the types of keys with examples.</h3>
+<h3>📝 Q3. Explain the types of keys with examples.</h3>
 <p>Take table STUDENT(Roll, AdmNo, Name, ClassID).
 - <strong>Candidate keys:</strong> Roll, AdmNo (each is unique).
 - <strong>Primary key:</strong> Roll (chosen from the candidates).
 - <strong>Alternate key:</strong> AdmNo (the candidate not chosen).
 - <strong>Foreign key:</strong> ClassID, if it points to the CLASS table.</p>
-<h3>Q4. Explain normal forms.</h3>
+<h3>📝 Q4. Explain normal forms.</h3>
 <ul>
 <li><strong>1NF:</strong> every cell holds one value (atomic). No repeating groups.</li>
 <li><strong>2NF:</strong> in 1NF, and every non-key column depends on the whole key (no partial dependency).</li>
 <li><strong>3NF:</strong> in 2NF, and no non-key column depends on another non-key column (no transitive dependency).</li>
 <li><strong>BCNF:</strong> a stronger form of 3NF.</li>
 </ul>
-<h3>Q5. Write SQL commands for the table STUDENT(Roll, Name, Class, Marks, City).</h3>
+<h3>📝 Q5. Write SQL commands for the table STUDENT(Roll, Name, Class, Marks, City).</h3>
 <pre data-lang="sql"><code class="language-sql">-- 1. Create the table
 CREATE TABLE STUDENT (
     Roll INT PRIMARY KEY, Name VARCHAR(30), Class INT, Marks INT, City VARCHAR(20)
@@ -204,7 +250,7 @@ SELECT COUNT(*) FROM STUDENT;
 -- 15. Delete the table
 DROP TABLE STUDENT;
 </code></pre>
-<h3>Q6. Explain relational algebra operations.</h3>
+<h3>📝 Q6. Explain relational algebra operations.</h3>
 <ul>
 <li><strong>Selection (σ):</strong> chooses rows that match a condition.</li>
 <li><strong>Projection (π):</strong> chooses certain columns.</li>
@@ -213,130 +259,165 @@ DROP TABLE STUDENT;
   If table A has 3 rows and 2 columns, and B has 4 rows and 3 columns, then A × B has 3 × 4 = 12 rows and 2 + 3 = 5 columns.</li>
 </ul>
 <hr />
-<h2>Part C: Objective Questions (MCQ)</h2>
-<div class="mcq">
-<p class="mq"><strong>1. A column of a table is called:</strong></p>
-<p><strong>(A)</strong> tuple &nbsp;&nbsp; <strong>(B)</strong> attribute &nbsp;&nbsp; <strong>(C)</strong> row &nbsp;&nbsp; <strong>(D)</strong> record</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>2. A row of a table is called:</strong></p>
-<p><strong>(A)</strong> attribute &nbsp;&nbsp; <strong>(B)</strong> field &nbsp;&nbsp; <strong>(C)</strong> tuple &nbsp;&nbsp; <strong>(D)</strong> domain</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>3. The number of columns in a table is its:</strong></p>
-<p><strong>(A)</strong> cardinality &nbsp;&nbsp; <strong>(B)</strong> degree &nbsp;&nbsp; <strong>(C)</strong> domain &nbsp;&nbsp; <strong>(D)</strong> key</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>4. The number of rows in a table is its:</strong></p>
-<p><strong>(A)</strong> cardinality &nbsp;&nbsp; <strong>(B)</strong> degree &nbsp;&nbsp; <strong>(C)</strong> domain &nbsp;&nbsp; <strong>(D)</strong> schema</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>5. A primary key can contain:</strong></p>
-<p><strong>(A)</strong> NULL values &nbsp;&nbsp; <strong>(B)</strong> duplicate values &nbsp;&nbsp; <strong>(C)</strong> unique non-null values &nbsp;&nbsp; <strong>(D)</strong> only text</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>6. A key that refers to another table's primary key is a:</strong></p>
-<p><strong>(A)</strong> candidate key &nbsp;&nbsp; <strong>(B)</strong> alternate key &nbsp;&nbsp; <strong>(C)</strong> foreign key &nbsp;&nbsp; <strong>(D)</strong> super key</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>7. SELECT belongs to:</strong></p>
-<p><strong>(A)</strong> DDL &nbsp;&nbsp; <strong>(B)</strong> DML &nbsp;&nbsp; <strong>(C)</strong> DCL &nbsp;&nbsp; <strong>(D)</strong> TCL</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>8. CREATE belongs to:</strong></p>
-<p><strong>(A)</strong> DDL &nbsp;&nbsp; <strong>(B)</strong> DML &nbsp;&nbsp; <strong>(C)</strong> DCL &nbsp;&nbsp; <strong>(D)</strong> TCL</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>9. GRANT belongs to:</strong></p>
-<p><strong>(A)</strong> DDL &nbsp;&nbsp; <strong>(B)</strong> DML &nbsp;&nbsp; <strong>(C)</strong> DCL &nbsp;&nbsp; <strong>(D)</strong> TCL</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>10. COMMIT belongs to:</strong></p>
-<p><strong>(A)</strong> DDL &nbsp;&nbsp; <strong>(B)</strong> DML &nbsp;&nbsp; <strong>(C)</strong> DCL &nbsp;&nbsp; <strong>(D)</strong> TCL</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>11. The command to remove a whole table is:</strong></p>
-<p><strong>(A)</strong> DELETE &nbsp;&nbsp; <strong>(B)</strong> REMOVE &nbsp;&nbsp; <strong>(C)</strong> DROP &nbsp;&nbsp; <strong>(D)</strong> CLEAR</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>12. The command to remove rows from a table is:</strong></p>
-<p><strong>(A)</strong> DELETE &nbsp;&nbsp; <strong>(B)</strong> DROP &nbsp;&nbsp; <strong>(C)</strong> ALTER &nbsp;&nbsp; <strong>(D)</strong> UPDATE</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>13. The command to change the structure of a table:</strong></p>
-<p><strong>(A)</strong> UPDATE &nbsp;&nbsp; <strong>(B)</strong> ALTER &nbsp;&nbsp; <strong>(C)</strong> INSERT &nbsp;&nbsp; <strong>(D)</strong> SELECT</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>14. The command to change existing data:</strong></p>
-<p><strong>(A)</strong> ALTER &nbsp;&nbsp; <strong>(B)</strong> UPDATE &nbsp;&nbsp; <strong>(C)</strong> CREATE &nbsp;&nbsp; <strong>(D)</strong> SET</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>15. The command to add a new row:</strong></p>
-<p><strong>(A)</strong> INSERT &nbsp;&nbsp; <strong>(B)</strong> ADD &nbsp;&nbsp; <strong>(C)</strong> APPEND &nbsp;&nbsp; <strong>(D)</strong> PUT</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>16. The operator used for pattern matching:</strong></p>
-<p><strong>(A)</strong> BETWEEN &nbsp;&nbsp; <strong>(B)</strong> IN &nbsp;&nbsp; <strong>(C)</strong> LIKE &nbsp;&nbsp; <strong>(D)</strong> EXISTS</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>17. <code>%</code> in LIKE matches:</strong></p>
-<p><strong>(A)</strong> one character &nbsp;&nbsp; <strong>(B)</strong> any number of characters &nbsp;&nbsp; <strong>(C)</strong> a number &nbsp;&nbsp; <strong>(D)</strong> nothing</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>18. HAVING is used with:</strong></p>
-<p><strong>(A)</strong> ORDER BY &nbsp;&nbsp; <strong>(B)</strong> GROUP BY &nbsp;&nbsp; <strong>(C)</strong> FROM &nbsp;&nbsp; <strong>(D)</strong> INSERT</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>19. The default order of ORDER BY is:</strong></p>
-<p><strong>(A)</strong> descending &nbsp;&nbsp; <strong>(B)</strong> ascending &nbsp;&nbsp; <strong>(C)</strong> random &nbsp;&nbsp; <strong>(D)</strong> none</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>20. Which clause removes duplicate rows from output?</strong></p>
-<p><strong>(A)</strong> UNIQUE &nbsp;&nbsp; <strong>(B)</strong> DISTINCT &nbsp;&nbsp; <strong>(C)</strong> ONLY &nbsp;&nbsp; <strong>(D)</strong> SINGLE</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>21. BETWEEN 10 AND 20 includes:</strong></p>
-<p><strong>(A)</strong> only 11 to 19 &nbsp;&nbsp; <strong>(B)</strong> 10 to 20 &nbsp;&nbsp; <strong>(C)</strong> only 10 &nbsp;&nbsp; <strong>(D)</strong> only 20</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>22. Which function counts rows?</strong></p>
-<p><strong>(A)</strong> SUM &nbsp;&nbsp; <strong>(B)</strong> COUNT &nbsp;&nbsp; <strong>(C)</strong> AVG &nbsp;&nbsp; <strong>(D)</strong> MAX</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>23. Which function finds the largest value?</strong></p>
-<p><strong>(A)</strong> MIN &nbsp;&nbsp; <strong>(B)</strong> AVG &nbsp;&nbsp; <strong>(C)</strong> MAX &nbsp;&nbsp; <strong>(D)</strong> SUM</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>24. A table has 3 rows and 4 rows in another. Rows in the Cartesian product:</strong></p>
-<p><strong>(A)</strong> 7 &nbsp;&nbsp; <strong>(B)</strong> 12 &nbsp;&nbsp; <strong>(C)</strong> 1 &nbsp;&nbsp; <strong>(D)</strong> 4</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>25. The symbol for selection in relational algebra is:</strong></p>
-<p><strong>(A)</strong> π &nbsp;&nbsp; <strong>(B)</strong> σ &nbsp;&nbsp; <strong>(C)</strong> ∪ &nbsp;&nbsp; <strong>(D)</strong> ×</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>26. The symbol for projection is:</strong></p>
-<p><strong>(A)</strong> π &nbsp;&nbsp; <strong>(B)</strong> σ &nbsp;&nbsp; <strong>(C)</strong> ∪ &nbsp;&nbsp; <strong>(D)</strong> ×</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>27. In 1NF every value must be:</strong></p>
-<p><strong>(A)</strong> repeated &nbsp;&nbsp; <strong>(B)</strong> atomic &nbsp;&nbsp; <strong>(C)</strong> NULL &nbsp;&nbsp; <strong>(D)</strong> a key</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>28. 3NF removes:</strong></p>
-<p><strong>(A)</strong> partial dependency &nbsp;&nbsp; <strong>(B)</strong> transitive dependency &nbsp;&nbsp; <strong>(C)</strong> all keys &nbsp;&nbsp; <strong>(D)</strong> tables</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>29. In an E-R diagram, a diamond shows:</strong></p>
-<p><strong>(A)</strong> entity &nbsp;&nbsp; <strong>(B)</strong> attribute &nbsp;&nbsp; <strong>(C)</strong> relationship &nbsp;&nbsp; <strong>(D)</strong> key</p>
-</div>
-<div class="mcq">
-<p class="mq"><strong>30. SQL stands for:</strong></p>
-<p><strong>(A)</strong> Simple Query Language &nbsp;&nbsp; <strong>(B)</strong> Structured Query Language &nbsp;&nbsp; <strong>(C)</strong> Standard Question Language &nbsp;&nbsp; <strong>(D)</strong> System Query Logic</p>
-</div>
-<h3>Answer Key</h3>
-<div class="answer-key"><p>1-B, 2-C, 3-B, 4-A, 5-C, 6-C, 7-B, 8-A, 9-C, 10-D,
-11-C, 12-A, 13-B, 14-B, 15-A, 16-C, 17-B, 18-B, 19-B, 20-B,
-21-B, 22-B, 23-C, 24-B, 25-B, 26-A, 27-B, 28-B, 29-C, 30-B</p></div></article>
+<h2>🧠 Part C: Objective Questions (MCQ)</h2>
+<p><strong>🧠 Q1.</strong> A column of a table is called:<br />
+&emsp;<strong>(A)</strong> tuple  │  <strong>(B)</strong> attribute  │  <strong>(C)</strong> row  │  <strong>(D)</strong> record</p>
+<p><strong>🧠 Q2.</strong> A row of a table is called:<br />
+&emsp;<strong>(A)</strong> attribute  │  <strong>(B)</strong> field  │  <strong>(C)</strong> tuple  │  <strong>(D)</strong> domain</p>
+<p><strong>🧠 Q3.</strong> The number of columns in a table is its:<br />
+&emsp;<strong>(A)</strong> cardinality  │  <strong>(B)</strong> degree  │  <strong>(C)</strong> domain  │  <strong>(D)</strong> key</p>
+<p><strong>🧠 Q4.</strong> The number of rows in a table is its:<br />
+&emsp;<strong>(A)</strong> cardinality  │  <strong>(B)</strong> degree  │  <strong>(C)</strong> domain  │  <strong>(D)</strong> schema</p>
+<p><strong>🧠 Q5.</strong> A primary key can contain:<br />
+&emsp;<strong>(A)</strong> NULL values  │  <strong>(B)</strong> duplicate values  │  <strong>(C)</strong> unique non-null values  │  <strong>(D)</strong> only text</p>
+<p><strong>🧠 Q6.</strong> A key that refers to another table's primary key is a:<br />
+&emsp;<strong>(A)</strong> candidate key  │  <strong>(B)</strong> alternate key  │  <strong>(C)</strong> foreign key  │  <strong>(D)</strong> super key</p>
+<p><strong>🧠 Q7.</strong> SELECT belongs to:<br />
+&emsp;<strong>(A)</strong> DDL  │  <strong>(B)</strong> DML  │  <strong>(C)</strong> DCL  │  <strong>(D)</strong> TCL</p>
+<p><strong>🧠 Q8.</strong> CREATE belongs to:<br />
+&emsp;<strong>(A)</strong> DDL  │  <strong>(B)</strong> DML  │  <strong>(C)</strong> DCL  │  <strong>(D)</strong> TCL</p>
+<p><strong>🧠 Q9.</strong> GRANT belongs to:<br />
+&emsp;<strong>(A)</strong> DDL  │  <strong>(B)</strong> DML  │  <strong>(C)</strong> DCL  │  <strong>(D)</strong> TCL</p>
+<p><strong>🧠 Q10.</strong> COMMIT belongs to:<br />
+&emsp;<strong>(A)</strong> DDL  │  <strong>(B)</strong> DML  │  <strong>(C)</strong> DCL  │  <strong>(D)</strong> TCL</p>
+<p><strong>🧠 Q11.</strong> The command to remove a whole table is:<br />
+&emsp;<strong>(A)</strong> DELETE  │  <strong>(B)</strong> REMOVE  │  <strong>(C)</strong> DROP  │  <strong>(D)</strong> CLEAR</p>
+<p><strong>🧠 Q12.</strong> The command to remove rows from a table is:<br />
+&emsp;<strong>(A)</strong> DELETE  │  <strong>(B)</strong> DROP  │  <strong>(C)</strong> ALTER  │  <strong>(D)</strong> UPDATE</p>
+<p><strong>🧠 Q13.</strong> The command to change the structure of a table:<br />
+&emsp;<strong>(A)</strong> UPDATE  │  <strong>(B)</strong> ALTER  │  <strong>(C)</strong> INSERT  │  <strong>(D)</strong> SELECT</p>
+<p><strong>🧠 Q14.</strong> The command to change existing data:<br />
+&emsp;<strong>(A)</strong> ALTER  │  <strong>(B)</strong> UPDATE  │  <strong>(C)</strong> CREATE  │  <strong>(D)</strong> SET</p>
+<p><strong>🧠 Q15.</strong> The command to add a new row:<br />
+&emsp;<strong>(A)</strong> INSERT  │  <strong>(B)</strong> ADD  │  <strong>(C)</strong> APPEND  │  <strong>(D)</strong> PUT</p>
+<p><strong>🧠 Q16.</strong> The operator used for pattern matching:<br />
+&emsp;<strong>(A)</strong> BETWEEN  │  <strong>(B)</strong> IN  │  <strong>(C)</strong> LIKE  │  <strong>(D)</strong> EXISTS</p>
+<p><strong>🧠 Q17.</strong> <code>%</code> in LIKE matches:<br />
+&emsp;<strong>(A)</strong> one character  │  <strong>(B)</strong> any number of characters  │  <strong>(C)</strong> a number  │  <strong>(D)</strong> nothing</p>
+<p><strong>🧠 Q18.</strong> HAVING is used with:<br />
+&emsp;<strong>(A)</strong> ORDER BY  │  <strong>(B)</strong> GROUP BY  │  <strong>(C)</strong> FROM  │  <strong>(D)</strong> INSERT</p>
+<p><strong>🧠 Q19.</strong> The default order of ORDER BY is:<br />
+&emsp;<strong>(A)</strong> descending  │  <strong>(B)</strong> ascending  │  <strong>(C)</strong> random  │  <strong>(D)</strong> none</p>
+<p><strong>🧠 Q20.</strong> Which clause removes duplicate rows from output?<br />
+&emsp;<strong>(A)</strong> UNIQUE  │  <strong>(B)</strong> DISTINCT  │  <strong>(C)</strong> ONLY  │  <strong>(D)</strong> SINGLE</p>
+<p><strong>🧠 Q21.</strong> BETWEEN 10 AND 20 includes:<br />
+&emsp;<strong>(A)</strong> only 11 to 19  │  <strong>(B)</strong> 10 to 20  │  <strong>(C)</strong> only 10  │  <strong>(D)</strong> only 20</p>
+<p><strong>🧠 Q22.</strong> Which function counts rows?<br />
+&emsp;<strong>(A)</strong> SUM  │  <strong>(B)</strong> COUNT  │  <strong>(C)</strong> AVG  │  <strong>(D)</strong> MAX</p>
+<p><strong>🧠 Q23.</strong> Which function finds the largest value?<br />
+&emsp;<strong>(A)</strong> MIN  │  <strong>(B)</strong> AVG  │  <strong>(C)</strong> MAX  │  <strong>(D)</strong> SUM</p>
+<p><strong>🧠 Q24.</strong> A table has 3 rows and 4 rows in another. Rows in the Cartesian product:<br />
+&emsp;<strong>(A)</strong> 7  │  <strong>(B)</strong> 12  │  <strong>(C)</strong> 1  │  <strong>(D)</strong> 4</p>
+<p><strong>🧠 Q25.</strong> The symbol for selection in relational algebra is:<br />
+&emsp;<strong>(A)</strong> π  │  <strong>(B)</strong> σ  │  <strong>(C)</strong> ∪  │  <strong>(D)</strong> ×</p>
+<p><strong>🧠 Q26.</strong> The symbol for projection is:<br />
+&emsp;<strong>(A)</strong> π  │  <strong>(B)</strong> σ  │  <strong>(C)</strong> ∪  │  <strong>(D)</strong> ×</p>
+<p><strong>🧠 Q27.</strong> In 1NF every value must be:<br />
+&emsp;<strong>(A)</strong> repeated  │  <strong>(B)</strong> atomic  │  <strong>(C)</strong> NULL  │  <strong>(D)</strong> a key</p>
+<p><strong>🧠 Q28.</strong> 3NF removes:<br />
+&emsp;<strong>(A)</strong> partial dependency  │  <strong>(B)</strong> transitive dependency  │  <strong>(C)</strong> all keys  │  <strong>(D)</strong> tables</p>
+<p><strong>🧠 Q29.</strong> In an E-R diagram, a diamond shows:<br />
+&emsp;<strong>(A)</strong> entity  │  <strong>(B)</strong> attribute  │  <strong>(C)</strong> relationship  │  <strong>(D)</strong> key</p>
+<p><strong>🧠 Q30.</strong> SQL stands for:<br />
+&emsp;<strong>(A)</strong> Simple Query Language  │  <strong>(B)</strong> Structured Query Language  │  <strong>(C)</strong> Standard Question Language  │  <strong>(D)</strong> System Query Logic</p>
+<h3>🔑 Answer Key</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Q</strong></th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Ans</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>D</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Q</strong></th>
+<th style="text-align: center;">11</th>
+<th style="text-align: center;">12</th>
+<th style="text-align: center;">13</th>
+<th style="text-align: center;">14</th>
+<th style="text-align: center;">15</th>
+<th style="text-align: center;">16</th>
+<th style="text-align: center;">17</th>
+<th style="text-align: center;">18</th>
+<th style="text-align: center;">19</th>
+<th style="text-align: center;">20</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Ans</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><strong>Q</strong></th>
+<th style="text-align: center;">21</th>
+<th style="text-align: center;">22</th>
+<th style="text-align: center;">23</th>
+<th style="text-align: center;">24</th>
+<th style="text-align: center;">25</th>
+<th style="text-align: center;">26</th>
+<th style="text-align: center;">27</th>
+<th style="text-align: center;">28</th>
+<th style="text-align: center;">29</th>
+<th style="text-align: center;">30</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Ans</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>A</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+<td style="text-align: center;"><strong>C</strong></td>
+<td style="text-align: center;"><strong>B</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p align="center">⭐ <b>Study smart, practise daily, and score well!</b> ⭐</p></article>
 <div class="pager"><a href="unit2-data-structures-qa.html">← Unit 2: Data Structures Q&amp;A</a><a class="next" href="unit4-boolean-algebra-qa.html">Unit 4: Boolean Q&amp;A →</a></div>
 <footer>Bihar Board Computer Science study material</footer></main></div></body></html>

@@ -1,0 +1,680 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 Model Paper Solved | Bihar Board CS</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--brand:#4f46e5;--brand2:#06b6d4;
+--border:#e5e7eb;--code:#0f172a;--codefg:#e2e8f0;--side:#111827;--sidefg:#cbd5e1;--ok:#16a34a;--warn:#f59e0b}
+[data-theme=dark]{--bg:#0b1020;--card:#141b2f;--text:#e5e7eb;--muted:#94a3b8;--border:#26304d;--side:#070b17}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.layout{display:flex;min-height:100vh}
+nav.side{width:290px;background:var(--side);color:var(--sidefg);position:sticky;top:0;height:100vh;overflow-y:auto;padding:22px 16px;flex-shrink:0}
+nav.side .logo{font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:4px}
+nav.side .sub{font-size:.8rem;color:#94a3b8;margin-bottom:18px}
+nav.side h4{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#64748b;margin:20px 8px 6px}
+nav.side a{display:block;padding:8px 12px;border-radius:8px;color:var(--sidefg);text-decoration:none;font-size:.92rem}
+nav.side a:hover{background:#1f2937;color:#fff}
+nav.side a.active{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;font-weight:600}
+main{flex:1;min-width:0;padding:34px 44px 70px;max-width:1050px;margin:0 auto}
+.topbar{display:flex;justify-content:flex-end;margin-bottom:10px}
+button.theme{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 14px;border-radius:999px;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:18px;padding:28px 32px;margin-bottom:28px;box-shadow:0 10px 30px rgba(79,70,229,.25)}
+.hero h1{margin:0;font-size:2rem;color:#fff;border:0;padding:0}
+.hero p{margin:6px 0 0;opacity:.9}
+article{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:10px 34px 30px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+article h1{display:none}
+h2{margin-top:2.2rem;padding:10px 16px;border-left:6px solid var(--brand);background:linear-gradient(90deg,rgba(79,70,229,.10),transparent);border-radius:6px;font-size:1.4rem}
+h3{margin-top:1.8rem;color:var(--brand);font-size:1.15rem}
+h3::before{content:"▸ "}
+h4{margin-top:1.4rem}
+p strong:first-child{color:var(--brand)}
+a{color:var(--brand)}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:16px 0;font-size:.93rem;border:1px solid var(--border);border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+th{background:linear-gradient(90deg,var(--brand),#6366f1);color:#fff;text-align:left;padding:10px 12px;white-space:nowrap}
+td{padding:9px 12px;border-top:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:rgba(127,127,127,.06)}
+code{background:rgba(79,70,229,.10);color:var(--brand);padding:2px 6px;border-radius:5px;font-family:Consolas,"Fira Code",monospace;font-size:.9em}
+pre{background:var(--code);color:var(--codefg);padding:16px 18px;border-radius:12px;overflow-x:auto;position:relative;border:1px solid #1e293b}
+pre code{background:none;color:inherit;padding:0}
+pre::before{content:attr(data-lang);position:absolute;top:6px;right:12px;font-size:.7rem;color:#64748b;text-transform:uppercase}
+blockquote{margin:18px 0;padding:12px 18px;border-left:5px solid var(--warn);background:rgba(245,158,11,.12);border-radius:8px}
+blockquote p{margin:4px 0}
+hr{border:0;height:2px;background:linear-gradient(90deg,var(--brand),var(--brand2),transparent);margin:28px 0}
+ul,ol{padding-left:1.4rem}
+li{margin:3px 0}
+li::marker{color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:10px 0 26px}
+.card{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(79,70,229,.18);border-color:var(--brand)}
+.card .ic{font-size:1.8rem}
+.card .t{font-weight:700;margin-top:6px}
+.card .g{font-size:.78rem;color:var(--muted)}
+.qa-q{background:rgba(79,70,229,.07);border:1px solid var(--border);border-left:5px solid var(--brand);padding:6px 16px;border-radius:10px;margin:14px 0}
+.answer-key{background:rgba(22,163,74,.10);border:1px solid rgba(22,163,74,.4);border-left:5px solid var(--ok);padding:10px 16px;border-radius:10px;margin:14px 0}
+.mcq{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 16px;margin:10px 0}
+.mcq .mq{margin:2px 0 6px;font-size:1.02rem}
+.mcq p:last-child{margin:4px 0 2px;color:var(--muted)}
+.mcq:hover{border-color:var(--brand)}
+.pager{display:flex;justify-content:space-between;margin-top:26px;gap:12px}
+.pager a{flex:1;padding:12px 16px;border:1px solid var(--border);border-radius:12px;background:var(--card);text-decoration:none;color:var(--text)}
+.pager a:hover{border-color:var(--brand)}
+.pager .next{text-align:right}
+footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:24px}
+@media(max-width:860px){.layout{flex-direction:column}nav.side{position:static;width:100%;height:auto;max-height:280px}main{padding:18px}article{padding:6px 16px 20px}}
+@media print{nav.side,.topbar,.pager,button{display:none!important}main{padding:0;max-width:none}article{border:0;box-shadow:none}.hero{box-shadow:none}pre{white-space:pre-wrap}}
+</style><script>
+const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);
+function toggleTheme(){const d=document.documentElement;const n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);localStorage.setItem('theme',n)}
+</script></head><body>
+<div class="layout"><nav class="side"><div class="logo">📚 Bihar Board CS</div><div class="sub">Class 12 board exam prep</div><a href="index.html">🏠 Home</a><h4>Overview</h4><a href="README.html">🏠 Start Here</a><h4>Class 12 Notes</h4><a href="class12/01-cpp-oop.html">💻 C++ and OOP</a><a href="class12/02-data-structures.html">🧱 Data Structures</a><a href="class12/03-database-sql.html">🗄️ Database and SQL</a><a href="class12/04-boolean-algebra.html">🔣 Boolean Algebra</a><a href="class12/05-networking.html">🌐 Networking</a><h4>Class 12 Questions</h4><a href="class12/qa/unit1-cpp-qa.html">❓ Unit 1: C++ Q&amp;A</a><a href="class12/qa/unit2-data-structures-qa.html">❓ Unit 2: Data Structures Q&amp;A</a><a href="class12/qa/unit3-database-sql-qa.html">❓ Unit 3: SQL Q&amp;A</a><a href="class12/qa/unit4-boolean-algebra-qa.html">❓ Unit 4: Boolean Q&amp;A</a><a href="class12/qa/unit5-networking-qa.html">❓ Unit 5: Networking Q&amp;A</a><h4>Class 11</h4><a href="class11/class11-notes.html">📘 Class 11 Notes</a><h4>Practice</h4><a href="2025-paper-solved.html">📝 2025 Paper Solved</a><a class="active" href="2026-paper-solved.html">📝 2026 Model Paper Solved</a><a href="practice-questions.html">🎯 Practice Questions</a></nav>
+<main><div class="topbar"><button class="theme" onclick="toggleTheme()">🌓 Theme</button></div>
+<div class="hero"><h1>📝 2026 Model Paper Solved</h1><p>Practice</p></div>
+<article><h1>📝 Model Paper 2026 (Set A, Code 26/XII/732): Computer Science (Solved)</h1>
+<blockquote>
+<p>📝 <strong>Bihar Board Computer Science</strong> &nbsp;·&nbsp; <em>Solved Paper</em><br />
+<a href="README.html">🏠 Home</a>  ·  <a href="2026-paper-solved.html">📝 2026 Paper</a></p>
+</blockquote>
+<p>Paper codes: [122/221/328], 26/XII/732 (theory) and XII/PR/805 (practical). Answers marked <strong>(likely)</strong> are ambiguous because of the wording or a misprint. Check them with your teacher or textbook.</p>
+<h2>🧠 Section A: MCQ answer key (Q1 to Q70)</h2>
+<table>
+<thead>
+<tr>
+<th>Q</th>
+<th>Ans</th>
+<th>Q</th>
+<th>Ans</th>
+<th>Q</th>
+<th>Ans</th>
+<th>Q</th>
+<th>Ans</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>B (OR gate)</td>
+<td>2</td>
+<td>C (NAND gate)</td>
+<td>3</td>
+<td>B (Logic)</td>
+<td>4</td>
+<td>A (A)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>C (Array)</td>
+<td>6</td>
+<td>B (Stack)</td>
+<td>7</td>
+<td>B (Stack)</td>
+<td>8</td>
+<td>A (AND)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>B (Stack)</td>
+<td>10</td>
+<td>C (Graph)</td>
+<td>11</td>
+<td>A (<code>int x;</code>)</td>
+<td>12</td>
+<td>B (<code>//comment</code>, printed as <code>\|\|comment</code>) (likely)</td>
+</tr>
+<tr>
+<td>13</td>
+<td>B (<code>==</code>)</td>
+<td>14</td>
+<td>B (C)</td>
+<td>15</td>
+<td>D (95) (likely)</td>
+<td>16</td>
+<td>A (Hierarchical)</td>
+</tr>
+<tr>
+<td>17</td>
+<td>A (Structured Query Language)</td>
+<td>18</td>
+<td>B (Foreign key)</td>
+<td>19</td>
+<td>B (INSERT)</td>
+<td>20</td>
+<td>D (WHERE)</td>
+</tr>
+<tr>
+<td>21</td>
+<td>C (Counts the number of rows)</td>
+<td>22</td>
+<td>D (All of these)</td>
+<td>23</td>
+<td>D (All of these)</td>
+<td>24</td>
+<td>C (REMOVE)</td>
+</tr>
+<tr>
+<td>25</td>
+<td>C (UPDATE)</td>
+<td>26</td>
+<td>D (All of these)</td>
+<td>27</td>
+<td>D (Full duplex)</td>
+<td>28</td>
+<td>D (Connectivity)</td>
+</tr>
+<tr>
+<td>29</td>
+<td>A (Printer)</td>
+<td>30</td>
+<td>C (Repeater)</td>
+<td>31</td>
+<td>C (Presentation layer)</td>
+<td>32</td>
+<td>C (Transport layer)</td>
+</tr>
+<tr>
+<td>33</td>
+<td>C (Top level domain)</td>
+<td>34</td>
+<td>B (<code>@</code>)</td>
+<td>35</td>
+<td>D (Stack)</td>
+<td>36</td>
+<td>D (Tree)</td>
+</tr>
+<tr>
+<td>37</td>
+<td>D (Queue)</td>
+<td>38</td>
+<td>A (Stack)</td>
+<td>39</td>
+<td>A (Linked list)</td>
+<td>40</td>
+<td>A (Priority Queue)</td>
+</tr>
+<tr>
+<td>41</td>
+<td>C (if statement)</td>
+<td>42</td>
+<td>C (float)</td>
+<td>43</td>
+<td>D (all of these)</td>
+<td>44</td>
+<td>C (break)</td>
+</tr>
+<tr>
+<td>45</td>
+<td>B (default)</td>
+<td>46</td>
+<td>A (if-else)</td>
+<td>47</td>
+<td>B (<code>!</code>)</td>
+<td>48</td>
+<td>B (<code>&lt;&lt;</code>)</td>
+</tr>
+<tr>
+<td>49</td>
+<td>A (<code>:</code> and <code>?</code>)</td>
+<td>50</td>
+<td>A (if inside another if)</td>
+<td>51</td>
+<td>C (<code>&lt;iostream.h&gt;</code>)</td>
+<td>52</td>
+<td>A (<code>&gt;&gt;</code>)</td>
+</tr>
+<tr>
+<td>53</td>
+<td>B (int)</td>
+<td>54</td>
+<td>B (<code>main()</code>)</td>
+<td>55</td>
+<td>C (do-while)</td>
+<td>56</td>
+<td>D (goto)</td>
+</tr>
+<tr>
+<td>57</td>
+<td>C (<code>num1</code>)</td>
+<td>58</td>
+<td>B (A way to store and organize data)</td>
+<td>59</td>
+<td>D (Dequeue)</td>
+<td>60</td>
+<td>B (Dynamic size)</td>
+</tr>
+<tr>
+<td>61</td>
+<td>B (Filters rows based on a condition)</td>
+<td>62</td>
+<td>B (0)</td>
+<td>63</td>
+<td>B (Idempotent law)</td>
+<td>64</td>
+<td>A (0)</td>
+</tr>
+<tr>
+<td>65</td>
+<td>B (RAM)</td>
+<td>66</td>
+<td>D (Bit)</td>
+<td>67</td>
+<td>D (Bluetooth)</td>
+<td>68</td>
+<td>D (<code>void</code>) (likely)</td>
+</tr>
+<tr>
+<td>69</td>
+<td>C (void function)</td>
+<td>70</td>
+<td>A (All types of loop)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>🔹 Reasons for the trickier answers</h3>
+<ul>
+<li><strong>Q4:</strong> A(A+B) = AA + AB = A + AB = A(1+B) = <strong>A</strong> (absorption law).</li>
+<li><strong>Q12:</strong> C++ comments are <code>//</code> (single line) and <code>/* */</code>. The option printed as <code>\|\|comment</code> is a <code>//comment</code> that the print has distorted. <code>#</code> starts a preprocessor directive and <code>**</code> is not a comment.</li>
+<li><strong>Q15:</strong> Reserved keywords differ by C++ standard (about 95 including the alternative tokens). 95 is the textbook figure, but 48 and 63 also appear in older books. Use your textbook's number.</li>
+<li><strong>Q24:</strong> SELECT, INSERT, UPDATE and DELETE are SQL commands. There is no <code>REMOVE</code>.</li>
+<li><strong>Q43:</strong> if-else-ladder, nested if and switch are all used to test several conditions.</li>
+<li><strong>Q56:</strong> <code>goto</code> is a jump statement. if, if-else and switch are decision control statements.</li>
+<li><strong>Q62:</strong> A AND 0 = 0 (null law).</li>
+<li><strong>Q63:</strong> A + A = A is the idempotent law.</li>
+<li><strong>Q64:</strong> The complement of 1 is 0.</li>
+<li><strong>Q68:</strong> C++ has no keyword called "define" or "function". Of the options given, <code>void</code> is the only real keyword used in a function definition (return type). Likely intended answer: <code>void</code>.</li>
+<li><strong>Q70:</strong> Any loop (for, while, do-while) can be nested inside any other loop.</li>
+</ul>
+<hr />
+<h2>✍️ Section B: Short answers (2 marks each, any 10)</h2>
+<ol>
+<li><strong>Data structure:</strong> a way of storing and organising data in memory so that it can be accessed and modified efficiently. Examples: array, stack, queue, linked list, tree, graph.</li>
+<li><strong>Stack vs queue:</strong> a stack follows LIFO (Last In First Out). Insertion (push) and deletion (pop) happen at the same end, called top. A queue follows FIFO (First In First Out). Insertion (enqueue) happens at the rear and deletion (dequeue) at the front.</li>
+<li><strong>Pointer in data structures:</strong> a pointer stores the address of another variable. It is used to link nodes in a linked list, tree or graph, and to allocate memory dynamically with <code>new</code> and <code>delete</code>.</li>
+<li><strong>Linked list:</strong> a linear data structure made of nodes. Each node holds data and a pointer to the next node. The nodes need not be in contiguous memory. Types: singly, doubly and circular linked list.</li>
+<li><strong><code>#include</code> in C++:</strong> a preprocessor directive that inserts the contents of a header file into the programme before compiling. Example: <code>#include &lt;iostream&gt;</code> gives access to <code>cout</code> and <code>cin</code>.</li>
+<li><strong>Function:</strong> a named block of code that performs one task and can be called many times. It makes a programme modular and reusable. Example: <code>int add(int a, int b) { return a + b; }</code>.</li>
+<li><strong>Loop:</strong> a control structure that repeats a block of statements while a condition is true. C++ has <code>for</code>, <code>while</code> and <code>do-while</code> loops.</li>
+<li><strong>Class in C++:</strong> a user-defined data type that groups data members and member functions. It is the blueprint for objects. Example: <code>class Student { int roll; public: void show(); };</code>.</li>
+<li><strong>Router:</strong> a network device that connects different networks and forwards data packets between them using the best path, based on IP addresses.</li>
+<li><strong>Protocol:</strong> a set of rules that defines how data is formatted, sent and received between devices on a network. Examples: HTTP, FTP, TCP/IP, SMTP.</li>
+<li><strong>Computer network:</strong> a group of two or more computers and devices connected by cables or wireless links to share data and resources such as files, printers and the Internet.</li>
+<li><strong>Database:</strong> an organised collection of related data stored so that it can be easily accessed, managed and updated. Example: the student records of a school.</li>
+<li><strong>Primary key:</strong> a column (or set of columns) that uniquely identifies each row of a table. It cannot be NULL or duplicate. Example: <code>RollNo</code> in a Student table.</li>
+<li><strong>SELECT statement:</strong> it retrieves data from one or more tables. Example: <code>SELECT Name, Salary FROM Employee WHERE Salary &gt; 30000;</code>.</li>
+<li><strong>Table in DBMS:</strong> the basic storage object of a database. Data is stored in rows (records) and columns (fields).</li>
+<li><strong>Boolean algebra:</strong> the algebra of variables that take only the values 0 and 1 (false and true), using the operators AND, OR and NOT. It is the basis of digital circuit design (George Boole).</li>
+<li><strong>Basic Boolean operations:</strong> AND (<code>.</code>) gives 1 only when all inputs are 1. OR (<code>+</code>) gives 1 when any input is 1. NOT (<code>'</code> or bar) inverts the input.</li>
+<li><strong>Array in C++:</strong> a collection of elements of the same data type stored in contiguous memory and accessed by an index starting at 0. Example: <code>int marks[5] = {70, 80, 65, 90, 75};</code>.</li>
+<li><strong>C++:</strong> an object-oriented programming language developed by Bjarne Stroustrup at Bell Labs in 1979 as an extension of C. It supports classes, inheritance, polymorphism and encapsulation.</li>
+<li><strong>Recursion:</strong> a technique in which a function calls itself until a base condition is met. Example: factorial, where <code>fact(n) = n * fact(n-1)</code> and <code>fact(0) = 1</code>.</li>
+</ol>
+<hr />
+<h2>✍️ Section B: Long answers (5 marks each, any 3)</h2>
+<h3>📝 Q21. Stack, its operations (push, pop, peek) with examples</h3>
+<p>A <strong>stack</strong> is a linear data structure that follows the <strong>LIFO</strong> (Last In First Out) principle. Insertion and deletion take place only at one end, called the <strong>top</strong>. Example: a pile of plates, or the Undo feature in an editor.</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>push(x)</code></td>
+<td>Insert element <code>x</code> at the top. If the stack is full, this is <strong>overflow</strong>.</td>
+</tr>
+<tr>
+<td><code>pop()</code></td>
+<td>Remove and return the top element. If the stack is empty, this is <strong>underflow</strong>.</td>
+</tr>
+<tr>
+<td><code>peek()</code></td>
+<td>Return the top element without removing it.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Example:</strong> start with an empty stack.
+- push(10), push(20), push(30) gives the stack 10, 20, 30 (30 is on top).
+- peek() returns 30 and the stack is unchanged.
+- pop() removes 30, so the stack is 10, 20.</p>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+#define MAX 5
+
+class Stack {
+    int a[MAX], top;
+public:
+    Stack() { top = -1; }
+    void push(int x) {
+        if (top == MAX - 1) cout &lt;&lt; &quot;Stack Overflow\n&quot;;
+        else a[++top] = x;
+    }
+    void pop() {
+        if (top == -1) cout &lt;&lt; &quot;Stack Underflow\n&quot;;
+        else cout &lt;&lt; &quot;Popped: &quot; &lt;&lt; a[top--] &lt;&lt; endl;
+    }
+    void peek() {
+        if (top == -1) cout &lt;&lt; &quot;Stack is empty\n&quot;;
+        else cout &lt;&lt; &quot;Top: &quot; &lt;&lt; a[top] &lt;&lt; endl;
+    }
+};
+
+int main() {
+    Stack s;
+    s.push(10); s.push(20); s.push(30);
+    s.peek();   // Top: 30
+    s.pop();    // Popped: 30
+    s.peek();   // Top: 20
+    return 0;
+}
+</code></pre>
+<p>Uses: function call management, recursion, undo/redo, expression evaluation, depth-first search.</p>
+<h3>📝 Q22. Linked list and its types</h3>
+<p>A <strong>linked list</strong> is a linear data structure that stores elements in <strong>nodes</strong>. Each node has a <strong>data</strong> part and a <strong>pointer (link)</strong> to the next node. Nodes are created dynamically and need not be in contiguous memory. The first node is called <strong>head</strong>, and the last node points to <code>NULL</code>.</p>
+<pre data-lang="cpp"><code class="language-cpp">struct Node {
+    int data;
+    Node *next;
+};
+</code></pre>
+<p><strong>Types:</strong>
+1. <strong>Singly linked list:</strong> each node points only to the next node. Traversal is in one direction. <code>[10|•]→[20|•]→[30|NULL]</code>
+2. <strong>Doubly linked list:</strong> each node has two pointers, <code>prev</code> and <code>next</code>, so traversal works in both directions. <code>NULL←[10]⇄[20]⇄[30]→NULL</code>
+3. <strong>Circular linked list:</strong> the last node points back to the first node instead of NULL. It can be singly or doubly circular.</p>
+<p><strong>Advantages:</strong> dynamic size, easy insertion and deletion (no shifting). <strong>Disadvantages:</strong> no direct access by index and extra memory for pointers.</p>
+<h3>📝 Q23. Constructor and destructor: types and roles in memory management</h3>
+<p><strong>Constructor:</strong> a special member function with the same name as the class and no return type. It is called automatically when an object is created and initialises the data members. It can also allocate memory dynamically.</p>
+<p><strong>Types of constructor:</strong>
+1. <strong>Default constructor:</strong> takes no arguments. <code>Student() { roll = 0; }</code>
+2. <strong>Parameterised constructor:</strong> takes arguments to set values. <code>Student(int r) { roll = r; }</code>
+3. <strong>Copy constructor:</strong> creates an object from another object. <code>Student(Student &amp;s) { roll = s.roll; }</code></p>
+<p><strong>Destructor:</strong> a special member function with the class name preceded by <code>~</code>. It takes no arguments, has no return type and cannot be overloaded. It is called automatically when the object goes out of scope or is deleted, and it releases resources.</p>
+<p><strong>Role in memory management:</strong> the constructor allocates memory with <code>new</code> and the destructor releases it with <code>delete</code>. This prevents memory leaks.</p>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+class Demo {
+    int *p;
+public:
+    Demo(int n) {           // constructor allocates memory
+        p = new int[n];
+        cout &lt;&lt; &quot;Memory allocated\n&quot;;
+    }
+    ~Demo() {               // destructor frees memory
+        delete[] p;
+        cout &lt;&lt; &quot;Memory released\n&quot;;
+    }
+};
+
+int main() {
+    Demo d(5);
+    return 0;               // destructor is called here
+}
+</code></pre>
+<h3>📝 Q24. Function overloading and operator overloading</h3>
+<p><strong>Function overloading:</strong> defining several functions with the <strong>same name</strong> but different <strong>parameter lists</strong> (number, type or order of parameters) in the same scope. The compiler chooses the right one at compile time (compile-time polymorphism).</p>
+<pre data-lang="cpp"><code class="language-cpp">int add(int a, int b)        { return a + b; }
+float add(float a, float b)  { return a + b; }
+int add(int a, int b, int c) { return a + b + c; }
+</code></pre>
+<p><strong>Operator overloading:</strong> giving an existing operator an extra meaning for user-defined types (objects), using the keyword <code>operator</code>.</p>
+<pre data-lang="cpp"><code class="language-cpp">class Complex {
+    int re, im;
+public:
+    Complex(int r = 0, int i = 0) { re = r; im = i; }
+    Complex operator+(Complex c) {
+        return Complex(re + c.re, im + c.im);
+    }
+    void show() { cout &lt;&lt; re &lt;&lt; &quot; + &quot; &lt;&lt; im &lt;&lt; &quot;i\n&quot;; }
+};
+// Complex c3 = c1 + c2;
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Function overloading</th>
+<th>Operator overloading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Same function name, different parameters</td>
+<td>Gives a new meaning to an operator for objects</td>
+</tr>
+<tr>
+<td>Uses the function name</td>
+<td>Uses the <code>operator</code> keyword</td>
+</tr>
+<tr>
+<td>Any user function can be overloaded</td>
+<td><code>::</code>, <code>.</code>, <code>.*</code>, <code>?:</code> and <code>sizeof</code> cannot be overloaded</td>
+</tr>
+<tr>
+<td>The parameter list distinguishes the functions</td>
+<td>The operand types distinguish the meaning</td>
+</tr>
+</tbody>
+</table>
+<h3>📝 Q25. OSI model and its seven layers</h3>
+<p>The <strong>OSI (Open Systems Interconnection) model</strong> is a reference model by ISO that divides network communication into <strong>seven layers</strong>. Each layer has a defined function and talks to the layers above and below it.</p>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Layer</th>
+<th>Function</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7</td>
+<td>Application</td>
+<td>Gives network services to user applications</td>
+<td>HTTP, FTP, SMTP, DNS</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Presentation</td>
+<td>Data translation, encryption and decryption, compression</td>
+<td>SSL, JPEG</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Session</td>
+<td>Starts, manages and ends sessions between devices</td>
+<td>NetBIOS, RPC</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Transport</td>
+<td>End-to-end delivery, segmentation, error and flow control</td>
+<td>TCP, UDP</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Network</td>
+<td>Logical addressing and routing of packets</td>
+<td>IP, router</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Data Link</td>
+<td>Frames, MAC addressing, error detection on a link</td>
+<td>Ethernet, switch, bridge</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Physical</td>
+<td>Transmits raw bits over the medium</td>
+<td>Cables, hub, repeater</td>
+</tr>
+</tbody>
+</table>
+<p>Memory aid, top to bottom: <strong>A</strong>ll <strong>P</strong>eople <strong>S</strong>eem <strong>T</strong>o <strong>N</strong>eed <strong>D</strong>ata <strong>P</strong>rocessing.</p>
+<h3>📝 Q26. SQL and its command types (DDL, DML, DCL, TCL)</h3>
+<p><strong>SQL (Structured Query Language)</strong> is the standard language used to create, access and manage data in a relational database (RDBMS).</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Full form</th>
+<th>Purpose</th>
+<th>Commands and examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DDL</strong></td>
+<td>Data Definition Language</td>
+<td>Defines or changes the structure of database objects</td>
+<td><code>CREATE TABLE Student(Roll INT, Name VARCHAR(20));</code> <code>ALTER TABLE Student ADD Age INT;</code> <code>DROP TABLE Student;</code> <code>TRUNCATE TABLE Student;</code></td>
+</tr>
+<tr>
+<td><strong>DML</strong></td>
+<td>Data Manipulation Language</td>
+<td>Adds, changes and reads data</td>
+<td><code>INSERT INTO Student VALUES(1,'Ravi');</code> <code>UPDATE Student SET Name='Ram' WHERE Roll=1;</code> <code>DELETE FROM Student WHERE Roll=1;</code> <code>SELECT * FROM Student;</code></td>
+</tr>
+<tr>
+<td><strong>DCL</strong></td>
+<td>Data Control Language</td>
+<td>Controls access and permissions</td>
+<td><code>GRANT SELECT ON Student TO user1;</code> <code>REVOKE SELECT ON Student FROM user1;</code></td>
+</tr>
+<tr>
+<td><strong>TCL</strong></td>
+<td>Transaction Control Language</td>
+<td>Manages transactions</td>
+<td><code>COMMIT;</code> <code>ROLLBACK;</code> <code>SAVEPOINT sp1;</code></td>
+</tr>
+</tbody>
+</table>
+<p>(<code>SELECT</code> is sometimes classed separately as DQL, Data Query Language.)</p>
+<hr />
+<h2>🧪 Practical paper (XII/PR/805)</h2>
+<p>Marks: Logic 5, Documentation 2, Output presentation 3 (10 marks per programme). Project work 5, practical file 5, viva-voce 5, total 30.</p>
+<h3>Part A: C++ programmes (answer any one, 10 marks)</h3>
+<h4>1. Factorial of a given integer</h4>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n;
+    unsigned long long fact = 1;
+    cout &lt;&lt; &quot;Enter a number: &quot;;
+    cin &gt;&gt; n;
+    if (n &lt; 0)
+        cout &lt;&lt; &quot;Factorial is not defined for negative numbers&quot;;
+    else {
+        for (int i = 1; i &lt;= n; i++)
+            fact *= i;
+        cout &lt;&lt; &quot;Factorial of &quot; &lt;&lt; n &lt;&lt; &quot; = &quot; &lt;&lt; fact;
+    }
+    return 0;
+}
+</code></pre>
+<p>Output: for <code>5</code>, <code>Factorial of 5 = 120</code>.</p>
+<h4>2. Sort an array in ascending order</h4>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int a[50], n, t;
+    cout &lt;&lt; &quot;Enter number of elements: &quot;;
+    cin &gt;&gt; n;
+    cout &lt;&lt; &quot;Enter &quot; &lt;&lt; n &lt;&lt; &quot; elements: &quot;;
+    for (int i = 0; i &lt; n; i++) cin &gt;&gt; a[i];
+
+    for (int i = 0; i &lt; n - 1; i++)           // bubble sort
+        for (int j = 0; j &lt; n - i - 1; j++)
+            if (a[j] &gt; a[j + 1]) {
+                t = a[j]; a[j] = a[j + 1]; a[j + 1] = t;
+            }
+
+    cout &lt;&lt; &quot;Sorted array: &quot;;
+    for (int i = 0; i &lt; n; i++) cout &lt;&lt; a[i] &lt;&lt; &quot; &quot;;
+    return 0;
+}
+</code></pre>
+<p>Output: for <code>5 2 9 1 3</code>, <code>Sorted array: 1 2 3 5 9</code>.</p>
+<h4>3. Friend function</h4>
+<p>A friend function is not a member of a class but can access its private and protected members.</p>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+class Box {
+    int length;
+public:
+    Box(int l) { length = l; }
+    friend void showLength(Box b);      // friend declaration
+};
+
+void showLength(Box b) {                // not a member function
+    cout &lt;&lt; &quot;Length = &quot; &lt;&lt; b.length;    // accesses private data
+}
+
+int main() {
+    Box b(25);
+    showLength(b);
+    return 0;
+}
+</code></pre>
+<p>Output: <code>Length = 25</code>.</p>
+<h4>4. Fibonacci series up to n terms</h4>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n, a = 0, b = 1, c;
+    cout &lt;&lt; &quot;Enter number of terms: &quot;;
+    cin &gt;&gt; n;
+    cout &lt;&lt; &quot;Fibonacci series: &quot;;
+    for (int i = 1; i &lt;= n; i++) {
+        cout &lt;&lt; a &lt;&lt; &quot; &quot;;
+        c = a + b;
+        a = b;
+        b = c;
+    }
+    return 0;
+}
+</code></pre>
+<p>Output: for <code>7</code>, <code>0 1 1 2 3 5 8</code>.</p>
+<h4>5. Check whether a number is even or odd</h4>
+<pre data-lang="cpp"><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n;
+    cout &lt;&lt; &quot;Enter a number: &quot;;
+    cin &gt;&gt; n;
+    if (n % 2 == 0)
+        cout &lt;&lt; n &lt;&lt; &quot; is Even&quot;;
+    else
+        cout &lt;&lt; n &lt;&lt; &quot; is Odd&quot;;
+    return 0;
+}
+</code></pre>
+<p>Output: for <code>7</code>, <code>7 is Odd</code>.</p>
+<h3>Part B: SQL queries (answer any one, 5 marks)</h3>
+<p>These use the table <code>Employee(EmpID, EmpName, Department, Salary)</code>.</p>
+<h4>6. Create the Employee table</h4>
+<pre data-lang="sql"><code class="language-sql">CREATE TABLE Employee (
+    EmpID      INT PRIMARY KEY,
+    EmpName    VARCHAR(30),
+    Department VARCHAR(20),
+    Salary     DECIMAL(10,2)
+);
+</code></pre>
+<h4>7. Total salary paid to all employees</h4>
+<pre data-lang="sql"><code class="language-sql">SELECT SUM(Salary) AS Total_Salary FROM Employee;
+</code></pre>
+<h4>8. Employees whose salary is between Rs. 30,000 and Rs. 40,000</h4>
+<pre data-lang="sql"><code class="language-sql">SELECT * FROM Employee
+WHERE Salary BETWEEN 30000 AND 40000;
+</code></pre>
+<p><code>BETWEEN</code> includes both 30000 and 40000.</p></article>
+<div class="pager"><a href="2025-paper-solved.html">← 2025 Paper Solved</a><a class="next" href="practice-questions.html">Practice Questions →</a></div>
+<footer>Bihar Board Computer Science study material</footer></main></div></body></html>
